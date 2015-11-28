@@ -177,8 +177,7 @@ It will take a couple minutes to download the FreeBSD archive and extract it.
 A number of daemons use SSL to encrypt connections. Setting up SSL in the base jail save having to do it in each subsequent one.
 
 ```sh
-source mail-toaster.sh
-openssl req -x509 -nodes -days 2190 \
+. mail-toaster.sh && openssl req -x509 -nodes -days 2190 \
     -newkey rsa:2048 \
     -keyout $BASE_MNT/etc/ssl/private/server.key \
     -out $BASE_MNT/etc/ssl/certs/server.crt
