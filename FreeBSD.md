@@ -177,9 +177,11 @@ It will take a couple minutes to download the FreeBSD archive and extract it.
 A number of daemons use SSL to encrypt connections. Setting up SSL in the base jail save having to do it in each subsequent one.
 
 ```sh
-cd /jails/base-*/etc/ssl
-openssl req -x509 -nodes -days 2190 -newkey rsa:2048 \
-    -keyout private/server.key -out certs/server.crt
+source mail-toaster.sh
+openssl req -x509 -nodes -days 2190 \
+    -newkey rsa:2048 \
+    -keyout $BASE_MNT/etc/ssl/private/server.key \
+    -out $BASE_MNT/etc/ssl/certs/server.crt
 ```
 
 #### install CA $igned certificate
@@ -187,14 +189,13 @@ openssl req -x509 -nodes -days 2190 -newkey rsa:2048 \
 If you have a SSL certificate purchased from a Certificate Authority, install it:
 
 ```sh
-cp /path/to/private.key /etc/ssl/private/server.key
-cp /path/to/certificate.crt /etc/ssl/certs/server.crt
+cp /path/to/private.key $BASE_MNT/etc/ssl/private/server.key
+cp /path/to/certificate.crt $BASE_MNT/etc/ssl/certs/server.crt
 ```
 
 Don't forget to append any CA chain files to the cert:
 
-`cat ca-bundle >> /etc/ssl/certs/server.crt`
-
+`cat ca-bundle >> $BASE_MNT/etc/ssl/certs/server.crt`
 
 
 # Continue to DNS
