@@ -31,11 +31,14 @@ pkg install -y sudo
 echo 'matt ALL=(ALL) NOPASSWD: ALL' >> /usr/local/etc/sudoers
 ```
 
-### use bourne (or bash) shell
+### use bourne shell (or bash)
 
-Switch to sh for this session:
+We need a decent programming shell, so switch now:
 
-`sh`
+```sh
+chpass -s /bin/sh
+sh
+```
 
 ### NTPd
 
