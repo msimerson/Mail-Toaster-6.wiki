@@ -168,17 +168,18 @@ sh provision-base.sh
 
 It will take a couple minutes to download the FreeBSD archive and extract it.
 
+
 ### install SSL/TLS certificate
 
-
-A number of daemons use SSL to encrypt connections. By setting up SSL in the base jail, it doesn't have to be done in each subsequent one.
+A number of daemons use SSL to encrypt connections. Setting up SSL in the base jail save having to do it in each subsequent one.
 
 ```sh
+cd /jails/base-*/etc/ssl
 openssl req -x509 -nodes -days 2190 -newkey rsa:2048 \
-    -keyout /etc/ssl/private/server.key -out /etc/ssl/certs/server.crt
+    -keyout private/server.key -out certs/server.crt
 ```
 
-## install CA $igned certificate
+#### install CA $igned certificate
 
 If you have a SSL certificate purchased from a Certificate Authority, install it:
 
