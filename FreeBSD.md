@@ -162,7 +162,8 @@ fetch -o - http://mail-toaster.com/install/mt6-jail-rcd.txt | patch -d /
 
 ```sh
 fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/mail-toaster.sh
-fetch -o - https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-base.sh | sh
+fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-base.sh
+sh provision-base.sh
 ```
 
 It will take a couple minutes to download the FreeBSD archive and extract it.
