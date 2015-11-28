@@ -1,6 +1,6 @@
 # Mail Toaster 6 Install
 
-The principal difference between Mail::Toaster 5 and MT6 is the segregation of components into virtual machines.
+The principal difference between Mail::Toaster 5 and MT6 is the segregation of components with each microservice provisioned within a FreeBSD jail.
 
 IP   |  Jail
 -----|---------
@@ -17,26 +17,30 @@ IP   |  Jail
 127.0.0.13 | rspamd (anti-spam)
 127.0.0.14 | AVG (anti-virus)
 
-# Why segregate
+# Why microservices?
 
-* Each service (eg. deployment unit) is now tiny and easy to deploy.
-* With simple deployments, the need for upgrading disappears. Instead, deploy newer versions and tear down old ones.
-* Ease of administration: the webmail apps and PHP are segregated into their own jail. SpamAssassin and its many perl modules are in another. Each VM has only the software it needs, reducing dependency chains. Software updates are now much simpler.
-* Consistent environments: when you replace upgrades with new deployments, your environments don't drift ofter time. Google the term: "snowflake server."
-* Flexibility: skip / ignore services you don't want/need.
-* Scalability: segregation permits scaling just the components that need it.
-* Security: services are isolated into VMs and are now network services. Service isolation helps limit the ability of attackers to escalate vulnerabilities.
+* Each service (aka. deployment unit) is now tiny and easy to deploy.
+* No more upgrades! Deployments are fast and easy, so deploy newer jails and tear down old ones.
+* Easier administration:
+    * Each VM has only the software it needs, reducing dependency chains.
+    * the webmail apps and PHP are deployed have their own jail.
+    * SpamAssassin and its many perl modules are in their own.
+* **Consistent environments**: replacing upgrades with new deployments keeps environments consistent and up-to-date. See [Snowflake Server](http://martinfowler.com/bliki/SnowflakeServer.html).
+* **Flexibility**:
+    * skip / ignore services you don't want/need.
+    * use nginx for PHP web services, lighttpd for CGI, and Apache for ... uh...legacy stuff.
+* **Scalability**: scale just the components that need it.
+    * need greater SpamAssassin throughput? Spin up another instance and load balance the requests.
+* **Security**: services are isolated into VMs and are now network services. Service isolation helps limit the ability of attackers to escalate vulnerabilities.
 
 # Why Jails?
-
-I use FreeBSD jails because:
 
 * ZFS filesystems
 * jails are extremely cheap.
     * jails are far less resource intensive than a hypervisor (Xen, VMware, HyperV, Virtual Box)
     * thousands of jails can be added to a single physical machine.
-    * jails are a tiny bit more expensive than dockers
-* jails are secure enough
+    * jails are only a tiny bit more expensive than dockers
+* jails are more secure
     * jails provide sufficient isolation / multi-tenancy support
     * but not as much as a hypervisor
 
