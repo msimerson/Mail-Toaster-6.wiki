@@ -1,7 +1,6 @@
 ### Mail Toaster 6
 
-[Introduction & Start](Virtual)
-
+- [Introduction](Virtual)
 - [FreeBSD](FreeBSD)
 - [DNS](DNS)
 - [MySQL](MySQL)
