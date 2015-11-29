@@ -12,7 +12,7 @@ sh provision-clamav.sh
 Optionally, install the ClamAV unofficial sigs.
 
 ```sh
-cd
+jailmanage clamav
 export CLAMAV_UV=4.8
 pkg install -y gnupg1 rsync bind-tools
 fetch https://github.com/extremeshok/clamav-unofficial-sigs/archive/$CLAMAV_UV.tar.gz
