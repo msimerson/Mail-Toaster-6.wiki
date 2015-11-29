@@ -7,3 +7,17 @@ To include additional local-data, save it in the file ~/unbound.conf.local. When
 fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-dns.sh
 sh provision-dns.sh
 ```
+
+### What happens:
+
+- a new `stage-dns` jail is created
+- unbound
+    - installed
+    - configured
+    - tested
+- staging jail is shut down
+- staging filesystem is renamed (with a wait + retry if needed)
+- existing `dns` jail is shut down
+- existing `dns` filesystem is renamed to dns.last
+- staging filesystem is renamed to `dns`
+- new `dns` jail is started
