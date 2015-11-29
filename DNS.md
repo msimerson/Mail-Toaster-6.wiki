@@ -11,7 +11,7 @@ sh provision-dns.sh
 ### What happens:
 
 - a new `stage-dns` jail is created
-- unbound
+- unbound is:
     - installed
     - configured
     - tested
