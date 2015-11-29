@@ -198,6 +198,6 @@ Don't forget to append any CA chain files to the cert:
 `cat ca-bundle >> $BASE_MNT/etc/ssl/certs/server.crt`
 
 
-# Continue to DNS
+# Continue to [DNS](DNS)
 
 Using the install steps in the right side navigation bar.
