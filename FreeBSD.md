@@ -18,6 +18,7 @@ security updates and an up-to-date ports tree:
 
 ```sh
 freebsd-update fetch install
+pkg update
 portsnap fetch update || portsnap fetch extract
 ```
 
