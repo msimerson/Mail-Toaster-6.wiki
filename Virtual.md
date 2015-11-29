@@ -1,6 +1,6 @@
 # Mail Toaster 6 Install
 
-The principal difference between Mail::Toaster 5 and MT6 is the segregation of components with each microservice provisioned within a FreeBSD jail.
+The principal difference between Mail::Toaster 5 and MT6 is splitting components into microservices and deploying each within a FreeBSD jail.
 
 IP   |  Jail
 -----|---------
@@ -31,6 +31,8 @@ IP   |  Jail
     * use nginx for PHP web services, lighttpd for CGI, and Apache for ... uh...legacy stuff.
 * **Scalability**: scale just the components that need it.
     * need greater SpamAssassin throughput? Spin up another instance and load balance the requests.
+    * move the mail store onto your SAN
+    * put HAproxy on a pair of load balanced servers
 * **Security**: services are isolated into VMs and are now network services. Service isolation helps limit the ability of attackers to escalate vulnerabilities.
 
 # Why Jails?
