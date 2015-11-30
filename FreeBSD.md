@@ -83,21 +83,6 @@ Confirm that nothing besides ntpd is listening on all IP addresses:
 
 All is well.
 
-## devfs ruleset enabling BPF
-
-This permits the jailed p0f daemon to inspect the raw packets and
-TCP fingerprint the remote OS.
-
-```sh
-tee -a /etc/devfs.rules <<EO_DEVFS
-[devfsrules_jail_bpf=7]
-add include \$devfsrules_hide_all
-add include \$devfsrules_unhide_basic
-add include \$devfsrules_unhide_login
-add path zfs unhide
-add path 'bpf*' unhide
-EO_DEVFS
-```
 
 ### NAT & port mapping
 
