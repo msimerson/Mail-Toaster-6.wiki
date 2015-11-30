@@ -1,6 +1,6 @@
 ## create jail 'mysql'
 
-MySQL is not strictly required. The table below lists Mail-Toaster components that *can* use MySQL.
+MySQL is useful but not strictly required. The table below lists Mail-Toaster components that *can* use MySQL.
 
 ```sh
 fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-mysql.sh
@@ -16,4 +16,3 @@ SpamAssassin | per-user prefs | Allows users to edit SA prefs from webmail
 Roundcube    | User prefs & Address book | Can use Sqlite instead
 Squirrelmail | User prefs & Address book | Can use files instead
 Dspam        | Bayes Storage | Anyone using dspam (not well supported)
-
