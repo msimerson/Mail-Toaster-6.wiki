@@ -10,6 +10,7 @@
 - [Rspamd](Rspamd)
 - [dspam](dspam)
 - [Vpopmail](vpopmail)
+- [Dovecot](Dovecot)
 - [Haraka](Haraka)
 - [Haproxy](Haproxy)
 - [webmail](webmail)
