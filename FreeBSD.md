@@ -78,7 +78,7 @@ service sshd restart
 
 Confirm that nothing besides ntpd is listening on all IP addresses:
 
-`sockstat -L | grep \* | grep -vE '123|\*:\*'`
+`sockstat -L | egrep '\*:[0-9]' | grep -v 123`
 
 All is well.
 
