@@ -29,15 +29,6 @@ pkg install -y sudo
 echo 'matt ALL=(ALL) NOPASSWD: ALL' >> /usr/local/etc/sudoers
 ```
 
-### use bourne shell (or bash)
-
-We need a decent programming shell, so switch now:
-
-```sh
-chpass -s /bin/sh
-sh
-```
-
 ## create jail 'base'
 
 ```sh
