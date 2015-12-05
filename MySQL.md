@@ -7,6 +7,18 @@ fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provisio
 sh provision-mysql.sh
 ```
 
+### MySQL Date volume
+
+Notice that mysql has a separate data volume. When a new MySQL jail gets provisioned, the data volume persists.
+
+```sh
+# df -h | grep mysql
+zroot/data/mysql                  15G    1.7M     15G     0%    /data/mysql
+zroot/jails/mysql                 15G    322M     15G     2%    /jails/mysql
+/data/mysql                       15G    1.7M     15G     0%    /jails/mysql/var/db/mysql
+devfs                            1.0K    1.0K      0B   100%    /jails/mysql/dev
+```
+
 ### mysql usage
 
 Component | Used for | Justification
