@@ -78,7 +78,7 @@ service sshd restart
 
 Confirm that nothing besides ntpd is listening on all IP addresses:
 
-    sockstat | grep \* | grep -v 123
+    sockstat -L | grep \* | grep -v 123
     root     sshd       707   3  tcp4   10.0.1.7:22           *:*
 
 All is well.
