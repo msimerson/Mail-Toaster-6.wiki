@@ -11,15 +11,11 @@ you only have one disk, use the default stripe method. A mirrored pair of SSD di
 
 ## Prepare the Host
 
-### Apply security updates
-
-After installation and reboot, update the system with the latest
-security updates and an up-to-date ports tree:
-
 ```sh
-freebsd-update fetch install
-pkg update
-portsnap fetch update || portsnap fetch extract
+export TOASTER_SCRIPTS=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
+fetch $TOASTER_SCRIPTS/mail-toaster.sh
+fetch $TOASTER_SCRIPTS/configure-host.sh
+sh configure-host.sh
 ```
 
 ### Local customizations
@@ -41,116 +37,10 @@ chpass -s /bin/sh
 sh
 ```
 
-### NTPd
-
-It is very important for mail systems to have accurate clocks. If you
-didn't during the OS install, enable the built-in ntpd daemon.
-
-```sh
-sysrc -f /etc/rc.conf ntpd_enable=YES
-sysrc -f /etc/rc.conf ntpd_sync_on_start=YES
-/etc/rc.d/ntpd restart
-```
-
-To increase security, edit /etc/ntp.conf and comment out the two lines
-under 'only allow time queries' and uncomment the entries under the
-description that says, 'block all unauthorized access'. For even greater
-security, consider installing openntpd from ports.
-
-### disable network services that bind to \*
-
-```sh
-sysrc -f /etc/rc.conf syslogd_flags=-ss
-service syslogd restart
-```
-
-```sh
-sysrc -f /etc/rc.conf sendmail_enable=NO
-service sendmail onestop
-```
-
-Edit /etc/ssh/sshd\_config and set the ListenAddress directive to the
-primary IP address of the jail host. Then restart sshd:
-
-```sh
-service sshd restart
-```
-
-Confirm that nothing besides ntpd is listening on all IP addresses:
-
-`sockstat -L | egrep '\*:[0-9]' | grep -v 123`
-
-All is well.
-
-
-### NAT & port mapping
-
-Add PF firewall rules which:
-
-- route incoming POP3, and IMAP connections to the vpopmail jail
-- route incoming SMTP to the smtp jail
-- establish NAT, permitting each jail to make outbound connections
-
-```sh
-sysrc -f /etc/rc.conf pf_enable=YES
-export NETIF=`netstat -i | awk 'NR==2{print $1;exit}'`
-export EXTIP=`ifconfig $NETIF | grep inet | grep -v fe80 | awk '{ print $2 }' | sed 'N;s/\n/ /'`
-grep -q bruteforce /etc/pf.conf || tee -a /etc/pf.conf <<EO_PF_RULES
-ext_if="$NETIF"
-table <ext_ips> { $EXTIP }
-table <bruteforce>  persist
-
-# default route to the internet for jails on loopback IPs
-nat on \$ext_if from 127.0.0.1/8 to any -> (\$ext_if)
-
-# POP3 & IMAP traffic to vpopmail jail
-rdr proto tcp from any to <ext_ips> port { 110 143 993 995 } -> 127.0.0.8
-
-# SMTP traffic to the Haraka jail
-rdr proto tcp from any to <ext_ips> port { 25 465 587 } -> 127.0.0.9
-
-# HTTP traffic to HAproxy
-rdr proto tcp from any to <ext_ips> port { 80 443 } -> 127.0.0.12
-
-block in quick from <bruteforce>
-EO_PF_RULES
-/etc/rc.d/pf restart
-pfctl -f /etc/pf.conf
-```
-
-Check /etc/pf.conf and make sure the detected network interface and IP
-address are the ones you prefer.
-
-## jail.conf
-
-Install a jail.conf file with the settings needed for each jail.
-
-```sh
-pkg install -y ca_root_nss
-fetch -o /etc/jail.conf http://mail-toaster.org/install/mt6-jail-conf.txt
-sysrc -f /etc/rc.conf jail_enable=YES
-sysrc -f /etc/rc.conf jail_list="dns mysql vpopmail webmail haproxy clamav avg rspamd spamassassin haraka dspam monitor"
-fetch -o /usr/local/sbin/jailmanage http://www.tnpi.net/computing/freebsd/jail_manage.txt
-chmod 755 /usr/local/sbin/jailmanage
-```
-
-Review /etc/jail.conf, making changes as desired or necessary.
-
-### patch rc.d/jail
-
-So that jail shutdown order is reversed. This patch is currently [making
-it's way through the FreeBSD
-review/acceptance](https://reviews.freebsd.org/D2088) process.
-
-```sh
-fetch -o - http://mail-toaster.com/install/mt6-jail-rcd.txt | patch -d /
-```
-
 ## create jail 'base'
 
 ```sh
-fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/mail-toaster.sh
-fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-base.sh
+fetch $TOASTER_SCRIPTS/provision-base.sh
 sh provision-base.sh
 ```
 
