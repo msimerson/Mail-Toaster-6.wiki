@@ -12,6 +12,7 @@ you only have one disk, use the default stripe method. A mirrored pair of SSD di
 ## Prepare the Host
 
 ```sh
+sh
 export TOASTER_SCRIPTS=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
 fetch $TOASTER_SCRIPTS/mail-toaster.sh
 fetch -o - $TOASTER_SCRIPTS/configure-host.sh | sh
