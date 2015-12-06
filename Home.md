@@ -19,6 +19,7 @@ IP   |  Jail
 127.0.0.12 | haproxy (http HA proxy)
 127.0.0.13 | rspamd (anti-spam)
 127.0.0.14 | AVG (anti-virus)
+127.0.0.15 | Dovecot (IMAP & POP3)
 
 # Why microservices?
 
