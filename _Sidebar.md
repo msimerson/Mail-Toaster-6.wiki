@@ -8,7 +8,7 @@
 - [AVG](AVG)
 - [SpamAssassin](SpamAssassin)
 - [Rspamd](Rspamd)
-- [dspam](dspam)
+- ~~[dspam](dspam)~~
 - [Vpopmail](vpopmail)
 - [Dovecot](Dovecot)
 - [Haraka](Haraka)
