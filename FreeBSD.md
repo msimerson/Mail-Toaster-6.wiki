@@ -9,10 +9,20 @@ appropriate keyboard map (usually default), and hostname. Disable all
 the optional installs and use an automatic ZFS-on-root file system. If
 you only have one disk, use the default stripe method. A mirrored pair of SSD disks are highly recommended. Enable boot time services ssh, ntpd, and powerd.
 
-## Prepare the Host
+## Set REQUIRED env variables
+
+Do use valid setting here.
 
 ```sh
 sh
+export TOASTER_HOSTNAME=mail.example.com
+export TOASTER_MAIL_DOMAIN=example.com
+
+```
+
+## Prepare the Host
+
+```sh
 pkg install -y ca_root_nss
 export TOASTER_SCRIPTS=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
 fetch $TOASTER_SCRIPTS/mail-toaster.sh
