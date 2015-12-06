@@ -12,7 +12,7 @@ IP   |  Jail
 127.0.0.5 | ClamAV (anti-virus)
 127.0.0.6 | SpamAssassin (anti-spam)
 127.0.0.7 | dspam (anti-spam)
-127.0.0.8 | vpopmail (virtual domain manager, imap, pop3, web admin)
+127.0.0.8 | vpopmail (virtual domain manager, web admin)
 127.0.0.9 | Haraka (a high performance MTA with powerful filtering abilities)
 127.0.0.10 | webmail
 127.0.0.11 | monitor (munin / nagios / etc.)
