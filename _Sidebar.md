@@ -1,6 +1,6 @@
 ### Mail Toaster 6
 
-- [Introduction](/wiki/)
+- [Introduction](/msimerson/Mail-Toaster-6/wiki)
 - [FreeBSD](FreeBSD)
 - [DNS](DNS)
 - [MySQL](MySQL)
