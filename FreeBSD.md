@@ -14,7 +14,7 @@ you only have one disk, use the default stripe method. A mirrored pair of SSD di
 Do use valid setting here.
 
 ```sh
-sudo sh -
+sudo sh
 export TOASTER_HOSTNAME=mail.example.com
 export TOASTER_MAIL_DOMAIN=example.com
 
