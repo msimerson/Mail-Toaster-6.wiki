@@ -55,6 +55,6 @@ IP   |  Jail
 Jails (and Solaris Containers) fall in between the high expense but excellent isolation of a hypervisor and the low expensive but poor isolation of a docker / linux container. All great tools, with each serving their niches very, very well.
 
 
-# Install Host OS
+# Install [Host OS](FreeBSD)
 
 Continue with the Install steps in the right navigation bar.
