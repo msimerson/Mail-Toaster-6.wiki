@@ -21,6 +21,7 @@ IP   |  Jail
 14 | AVG (anti-virus)
 15 | Dovecot (IMAP & POP3)
 16 | Redis (SpamAssassin, Haraka)
+17 | GeoIP (SpamAssassin, Haraka)
 
 # Why microservices?
 
