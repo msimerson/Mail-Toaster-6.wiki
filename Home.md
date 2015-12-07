@@ -7,19 +7,20 @@ The principal difference between Mail::Toaster 5 and MT6 is splitting components
 
 IP   |  Jail
 -----|---------
-127.0.0.3 | DNS
-127.0.0.4 | MySQL (database)
-127.0.0.5 | ClamAV (anti-virus)
-127.0.0.6 | SpamAssassin (anti-spam)
-127.0.0.7 | dspam (anti-spam)
-127.0.0.8 | vpopmail (virtual domain manager, web admin)
-127.0.0.9 | Haraka (a high performance MTA with powerful filtering abilities)
-127.0.0.10 | webmail
-127.0.0.11 | monitor (munin / nagios / etc.)
-127.0.0.12 | haproxy (http HA proxy)
-127.0.0.13 | rspamd (anti-spam)
-127.0.0.14 | AVG (anti-virus)
-127.0.0.15 | Dovecot (IMAP & POP3)
+3 | DNS
+4 | MySQL (database)
+5 | ClamAV (anti-virus)
+6 | SpamAssassin (anti-spam)
+7 | dspam (anti-spam)
+8 | vpopmail (virtual domain manager, web admin)
+9 | Haraka (a high performance MTA with powerful filtering abilities)
+10 | webmail
+11 | monitor (munin / nagios / etc.)
+12 | haproxy (http HA proxy)
+13 | rspamd (anti-spam)
+14 | AVG (anti-virus)
+15 | Dovecot (IMAP & POP3)
+16 | Redis (SpamAssassin, Haraka)
 
 # Why microservices?
 
