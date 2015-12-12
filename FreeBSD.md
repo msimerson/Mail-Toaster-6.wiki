@@ -17,14 +17,13 @@ Do use valid setting here.
 sudo sh
 export TOASTER_HOSTNAME=mail.example.com
 export TOASTER_MAIL_DOMAIN=example.com
-
+export TOASTER_SCRIPTS=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
 ```
 
 ## Prepare the Host
 
 ```sh
 pkg install -y ca_root_nss
-export TOASTER_SCRIPTS=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
 fetch $TOASTER_SCRIPTS/mail-toaster.sh
 fetch -o - $TOASTER_SCRIPTS/configure-host.sh | sh
 ```
