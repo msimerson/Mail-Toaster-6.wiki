@@ -7,16 +7,16 @@ fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provisio
 sh provision-mysql.sh
 ```
 
+[Sample output](https://gist.github.com/msimerson/2ea2e5a986bb7f9e5b97)
+
 ### MySQL Data filesystem
 
 Notice that mysql has a separate data volume. When a new MySQL jail gets provisioned, the data volume persists.
 
 ```sh
-# df -h | grep mysql
-zroot/data/mysql                  15G    1.7M     15G     0%    /data/mysql
-zroot/jails/mysql                 15G    322M     15G     2%    /jails/mysql
-/data/mysql                       15G    1.7M     15G     0%    /jails/mysql/var/db/mysql
-devfs                            1.0K    1.0K      0B   100%    /jails/mysql/dev
+# zfs list | grep mysql
+zroot/data/mysql                111M  14.1G   111M  /data/mysql
+zroot/jails/mysql               196M  14.1G   653M  /jails/mysql
 ```
 
 ### Mail-Toaster components that *can* use MySQL
