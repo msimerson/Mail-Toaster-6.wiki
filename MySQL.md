@@ -7,7 +7,7 @@ fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provisio
 sh provision-mysql.sh
 ```
 
-### MySQL Date volume
+### MySQL Data filesystem
 
 Notice that mysql has a separate data volume. When a new MySQL jail gets provisioned, the data volume persists.
 
