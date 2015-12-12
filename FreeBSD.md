@@ -29,6 +29,8 @@ fetch $TOASTER_SCRIPTS/mail-toaster.sh
 fetch -o - $TOASTER_SCRIPTS/configure-host.sh | sh
 ```
 
+See [an example](https://gist.github.com/msimerson/ec7fb081203e89e9970e).
+
 ### Local customizations
 
 Add a user account, install sudo, and log in via SSH to continue.
