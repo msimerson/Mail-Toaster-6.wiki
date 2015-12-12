@@ -1,6 +1,6 @@
-## create jail 'mysql'
+MySQL is useful but not strictly required. It can be disabled entirely by setting TOASTER_MYSQL to any value other than `1`. 
 
-MySQL is useful but not strictly required. The table below lists Mail-Toaster components that *can* use MySQL.
+## create jail 'mysql'
 
 ```sh
 fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-mysql.sh
@@ -19,7 +19,7 @@ zroot/jails/mysql                 15G    322M     15G     2%    /jails/mysql
 devfs                            1.0K    1.0K      0B   100%    /jails/mysql/dev
 ```
 
-### mysql usage
+### Mail-Toaster components that *can* use MySQL
 
 Component | Used for | Justification
 ----------|----------|--------------
