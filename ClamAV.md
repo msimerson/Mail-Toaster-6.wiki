@@ -6,6 +6,7 @@ fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provisio
 sh provision-clamav.sh
 ```
 
+[Sample Output](https://gist.github.com/msimerson/e4db121839ca537615d8)
 
 ### install ClamAV unofficial
 
