@@ -6,4 +6,4 @@ fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provisio
 sh provision-haraka.sh
 ```
 
-[Sample output]()
+[Sample output](https://gist.github.com/msimerson/d0756f0151afd9e29649)
