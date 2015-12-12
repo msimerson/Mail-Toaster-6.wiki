@@ -1,4 +1,4 @@
-MySQL is useful but not strictly required. It can be disabled entirely by setting TOASTER_MYSQL to any value other than `1`. 
+MySQL is useful but not strictly required. It can be disabled entirely by exporting TOASTER_MYSQL with any value other than `1`.
 
 ## create jail 'mysql'
 
