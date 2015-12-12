@@ -1,6 +1,6 @@
 # Install FreeBSD 10
 
-If you haven't already, see the [Introduction](Virtual).
+If you haven't already, see the [Introduction](https://github.com/msimerson/Mail-Toaster-6/wiki).
 
 On the host, install the latest version of FreeBSD 10 from
 [FreeBSD-10.N-RELEASE-amd64-disk1.iso](ftp://ftp.freebsd.org/pub/FreeBSD/ISO-IMAGES-amd64/),
