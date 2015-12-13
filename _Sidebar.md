@@ -6,6 +6,7 @@
 - [MySQL](MySQL)
 - [ClamAV](ClamAV)
 - [AVG](AVG)
+- [GeoIP](GeoIP)
 - [SpamAssassin](SpamAssassin)
 - [Rspamd](Rspamd)
 - ~~[dspam](dspam)~~
