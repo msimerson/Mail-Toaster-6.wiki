@@ -13,4 +13,4 @@ sh provision-redis.sh
 
 0. rspamd (dmarc report data)
 1. haraka (karma plugin)
-2. spamassassin
+2. spamassassin (bayes db)
