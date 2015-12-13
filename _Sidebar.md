@@ -4,6 +4,7 @@
 - [FreeBSD](FreeBSD)
 - [DNS](DNS)
 - [MySQL](MySQL)
+- [Redis](Redis)
 - [ClamAV](ClamAV)
 - [AVG](AVG)
 - [GeoIP](GeoIP)
