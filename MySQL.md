@@ -3,8 +3,7 @@ MySQL is useful but not strictly required. It can be disabled entirely by export
 ## create jail 'mysql'
 
 ```sh
-fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-mysql.sh
-sh provision-mysql.sh
+. mail-toaster.sh && provision mysql
 ```
 
 [Sample output](https://gist.github.com/msimerson/2ea2e5a986bb7f9e5b97)
