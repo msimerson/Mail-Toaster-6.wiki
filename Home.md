@@ -32,7 +32,7 @@ IP   |  Name  | Purpose
     * just in case, the most recent service file system persists as $service.last (ex: dns.last, redis.last)
 * Easier administration:
     * Each VM has only the software it needs, reducing dependency chains.
-    * the webmail apps and PHP are deployed have their own jail.
+    * the webmail apps and PHP are deployed in their own jail.
     * SpamAssassin and its many perl modules are in their own.
 * **Consistent environments**: replacing upgrades with new deployments keeps environments consistent and up-to-date. See [Snowflake Server](http://martinfowler.com/bliki/SnowflakeServer.html).
 * **Flexibility**:
