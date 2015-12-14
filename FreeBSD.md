@@ -44,20 +44,10 @@ pkg install -y ca_root_nss \
 
 [Sample output](https://gist.github.com/msimerson/ec7fb081203e89e9970e).
 
-### Local customizations
-
-Add a user account, install sudo, and log in via SSH to continue.
-
-```sh
-adduser
-pkg install -y sudo
-echo 'matt ALL=(ALL) NOPASSWD: ALL' >> /usr/local/etc/sudoers
-```
-
 ## create jail 'base'
 
 ```sh
-provision base
+. mail-toaster.sh && provision base
 ```
 
 [Sample output](https://gist.github.com/msimerson/d4ae6be9e15241283f07). It may take a couple minutes to download the FreeBSD archive and extract it.
