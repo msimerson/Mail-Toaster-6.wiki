@@ -1,7 +1,6 @@
-Welcome to the Mail-Toaster-6 wiki!
+Welcome to Mail-Toaster-6
 
-
-# Mail Toaster 6 Install
+# Install
 
 The principal difference between Mail::Toaster 5 and MT6 is splitting components into microservices and deploying each within a FreeBSD jail.
 
@@ -27,6 +26,7 @@ IP   |  Jail
 
 * Each service (aka. deployment unit) is now tiny and easy to deploy.
 * No more upgrades! Deployments are fast and easy, so deploy newer jails and tear down old ones.
+    * just in case, the most recent file system is left behind as $service.last (ex: dns.last)
 * Easier administration:
     * Each VM has only the software it needs, reducing dependency chains.
     * the webmail apps and PHP are deployed have their own jail.
