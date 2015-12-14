@@ -9,6 +9,8 @@
 
 ### Used by
 
-0. rspamd (dmarc report data)
-1. haraka (karma plugin)
-2. spamassassin (bayes db)
+DB ID  |  service  | detail
+------:|-----------|--------
+0 | rspamd | dmarc report data
+1 | haraka | karma plugin
+2 | spamassassin | bayes db
