@@ -49,7 +49,7 @@ pkg install -y ca_root_nss \
 *Base* is an up-to-date FreeBSD jail that will be the template used to create all subsequent jails.
 
 ```sh
-. mail-toaster.sh && provision base
+provision base
 ```
 
 [Sample output](https://gist.github.com/msimerson/d4ae6be9e15241283f07). It may take a couple minutes to download the FreeBSD archive and extract it.
