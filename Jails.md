@@ -8,7 +8,7 @@ Service | Command | Sample Output
 [AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
 [GeoIP](GeoIP) | `provision geoip`  | [geoip](https://gist.github.com/msimerson/7ac977d17d33dad474fb)
 [SpamAssassin](SpamAssassin) | `provision spamassassin` | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
-Rspamd | `provision rspamd`  | [rspamd](https://gist.github.com/msimerson/3d41a5627476abd2e079)
+[Rspamd](Rspamd) | `provision rspamd`  | [rspamd](https://gist.github.com/msimerson/3d41a5627476abd2e079)
 ~~[dspam](dspam)~~ | |
 [Vpopmail](vpopmail) | `provision vpopmail` | [vpopmail](https://gist.github.com/msimerson/84450475bfed45ff1c59)
 [Dovecot](Dovecot) | `provision dovecot` | [dovecot](https://gist.github.com/msimerson/0fcd0900cb92c3e8fc7a)
