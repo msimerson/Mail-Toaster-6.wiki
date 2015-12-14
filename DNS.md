@@ -4,8 +4,7 @@ To include additional local-data, save it in the file ~/unbound.conf.local. When
 
 
 ```sh
-fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-dns.sh
-sh provision-dns.sh
+. mail-toaster.sh && provision dns
 ```
 
 [Sample output](https://gist.github.com/msimerson/81013613e1d4ba20913d)
