@@ -22,10 +22,10 @@ export TOASTER_MAIL_DOMAIN=example.com
 ## Prepare the Host
 
 ```sh
-pkg install -y ca_root_nss
-fetch $TOASTER_SH/mail-toaster.sh
-. mail-toaster.sh
-provision host
+pkg install -y ca_root_nss \
+  && fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/mail-toaster.sh \
+  && . mail-toaster.sh \
+  && provision host
 ```
 
 [Sample output](https://gist.github.com/msimerson/ec7fb081203e89e9970e).
