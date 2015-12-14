@@ -31,6 +31,7 @@ ZFS_VOL | zroot |
 ZFS_JAIL_MNT | /jails |
 ZFS_DATA_MNT | /data  |
 FBSD_MIRROR  | ftp://ftp.freebsd.org |
+TOASTER_MYSQL | 1 |
 
 ## Prepare the Host
 
