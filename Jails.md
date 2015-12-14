@@ -1,12 +1,9 @@
 
 Service | Command | Sample Output| Comments
 --------|---------|--------------|-----------
-DNS     | fetch ..| [output](https://gist.github.com/msimerson/81013613e1d4ba20913d) | 
+DNS     | fetch $TOASTER_SCRIPTS/provision-dns.sh | [dns](https://gist.github.com/msimerson/81013613e1d4ba20913d) | 
+MySQL   | fetch $TOASTER_SCRIPTS/provision-mysql.sh | [mysql](https://gist.github.com/msimerson/2ea2e5a986bb7f9e5b97) |
 
-sh provision-dns.sh
-
-
-- [DNS](DNS)
 - [MySQL](MySQL)
 - [Redis](Redis)
 - [ClamAV](ClamAV)
