@@ -43,8 +43,7 @@ echo 'matt ALL=(ALL) NOPASSWD: ALL' >> /usr/local/etc/sudoers
 ## create jail 'base'
 
 ```sh
-fetch $TOASTER_SCRIPTS/provision-base.sh
-sh provision-base.sh
+fetch -o - $TOASTER_SCRIPTS/provision-base.sh | sh
 ```
 
 [Sample output](https://gist.github.com/msimerson/d4ae6be9e15241283f07). It may take a couple minutes to download the FreeBSD archive and extract it.
