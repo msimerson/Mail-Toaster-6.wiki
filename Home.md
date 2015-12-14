@@ -1,4 +1,4 @@
-Welcome to Mail-Toaster-6
+Welcome to Mail Toaster 6
 
 Mail Toaster 6 splits the mail server components into microservices and deploys each within a FreeBSD jail. The jails include:
 
