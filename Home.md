@@ -5,10 +5,10 @@ Mail Toaster 6 splits the mail server components into microservices and deploys 
 IP   |  Jail   | Purpose
 -----|---------|---------
 3  | DNS       | Fast local caching + local settings
-4  | MySQL (database) | see [MySQL](MySQL)
-5  | ClamAV    | Anti-virus
-6  | SpamAssassin | Anti-spam
-7  | dspam     | Anti-spam
+4  | MySQL     | Database, see [MySQL](MySQL)
+5  | ClamAV    | anti-virus
+6  | SpamAssassin | anti-spam
+7  | dspam     | anti-spam
 8  | vpopmail | virtual domain manager, web admin
 9  | Haraka  | high performance MTA with powerful filtering abilities
 10 | webmail | web access for users to send/receive email
