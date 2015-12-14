@@ -17,15 +17,15 @@ Do use valid setting here.
 sudo sh
 export TOASTER_HOSTNAME=mail.example.com
 export TOASTER_MAIL_DOMAIN=example.com
-export TOASTER_SCRIPTS=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
+export TOASTER_SH=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
 ```
 
 ## Prepare the Host
 
 ```sh
 pkg install -y ca_root_nss
-fetch $TOASTER_SCRIPTS/mail-toaster.sh
-fetch -o - $TOASTER_SCRIPTS/configure-host.sh | sh
+fetch $TOASTER_SH/mail-toaster.sh
+fetch -o - $TOASTER_SH/configure-host.sh | sh
 ```
 
 [Sample output](https://gist.github.com/msimerson/ec7fb081203e89e9970e).
@@ -43,7 +43,7 @@ echo 'matt ALL=(ALL) NOPASSWD: ALL' >> /usr/local/etc/sudoers
 ## create jail 'base'
 
 ```sh
-fetch -o - $TOASTER_SCRIPTS/provision-base.sh | sh
+fetch -o - $TOASTER_SH/provision-base.sh | sh
 ```
 
 [Sample output](https://gist.github.com/msimerson/d4ae6be9e15241283f07). It may take a couple minutes to download the FreeBSD archive and extract it.
