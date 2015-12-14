@@ -1,9 +1,7 @@
 ## create jail 'redis'
 
-
 ```sh
-fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-redis.sh
-sh provision-redis.sh
+. mail-toaster.sh && provision redis
 ```
 
 [Sample output](https://gist.github.com/msimerson/102d5c1fc4c520799535)
