@@ -19,6 +19,17 @@ export TOASTER_HOSTNAME=mail.example.com
 export TOASTER_MAIL_DOMAIN=example.com
 ```
 
+## Consider these settings
+
+Setting | Default |
+--------|---------|
+JAIL_NET_PREFIX | 172.16.15
+JAIL_NET_INTERFACE | lo1
+ZFS_VOL | zroot |
+ZFS_JAIL_MNT | /jails |
+ZFS_DATA_MNT | /data  |
+FBSD_MIRROR  | ftp://ftp.freebsd.org |
+
 ## Prepare the Host
 
 ```sh
