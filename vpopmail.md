@@ -2,8 +2,7 @@
 
 
 ```sh
-fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-vpopmail.sh
-sh provision-vpopmail.sh
+. mail-toaster.sh && provision vpopmail
 ```
 
 [Sample output](https://gist.github.com/msimerson/84450475bfed45ff1c59)
