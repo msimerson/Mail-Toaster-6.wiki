@@ -2,7 +2,7 @@ Welcome to Mail Toaster 6
 
 # What is Mail Toaster 6?
 
-Mail Toaster 6 is a modern take on a circa 2000 design. In version 6, each component is thinly provisioned in a FreeBSD jail. This is presently popular as a *microservices architecture* and is the basis behind container formats such as Docker. We look forward to FreeBSD 11 with integrated Docker support.
+Mail Toaster 6 is a modern take on an [old](https://www.tnpi.net/wiki/MT_History) design. In version 6, each component is thinly provisioned in a FreeBSD jail. This is presently popular as a *microservices architecture* and is the basis behind container formats such as Docker. We look forward to FreeBSD 11 with integrated Docker support.
 
 # The services
 
