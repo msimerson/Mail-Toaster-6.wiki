@@ -17,7 +17,6 @@ Do use valid setting here.
 sudo sh
 export TOASTER_HOSTNAME=mail.example.com
 export TOASTER_MAIL_DOMAIN=example.com
-export TOASTER_SH=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
 ```
 
 ## Prepare the Host
@@ -25,7 +24,8 @@ export TOASTER_SH=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/mas
 ```sh
 pkg install -y ca_root_nss
 fetch $TOASTER_SH/mail-toaster.sh
-fetch -o - $TOASTER_SH/configure-host.sh | sh
+. mail-toaster.sh
+provision host
 ```
 
 [Sample output](https://gist.github.com/msimerson/ec7fb081203e89e9970e).
@@ -43,7 +43,7 @@ echo 'matt ALL=(ALL) NOPASSWD: ALL' >> /usr/local/etc/sudoers
 ## create jail 'base'
 
 ```sh
-fetch -o - $TOASTER_SH/provision-base.sh | sh
+provision base
 ```
 
 [Sample output](https://gist.github.com/msimerson/d4ae6be9e15241283f07). It may take a couple minutes to download the FreeBSD archive and extract it.
@@ -64,6 +64,6 @@ cat ca-bundle >> $BASE_MNT/etc/ssl/certs/server.crt
 ```
 
 
-# Continue to [DNS](DNS)
+# Continue to [Jails](Jails)
 
 Using the install steps in the right side navigation bar.
