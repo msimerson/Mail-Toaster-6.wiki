@@ -1,8 +1,12 @@
 Welcome to Mail Toaster 6
 
-Mail Toaster 6 splits the mail server components into microservices and deploys each within a FreeBSD jail. The jails include:
+# What is Mail Toaster 6?
 
-IP   |  Jail   | Purpose
+Mail Toaster 6 is a modern take on a circa 2000 design. In version 6, each component is thinly provisioned in a FreeBSD jail. This is presently popular as a *microservices architecture* and is the basis behind container formats such as Docker. We look forward to FreeBSD 11 with integrated Docker support.
+
+# The services
+
+IP   |  Name  | Purpose
 -----|---------|---------
 3  | DNS       | Fast local caching + local settings
 4  | MySQL     | Database, see [MySQL](MySQL)
