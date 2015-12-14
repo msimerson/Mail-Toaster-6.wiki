@@ -21,6 +21,8 @@ export TOASTER_MAIL_DOMAIN=example.com
 
 ## Consider these settings
 
+Customize them by exporting them.
+
 Setting | Default |
 --------|---------|
 JAIL_NET_PREFIX | 172.16.15
