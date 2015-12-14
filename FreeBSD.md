@@ -46,6 +46,8 @@ pkg install -y ca_root_nss \
 
 ## create jail 'base'
 
+*Base* is an up-to-date FreeBSD jail that will be the template used to create all subsequent jails.
+
 ```sh
 . mail-toaster.sh && provision base
 ```
