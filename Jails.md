@@ -12,6 +12,6 @@ Service | Command | Sample Output
 ~~[dspam](dspam)~~ | |
 [Vpopmail](vpopmail) | `provision vpopmail` | [vpopmail](https://gist.github.com/msimerson/84450475bfed45ff1c59)
 [Dovecot](Dovecot) | `provision dovecot` | [dovecot](https://gist.github.com/msimerson/0fcd0900cb92c3e8fc7a)
-[Haraka](Haraka) | `provision haraka`  | [Haraka](https://gist.github.com/msimerson/d0756f0151afd9e29649)
-[Haproxy](Haproxy) | `provision haproxy` | [Haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
-[webmail](webmail) | `provision webmail` | [Webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
+[Haraka](Haraka) | `provision haraka`  | [haraka](https://gist.github.com/msimerson/d0756f0151afd9e29649)
+[Haproxy](Haproxy) | `provision haproxy` | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
+[webmail](webmail) | `provision webmail` | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
