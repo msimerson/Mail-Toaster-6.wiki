@@ -28,7 +28,8 @@ IP   |  Name  | Purpose
 
 * Each service (aka. deployment unit) is now tiny and easy to deploy.
 * No more upgrades! Deployments are fast and easy, so deploy newer jails and tear down old ones.
-    * just in case, the most recent file system is left behind as $service.last (ex: dns.last)
+    * data persists on a dedicated *data* volume
+    * just in case, the most recent file system is left behind as $service.last (ex: dns.last, redis.last)
 * Easier administration:
     * Each VM has only the software it needs, reducing dependency chains.
     * the webmail apps and PHP are deployed have their own jail.
