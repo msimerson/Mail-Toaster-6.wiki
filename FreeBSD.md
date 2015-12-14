@@ -1,4 +1,4 @@
-# Install FreeBSD 10
+## Install FreeBSD
 
 If you haven't already, see the [Introduction](https://github.com/msimerson/Mail-Toaster-6/wiki).
 
