@@ -1,8 +1,7 @@
 # install AVG
 
 ````
-fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-clamav.sh
-sh provision-avg.sh 
+. mail-toaster.sh && provision avg
 ````
 
 Accept all the defaults and skip the setup.
