@@ -1,26 +1,24 @@
 Welcome to Mail-Toaster-6
 
-# Install
+Mail Toaster 6 splits the mail server components into microservices and deploys each within a FreeBSD jail. The jails include:
 
-The principal difference between Mail::Toaster 5 and MT6 is splitting components into microservices and deploying each within a FreeBSD jail.
-
-IP   |  Jail
------|---------
-3 | DNS
-4 | MySQL (database)
-5 | ClamAV (anti-virus)
-6 | SpamAssassin (anti-spam)
-7 | dspam (anti-spam)
-8 | vpopmail (virtual domain manager, web admin)
-9 | Haraka (a high performance MTA with powerful filtering abilities)
-10 | webmail
-11 | monitor (munin / nagios / etc.)
-12 | haproxy (http HA proxy)
-13 | rspamd (anti-spam)
-14 | AVG (anti-virus)
-15 | Dovecot (IMAP & POP3)
-16 | Redis (SpamAssassin, Haraka)
-17 | GeoIP (SpamAssassin, Haraka)
+IP   |  Jail   | Purpose
+-----|---------|---------
+3  | DNS       | Fast local caching + local settings
+4  | MySQL (database) | see [MySQL](MySQL)
+5  | ClamAV    | Anti-virus
+6  | SpamAssassin | Anti-spam
+7  | dspam     | Anti-spam
+8  | vpopmail | virtual domain manager, web admin
+9  | Haraka  | high performance MTA with powerful filtering abilities
+10 | webmail | web access for users to send/receive email
+11 | monitor | munin / nagios / etc.
+12 | haproxy | http routing & TLS termination
+13 | rspamd  | anti-spam
+14 | AVG    | anti-virus
+15 | Dovecot | IMAP & POP3
+16 | Redis  | high speed key-value store
+17 | GeoIP  | determine geographic location of email senders
 
 # Why microservices?
 
