@@ -2,8 +2,7 @@
 
 
 ```sh
-fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/provision-clamav.sh
-sh provision-clamav.sh
+. mail-toaster.sh && provision clamav
 ```
 
 [Sample Output](https://gist.github.com/msimerson/e4db121839ca537615d8)
