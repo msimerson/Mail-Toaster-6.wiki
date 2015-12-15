@@ -1,13 +1,13 @@
 ## create jail 'dns'
 
+Having fast reliable DNS is critical for reliable email. In addition, this local server has settings for the service jails installed.
+
 To include additional local-data, save it in the file ~/unbound.conf.local. When provisioning a new DNS jail, and it will get included in the unbound installation.
 
 
 ```sh
 . mail-toaster.sh && provision dns
 ```
-
-[Sample output](https://gist.github.com/msimerson/81013613e1d4ba20913d)
 
 ### What happens:
 
