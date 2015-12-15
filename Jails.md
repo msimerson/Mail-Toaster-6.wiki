@@ -1,4 +1,6 @@
-# The services
+### The services
+
+In the order they should be built.
 
 IP | Service | Command | Sample Output
 --:| --------|---------|--------------
