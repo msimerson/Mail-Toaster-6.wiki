@@ -12,7 +12,7 @@ IP | Service | Command | Sample Output
 17 | [GeoIP](GeoIP) | `provision geoip`  | [geoip](https://gist.github.com/msimerson/7ac977d17d33dad474fb)
 6  | [SpamAssassin](SpamAssassin) | `provision spamassassin` | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
 13  | [Rspamd](Rspamd) | `provision rspamd`  | [rspamd](https://gist.github.com/msimerson/3d41a5627476abd2e079)
-7  | ~~[dspam](dspam)~~ | |
+7  | ~~[dspam](dspam)~~ | todo | [dspam](https://gist.github.com/msimerson/df6710f2f4fcecb33a44)
 8  | [Vpopmail](vpopmail) | `provision vpopmail` | [vpopmail](https://gist.github.com/msimerson/84450475bfed45ff1c59)
 15 | [Dovecot](Dovecot) | `provision dovecot` | [dovecot](https://gist.github.com/msimerson/0fcd0900cb92c3e8fc7a)
 9  | [Haraka](Haraka) | `provision haraka`  | [haraka](https://gist.github.com/msimerson/d0756f0151afd9e29649)
