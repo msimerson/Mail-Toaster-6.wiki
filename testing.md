@@ -3,7 +3,7 @@
 
 `swaks --to postmaster@$TOASTER_MAIL_DOMAIN --server $TOASTER_HOSTNAME`
 
-= Check emails with POP3 & IMAP =
+### Check emails with POP3 & IMAP
 
 If the webmail tests worked, then IMAP logins are working. Continue by testing by configuring a MUA such as Apple Mail, Thunderbird, or Outlook to retrieve messages using both POP3 and IMAP connections. 
 
