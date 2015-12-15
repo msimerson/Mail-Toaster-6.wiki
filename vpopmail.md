@@ -1,8 +1,8 @@
-## create jail 'vpopmail'
+Vpopmail is a virtual domain manager with an ecosystem of tools (like maildrop & qmailadmin) built around it. It's mature software that still works reasonably well.
 
+## create jail 'vpopmail'
 
 ```sh
 . mail-toaster.sh && provision vpopmail
 ```
 
-[Sample output](https://gist.github.com/msimerson/84450475bfed45ff1c59)
