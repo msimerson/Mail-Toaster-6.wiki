@@ -9,4 +9,4 @@ GeoIP is used to determine the geographic location of email senders.
 ### Used by
 
 * spamassassin
-* haraka (geoip plugin)
+* haraka (geoip & karma plugins)
