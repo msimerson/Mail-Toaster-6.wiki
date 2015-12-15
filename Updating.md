@@ -2,6 +2,8 @@ The procedure to update a service jail is to provision a new one. The procedures
 
 ### FreeBSD security updates
 
+After a FreeBSD security release, the base jail needs to get updated and a new snapshot with the patches applied is created. After this step, all future provision operations will be based off the newly updated base snapshot.
+
 ```sh
 sudo sh
 export TOASTER_HOSTNAME=mail.example.com
@@ -11,4 +13,4 @@ provision host
 provision base
 ```
 
-These steps will update the FreeBSD host with the latest security patches as well as an updated `base` ZFS snapshot. 
+Then provision anew any jails affected by the security updates. 
