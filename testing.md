@@ -158,3 +158,4 @@ get_public_ip && echo http://$PUBLIC_IP4/
 
 Point a web browser at your servers public IP and you should be treated to a HTML 5 index page with links to the web interfaces of installed applications.
 
+![Roundcube Image](https://cloud.githubusercontent.com/assets/261635/11802895/472dfcfa-a2aa-11e5-9283-9d9770ea47c3.png)
