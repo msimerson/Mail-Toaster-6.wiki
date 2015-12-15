@@ -1,6 +1,6 @@
 ### The services
 
-In the order they should be built.
+In the order they should be built. The links in the service column are to pages with more information and details.
 
 IP | Service | Command | Sample Output
 --:| --------|---------|--------------
