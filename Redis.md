@@ -1,11 +1,10 @@
+Redis is an extremely fast key-value store.
+
 ## create jail 'redis'
 
 ```sh
 . mail-toaster.sh && provision redis
 ```
-
-[Sample output](https://gist.github.com/msimerson/102d5c1fc4c520799535)
-
 
 ### Used by
 
