@@ -1,6 +1,6 @@
 The procedure to update a service jail is to provision a new one. The procedures for how to do so are:
 
-### FreeBSD security updates
+### FreeBSD OS security updates
 
 After a FreeBSD security release, the base jail needs to get updated and a new snapshot with the patches applied is created. After this step, all future provision operations will be based off the newly updated base snapshot.
 
@@ -14,3 +14,7 @@ provision base
 ```
 
 Then provision anew any jails affected by the security updates. 
+
+### Port/package security updates
+
+Provision anew any jails affected by the security updates. 
