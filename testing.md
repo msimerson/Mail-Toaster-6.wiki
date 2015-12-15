@@ -140,10 +140,21 @@ quit
 
 I've got two messages in my inbox.
 
+### IMAP SSL
+
+Same as above but with TLS encryption:
+
+```sh
+openssl s_client -connect $(get_jail_ip dovecot):993
+```
+
 ### webmail
+
+Get the URL to your server to copy/paste into your web browser:
 
 ```sh
 get_public_ip && echo http://$PUBLIC_IP4/
 ```
 
 Point a web browser at your servers public IP and you should be treated to a HTML 5 index page with links to the web interfaces of installed applications.
+
