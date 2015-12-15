@@ -4,25 +4,6 @@ Welcome to Mail Toaster 6
 
 Mail Toaster 6 is a modern take on an [old](https://www.tnpi.net/wiki/MT_History) design. In version 6, each component is thinly provisioned in a FreeBSD jail. This is referred to as a *microservices architecture* and is the basis behind container formats such as Docker. FreeBSD 11 will have baked-in [Docker support](https://wiki.freebsd.org/Docker).
 
-# The services
-
-IP   |  Name  | Purpose
------|---------|---------
-3  | DNS       | Fast local caching + local settings
-4  | MySQL     | Database, see [MySQL](MySQL)
-5  | ClamAV    | anti-virus
-6  | SpamAssassin | anti-spam
-7  | dspam     | anti-spam
-8  | vpopmail | virtual domain manager, web admin
-9  | Haraka  | high performance MTA with powerful filtering abilities
-10 | webmail | web access for users to send/receive email
-11 | monitor | munin / nagios / etc.
-12 | haproxy | http routing & TLS termination
-13 | rspamd  | anti-spam
-14 | AVG    | anti-virus
-15 | Dovecot | IMAP & POP3
-16 | Redis  | high speed key-value store
-17 | GeoIP  | determine geographic location of email senders
 
 # Why microservices?
 
