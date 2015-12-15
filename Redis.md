@@ -11,5 +11,5 @@ Redis is an extremely fast key-value store.
 DB ID  |  service  | detail
 ------:|-----------|--------
 0 | rspamd | dmarc report data
-1 | haraka | result_store, greylisting & karma plugins
+1 | haraka | result_store, several plugins including karma, dnsbl (stats), greylist, rate_limit, rcpt_to.routes, and tls.
 2 | spamassassin | bayes db
