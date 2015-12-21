@@ -10,7 +10,7 @@ IP | Service | Command | Required | Sample Output
 5  | [ClamAV](ClamAV) | `provision clamav` | x | [clamav](https://gist.github.com/msimerson/e4db121839ca537615d8)
 14 | [AVG](AVG)     | `provision avg`    |   | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
 17 | [GeoIP](GeoIP) | `provision geoip`  | x | [geoip](https://gist.github.com/msimerson/7ac977d17d33dad474fb)
-6  | [SpamAssassin](SpamAssassin) | `provision spamassassin` | x | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
+6  | [SpamAssassin](SpamAssassin) | `provision spamassassin` |   | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
 13  | [Rspamd](Rspamd) | `provision rspamd`  |   | [rspamd](https://gist.github.com/msimerson/3d41a5627476abd2e079)
 7  | ~~[dspam](dspam)~~ | todo |    | [dspam](https://gist.github.com/msimerson/df6710f2f4fcecb33a44)
 8  | [Vpopmail](vpopmail) | `provision vpopmail` | x | [vpopmail](https://gist.github.com/msimerson/84450475bfed45ff1c59)
