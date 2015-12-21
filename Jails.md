@@ -4,7 +4,7 @@ In the order they should be built. The links in the service column are to pages 
 
 IP | Service | Command | Required | Sample Output
 --:| --------|---------|--------|-----------------
-3  | [DNS](DNS)   | `provision dns`    |[x]| [dns](https://gist.github.com/msimerson/81013613e1d4ba20913d)
+3  | [DNS](DNS)   | `provision dns`    |-[x]| [dns](https://gist.github.com/msimerson/81013613e1d4ba20913d)
 4  | [MySQL](MySQL) | `provision mysql`  | [mysql](https://gist.github.com/msimerson/2ea2e5a986bb7f9e5b97)
 16 | [Redis](Redis) | `provision redis`  | [redis](https://gist.github.com/msimerson/102d5c1fc4c520799535)
 5  | [ClamAV](ClamAV) | `provision clamav` | [clamav](https://gist.github.com/msimerson/e4db121839ca537615d8)
