@@ -36,8 +36,9 @@ TOASTER_MYSQL | 1 |
 ## Prepare the Host
 
 ```sh
+export TOASTER_SITE=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
 pkg install -y ca_root_nss \
-  && fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/mail-toaster.sh \
+  && fetch $TOASTER_SITE/mail-toaster.sh \
   && . mail-toaster.sh \
   && provision host
 ```
