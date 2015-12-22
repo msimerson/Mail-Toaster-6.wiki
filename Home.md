@@ -20,7 +20,7 @@ Mail Toaster owners need to be competent system administrators as [support](http
     * Each VM has only the software it needs, reducing dependency chains.
     * the webmail apps and PHP are deployed in their own jail.
     * SpamAssassin and its many perl modules are in their own.
-* **Consistent environments**: replacing upgrades with new deployments keeps environments consistent and up-to-date. See [Snowflake Server](http://martinfowler.com/bliki/SnowflakeServer.html).
+* **Consistent environments**: fresh deployments (vs upgrades) keeps environments consistent and up-to-date. See [Snowflake Server](http://martinfowler.com/bliki/SnowflakeServer.html).
 * **Flexibility**:
     * skip / ignore services you don't want/need.
     * use nginx for PHP web services, lighttpd for CGI, and Apache for ... uh...legacy stuff.
