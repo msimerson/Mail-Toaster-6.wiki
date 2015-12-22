@@ -25,7 +25,7 @@ Mail Toaster owners need to be competent system administrators as [support](http
     * skip / ignore services you don't want/need.
     * use nginx for PHP web services, lighttpd for CGI, and Apache for ... uh...legacy stuff.
 * **Scalability**: scale just the components that need it.
-    * need greater SpamAssassin throughput? Spin up another instance and load balance the requests.
+    * need greater SpamAssassin throughput? Tune it! Need more? Spin up another instance and load balance the requests.
     * move the mail store onto your SAN
     * put HAproxy on a pair of load balanced servers
 * **Security**: services are isolated into VMs and are now network services. Service isolation helps limit the ability of attackers to escalate vulnerabilities.
