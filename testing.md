@@ -1,6 +1,6 @@
 ## create jail 'monitoring'
 
-Keep all the testing and monitoring junk in a jail.
+Keep all the testing and monitoring stuff in a jail.
 
 ```sh
 . mail-toaster.sh && sh provision monitor
@@ -14,7 +14,7 @@ Send an email with swaks:
 jexec monitor swaks -to postmaster@$TOASTER_MAIL_DOMAIN -server $(get_jail_ip haraka)
 === Trying 172.16.15.9:25...
 === Connected to 172.16.15.9.
-<-  220 haraka ESMTP Haraka 2.7.0 ready
+<-  220 haraka ESMTP Haraka 2.7.2 ready
  -> EHLO monitor
 <-  250-haraka Hello monitor [172.16.15.11], Haraka is at your service.
 <-  250-PIPELINING
