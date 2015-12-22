@@ -8,7 +8,7 @@ Mail Toaster 6 is a modern take on a [mature](https://www.tnpi.net/wiki/MT_Histo
 
 System Administrators who desire a turnkey virtualized email solution. Mail Toaster is frequently used by service providers who need delegated administration for their clients, each of who have their own domain. Mail Toaster permits each domain owner to manage their domains users, aliases, forwards, and email lists.
 
-Mail Toaster owners need to be competent system administrators as [purchased support](https://www.tnpi.net/support/) is available on a best-effort basis.
+Mail Toaster owners need to be competent system administrators as [support](https://www.tnpi.net/wiki/Help:Contents) is available on a best-effort basis.
 
 # Why microservices?
 
