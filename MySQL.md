@@ -27,3 +27,9 @@ SpamAssassin | per-user prefs | Allows users to edit SA prefs from webmail
 Roundcube    | User prefs & Address book | Can use Sqlite instead
 Squirrelmail | User prefs & Address book | Can use files instead
 Dspam        | Bayes Storage | Anyone using dspam (not well supported)
+
+### Tuning MySQL
+
+If you use MySQL heavily (say, user DB for thousands of users, or with dspam, then be sure to tune MySQL for higher performance as it can make a profound difference. Install mytop and mysqltuner and get familiar with them.
+
+`pkg install -y mytop mysqltuner`
