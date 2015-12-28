@@ -6,3 +6,4 @@
 - [testing](testing)
 - [Migrating](Migrating)
 - [Updating](Updating)
+- [FAQ](FAQ)
