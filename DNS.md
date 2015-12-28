@@ -27,6 +27,18 @@ To include additional local-data, save it in the file ~/unbound.conf.local. When
 
 The default cache size is 4MB. If your server is busy (more than one connection per second), raise that to 64MB. Very large sites that receive dozens of concurrent email connections should start at 256MB. One way to optimize the cache size is to install the munin plugin (a build option in the unbound port). Then look at the munin graphs for "Number of queries dropped due to lack of space." If that number is greater than zero, increase the cache size.
 
+### upstream caches
+
+If you have local DNS caches on your network, tell unbound to send queries to them instead of fetching DNS answers from the internet.
+
+````
+forward-zone:
+       name: "."
+       forward-first: yes
+       forward-addr: N.N.1.N
+       forward-addr: N.N.2.N
+````
+
 ### Threads & libevent
 
 Unbound crashes on very high traffic sites have been witnessed. In each case, rebuilding unbound without Threads and libevent has proven reliable. This requires building unbound from ports.
