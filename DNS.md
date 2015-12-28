@@ -22,3 +22,19 @@ To include additional local-data, save it in the file ~/unbound.conf.local. When
 - existing `dns` filesystem is renamed to dns.last
 - staging filesystem is renamed to `dns`
 - new `dns` jail is started
+
+### cache sizing
+
+The default cache size is 4MB. If your server is busy (more than one connection per second), raise that to 64MB. Very large sites that receive dozens of concurrent email connections should start at 256MB. One way to optimize the cache size is to install the munin plugin (a build option in the unbound port). Then look at the munin graphs for "Number of queries dropped due to lack of space." If that number is greater than zero, increase the cache size.
+
+### Threads & libevent
+
+Unbound crashes on very high traffic sites have been witnessed. In each case, rebuilding unbound without Threads and libevent has proven reliable. This requires building unbound from ports.
+
+```sh
+grep unbound /etc/make.conf || cat << EO_UNBOUND >> /etc/make.conf
+dns_unbound_SET=DOCS
+dns_unbound_UNSET=THREADS
+EO_UNBOUND
+make -C /usr/ports/dns/unbound deinstall install clean
+```
