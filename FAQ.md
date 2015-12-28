@@ -2,7 +2,7 @@
 
 * GitHub! (issue tracking & PRs)
 * a lot less copy/paste!
-* more automation (plenty of "do ... tasks scripted away)
+* more automation (plenty of "do ..." tasks scripted away)
 * fewer file downloads (replaced by here docs and build-as-we-go provisioning)
 * pkg caching (avoids redundant pkg downloads when provisioning)
 * dns
