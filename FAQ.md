@@ -1,5 +1,6 @@
 ### What has changed since [the tnpi wiki](https://www.tnpi.net/wiki/MT6_Virtual) instructions?
 
+* GitHub! (issue tracking & PRs)
 * a lot less copy/paste!
 * more automation (plenty of "do ... tasks scripted away)
 * fewer file downloads (replaced by here docs and build-as-we-go provisioning)
