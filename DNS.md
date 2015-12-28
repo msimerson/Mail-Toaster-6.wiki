@@ -23,6 +23,8 @@ To include additional local-data, save it in the file ~/unbound.conf.local. When
 - staging filesystem is renamed to `dns`
 - new `dns` jail is started
 
+See an [example build](https://gist.github.com/msimerson/81013613e1d4ba20913d) for complete details.
+
 ### cache sizing
 
 The default cache size is 4MB. If your server is busy (more than one connection per second), raise that to 64MB. Very large sites that receive dozens of concurrent email connections should start at 256MB. One way to optimize the cache size is to install the munin plugin (a build option in the unbound port). Then look at the munin graphs for "Number of queries dropped due to lack of space." If that number is greater than zero, increase the cache size.
