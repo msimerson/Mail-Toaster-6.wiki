@@ -39,6 +39,8 @@
 
 # add firewall rules with the jails they serve
 
+This would make it conceptually simpler to replace an entire jail with an alternative (dovecot -> courier-imap, unbound -> BIND, haraka -> ASSP, etc). Each jail would still have a dedicated IP and the presence of port mappings would determine traffic routing.
+
 - [ ] host adds NAT for all jails
 - [ ] haraka jail adds ports 25, 464, & 587
 - [ ] webjail jail adds ports 80, 443
