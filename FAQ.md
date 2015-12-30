@@ -2,7 +2,7 @@
 
 * A lightly used server: 2GB. Use only one virus and spam scanner, reduce zfs.arc_max, set node to aggressively garbage collect.
 * A small server with a few hundred users: 4GB would be just right.
-* Everyone else: 8GB
+* Everyone else: 8GB min, 16GB is great, more than 32 is future-proofing.
 
 Large RAM consumers:
 
