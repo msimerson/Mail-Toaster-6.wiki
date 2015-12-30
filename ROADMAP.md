@@ -9,12 +9,14 @@
     - [ ] roundcube [sauserprefs](https://plugins.roundcube.net/packages/johndoh/sauserprefs)
 - [ ] dovecot sieve
     - [ ] [roundcube plugin sieverules](https://plugins.roundcube.net/packages/johndoh/sieverules)
-- [ ] jail tests, beef up
-    - [ ] add "required processes" function
-    - [ ] add "required port listeners" function
-    - [ ] check for log errors
-    - [ ] pretty success / error reporting
-    - [ ] a "test all jails" wrapper
+
+# jail tests
+
+- [ ] add "required processes" function
+- [ ] add "required port listeners" function
+- [ ] check for log errors
+- [ ] pretty success / error reporting
+- [ ] a "test all jails" wrapper
 
 # index page login
 
