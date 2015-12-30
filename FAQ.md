@@ -1,3 +1,21 @@
+### How much RAM is needed?
+
+* A lightly used server: 2GB. Use only one virus and spam scanner, reduce zfs.arc_max, set node to aggressively garbage collect.
+* A small server with a few hundred users: 4GB would be just right.
+* Everyone else: 8GB
+
+Large RAM consumers:
+
+* ZFS: 1+ GB  (see vfs.zfs.arc_max)
+* haraka (node.js): 1GB (see --max_old_space_size)
+* clamd: 712MB
+* mysql: 600MB
+* AVG: 300MB
+* rspamd: 263MB
+* spamassassin: 200MB
+
+A good cloud based server (VPS/VM/jail) that satisfies these requirements should run about $40/mo. A server which greatly exceeds these requirements (48GB RAM, 8 Xeon cores, 3-4 disks) runs about $400 on eBay.
+
 ### What has changed since [the tnpi wiki](https://www.tnpi.net/wiki/MT6_Virtual) instructions?
 
 * GitHub! (issue tracking & PRs)
@@ -23,4 +41,3 @@
 ### What features are coming?
 
 See the [Roadmap](https://github.com/msimerson/Mail-Toaster-6/blob/master/ROADMAP.md)
-
