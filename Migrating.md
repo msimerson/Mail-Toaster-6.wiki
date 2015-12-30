@@ -24,4 +24,4 @@ jexec mysql mysql -e "UPDATE roundcubemail.users SET mail_host='172.16.15.15' WH
 
 ### Ezmlm Lists
 
-When migrating moderated email lists, it may be necessary to unsub all the existing subscribers and resubscribe them, as well as the moderators. All subscribers can be listed with `ezmlm-list dir` and all moderators can be listed with `/usr/local/bin/ezmlm-list dir mod`. Then manually remove existing subscribers with `rm dir/subscribers/*` and add them back with `ezmlm-sub`.
+When migrating moderated email lists, it may be necessary to unsub all the existing subscribers and resubscribe them, as well as the moderators. All subscribers can be listed with `ezmlm-list dir` and all moderators can be listed with `ezmlm-list dir mod`. Then manually remove existing subscribers with `rm dir/subscribers/*` and add them back with `ezmlm-sub`.
