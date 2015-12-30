@@ -40,4 +40,4 @@ A good cloud based server (VPS/VM/jail) that satisfies these requirements should
 
 ### What features are coming?
 
-See the [Roadmap](https://github.com/msimerson/Mail-Toaster-6/blob/master/ROADMAP.md)
+See the [Roadmap](https://github.com/msimerson/Mail-Toaster-6/wiki/ROADMAP)
