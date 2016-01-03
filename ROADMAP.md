@@ -17,6 +17,8 @@
 - [ ] check for log errors
 - [ ] pretty success / error reporting
 - [ ] a "test all jails" wrapper
+- [ ] test SPF in DNS has our IP
+- [ ] test DKIM public key is published
 
 # index page login
 
