@@ -27,13 +27,14 @@
 # Logs
 
 * [ ] Smarter log handling ideas:
-    * [ ] centralized logging via syslog on host
+    * [x] centralized logging via syslog on host
     * [ ] feed logs into elasticsearch / splunk / etc.
 
 # Reduced footprint
 
-- [ ] disable cron in jails where not beneficial
-- [ ] disable syslog in jails where not beneficial
+- [ ] disable cron in jails? (only cron tasks in jails are periodic)
+    - run periodic tasks in each jail from the host?
+- [ ] ~~disable syslog in jails where not beneficial~~
 
 # simpler mail routing
 
