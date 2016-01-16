@@ -11,7 +11,7 @@ you only have one disk, use the default stripe method. A mirrored pair of SSD di
 
 ## Set REQUIRED env variables
 
-*Do* use valid settings here!
+**Do** use valid settings here!
 
 ```sh
 sudo sh
