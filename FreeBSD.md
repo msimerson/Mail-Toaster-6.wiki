@@ -21,7 +21,7 @@ export TOASTER_MAIL_DOMAIN=example.com
 
 ## Consider these settings
 
-Customize them by exporting them.
+These are the settings you get if you do nothing. To customize, export your preferred values.
 
 Setting | Default |
 --------|---------|
