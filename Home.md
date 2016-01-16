@@ -41,7 +41,7 @@ Mail Toaster owners need to be competent system administrators as [support](http
     * jails provide sufficient isolation / multi-tenancy support
     * but not as much as a hypervisor
 
-Jails (and Solaris Containers) fall in between the high expense but excellent isolation of a hypervisor and the low expensive but poor isolation of a docker / linux container. All great tools, with each serving their niches very, very well.
+Jails (and Solaris Containers) are between the high expense but excellent isolation of a hypervisor and the low expense but poor isolation of a docker / linux container. All great tools, with each serving their niches very, very well.
 
 
 # Install [Host OS](FreeBSD)
