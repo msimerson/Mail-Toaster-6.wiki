@@ -41,3 +41,7 @@ A good cloud based server (VPS/VM/jail) that satisfies these requirements should
 ### What features are coming?
 
 See the [Roadmap](https://github.com/msimerson/Mail-Toaster-6/wiki/ROADMAP)
+
+### Where did my old jail go?
+
+When you provision a new jail the old filesystem gets renamed to $name.last. It remains until you provision that jail again (or manually destroy it). If you provision a new jail and it doesn't work properly, you can always restore the last working version.
