@@ -12,23 +12,7 @@ Mail Toaster owners need to be competent system administrators as [support](http
 
 # Why microservices?
 
-* Each service (aka. deployment unit) is now tiny and easy to deploy.
-* No more upgrades! Deployments are fast and easy, so deploy newer jails and tear down old ones.
-    * data persists on a dedicated *data* volume
-    * just in case, the most recent service file system persists as $service.last (ex: dns.last, redis.last)
-* Easier administration:
-    * Each VM has only the software it needs, reducing dependency chains.
-    * the webmail apps and PHP are deployed in their own jail.
-    * SpamAssassin and its many perl modules are in their own.
-* **Consistent environments**: fresh deployments (vs upgrades) keeps environments consistent and up-to-date. See [Snowflake Server](http://martinfowler.com/bliki/SnowflakeServer.html).
-* **Flexibility**:
-    * skip / ignore services you don't want/need.
-    * use nginx for PHP web services, lighttpd for CGI, and Apache for ... uh...legacy stuff.
-* **Scalability**: scale just the components that need it.
-    * need greater SpamAssassin throughput? Tune it! Need more? Spin up another instance and load balance the requests.
-    * move the mail store onto your SAN
-    * put HAproxy on a pair of load balanced servers
-* **Security**: services are isolated into VMs and are now network services. Service isolation helps limit the ability of attackers to escalate vulnerabilities.
+See the [FAQ](FAQ)
 
 # Why Jails?
 
