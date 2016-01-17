@@ -22,7 +22,10 @@
 
 # index page login
 
-* [ ] After successful login with postmaster@`local_domain`, enable additional privileges.
+* [ ] After successful login with postmaster@`local_domain`
+* when logged in as postmaster, enable additional privileges such as:
+    * rspamd
+    * Haraka/watch
 
 # Logs
 
