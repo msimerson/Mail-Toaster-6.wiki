@@ -12,7 +12,7 @@ Mail Toaster owners need to be competent system administrators as [support](http
 
 # Why microservices?
 
-See the [FAQ](FAQ)
+See the [FAQ entry](FAQ#why-microservices)
 
 # Why Jails?
 
