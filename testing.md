@@ -3,7 +3,7 @@
 Keep all the testing and monitoring stuff in a jail.
 
 ```sh
-. mail-toaster.sh && sh provision monitor
+. mail-toaster.sh && provision monitor
 ```
 
 ### Test SMTP
