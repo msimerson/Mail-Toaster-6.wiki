@@ -25,6 +25,7 @@ See the [FAQ entry](FAQ#why-microservices)
     * jails provide sufficient isolation / multi-tenancy support
     * but not as much as a hypervisor
 * jails are simpler and faster to administer than full VMs
+* a single ports tree can be updated once (daily) and shared by all jails
 
 Jails (and Solaris Containers) are between the high expense but excellent isolation of a hypervisor and the low expense but poor isolation of a docker / linux container. All great tools, with each serving their niches very, very well.
 
