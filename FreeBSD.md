@@ -17,7 +17,7 @@ you only have one disk, use the default stripe method. A mirrored pair of SSD di
 sudo sh
 pkg install -y ca_root_nss
 export TOASTER_SITE=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
-fetch $TOASTER_SITE/mail-toaster.sh && mail-toaster.sh
+fetch $TOASTER_SITE/mail-toaster.sh && sh mail-toaster.sh
 ```
 
 After running this command, you will have a new mail-toaster.conf file. Edit the file and customize **at least** the two following settings:
