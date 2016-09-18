@@ -15,6 +15,7 @@ you only have one disk, use the default stripe method. A mirrored pair of SSD di
 
 ```sh
 sudo sh
+pkg install -y ca_root_nss
 export TOASTER_SITE=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
 fetch $TOASTER_SITE/mail-toaster.sh && mail-toaster.sh
 ```
@@ -43,9 +44,7 @@ TOASTER_MYSQL | 1 |
 ## Prepare the Host
 
 ```sh
-pkg install -y ca_root_nss \
-  && . mail-toaster.sh \
-  && provision host
+. mail-toaster.sh && provision host
 ```
 
 [Sample output](https://gist.github.com/msimerson/ec7fb081203e89e9970e).
