@@ -6,8 +6,6 @@ After a FreeBSD security release, the base jail needs to get updated and a new s
 
 ```sh
 sudo sh
-export TOASTER_HOSTNAME=mail.example.com
-export TOASTER_MAIL_DOMAIN=example.com
 . mail-toaster.sh
 provision host
 provision base
