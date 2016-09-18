@@ -15,11 +15,19 @@ you only have one disk, use the default stripe method. A mirrored pair of SSD di
 
 ```sh
 sudo sh
-export TOASTER_HOSTNAME=mail.example.com
-export TOASTER_MAIL_DOMAIN=example.com
+export TOASTER_SITE=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
+fetch $TOASTER_SITE/mail-toaster.sh \
+  && mail-toaster.sh
 ```
 
-## Consider these settings
+After running this command, you will have a new mail-toaster.conf file. Edit the file and customize **at least** the two following settings:
+
+```
+TOASTER_HOSTNAME
+TOASTER_MAIL_DOMAIN
+```
+
+### Consider these settings
 
 These are the settings you get if you do nothing. To customize, export your preferred values.
 
@@ -36,9 +44,7 @@ TOASTER_MYSQL | 1 |
 ## Prepare the Host
 
 ```sh
-export TOASTER_SITE=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
 pkg install -y ca_root_nss \
-  && fetch $TOASTER_SITE/mail-toaster.sh \
   && . mail-toaster.sh \
   && provision host
 ```
