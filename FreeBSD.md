@@ -9,22 +9,24 @@ appropriate keyboard map (usually default), and hostname. Disable all
 the optional installs and use an automatic ZFS-on-root file system. If
 you only have one disk, use the default stripe method. A mirrored pair of SSD disks are highly recommended. Enable boot time services ssh, ntpd, and powerd.
 
-## Set REQUIRED env variables
+## Set REQUIRED settings
 
-**Do** use valid settings here!
+Install the root TLS certificates (so HTTPS works) and download the mail-toaster.sh script, that bootstraps the installation.
 
 ```sh
 sudo sh
 pkg install -y ca_root_nss
 export TOASTER_SITE=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
-fetch $TOASTER_SITE/mail-toaster.sh && sh mail-toaster.sh
+fetch $TOASTER_SITE/mail-toaster.sh
 ```
 
-When running this command, you will be prompted to set `TOASTER_HOSTNAME` and `TOASTER_MAIL_DOMAIN`. The setting will be saved to a mail-toaster.conf file. You can edit the file and customize these other settings as well:
+Run the script the first time. You will be prompted to set `TOASTER_HOSTNAME` and `TOASTER_MAIL_DOMAIN`. The setting will be saved to a mail-toaster.conf file. **Do** use valid settings!
 
-### Consider these settings
+```sh
+sh mail-toaster.sh
+```
 
-These are the settings you get by default. To customize, edit mail-toaster.conf setting your preferred values.
+You can edit mail-toaster.conf and customize these other settings as well:
 
 Setting | Default |
 --------|---------|
