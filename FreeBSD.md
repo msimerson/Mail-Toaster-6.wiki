@@ -16,8 +16,7 @@ Install the root TLS certificates (so HTTPS works) and download the mail-toaster
 ```sh
 sudo sh
 pkg install -y ca_root_nss
-export TOASTER_SITE=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master
-fetch $TOASTER_SITE/mail-toaster.sh
+fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/mail-toaster.sh
 ```
 
 Run the script the first time. You will be prompted to set `TOASTER_HOSTNAME` and `TOASTER_MAIL_DOMAIN`. The setting will be saved to a mail-toaster.conf file. **Do** use valid settings!
