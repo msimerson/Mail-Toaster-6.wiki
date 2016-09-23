@@ -20,16 +20,11 @@ export TOASTER_SITE=https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/m
 fetch $TOASTER_SITE/mail-toaster.sh && sh mail-toaster.sh
 ```
 
-After running this command, you will have a new mail-toaster.conf file. Edit the file and customize **at least** the two following settings:
-
-```
-TOASTER_HOSTNAME
-TOASTER_MAIL_DOMAIN
-```
+When running this command, you will be prompted to set `TOASTER_HOSTNAME` and `TOASTER_MAIL_DOMAIN`. The setting will be saved to a mail-toaster.conf file. You can edit the file and customize these other settings as well:
 
 ### Consider these settings
 
-These are the settings you get if you do nothing. To customize, export your preferred values.
+These are the settings you get by default. To customize, edit mail-toaster.conf setting your preferred values.
 
 Setting | Default |
 --------|---------|
