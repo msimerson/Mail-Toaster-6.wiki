@@ -16,3 +16,9 @@ Then provision anew any jails affected by the security updates.
 ### Port/package security updates
 
 Provision anew any jails affected by the security updates. 
+
+## Changes
+
+### Haraka
+
+* config directory moved from /usr/local/haraka to /data
