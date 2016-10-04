@@ -17,8 +17,12 @@ Then provision anew any jails affected by the security updates.
 
 Provision anew any jails affected by the security updates. 
 
-## Changes
+# Changes
 
 ### Haraka
 
 * config directory moved from /usr/local/haraka to /data
+
+### Dovecot
+
+* config directory moved to /data/dovecot/etc
