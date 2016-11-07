@@ -26,3 +26,9 @@ Provision anew any jails affected by the security updates.
 ### Dovecot
 
 * config directory moved to /data/dovecot/etc
+
+### ClamAV unofficial
+
+* older versions (pre 5.4.1 MT6 update) preserved clamav-unofficial-sigs.conf. That file no longer exists.
+* newer versions instead have a user.conf file which **is** preserved now.
+* so, manually copy local changes from clamav-unofficial-sigs.conf to user.conf
