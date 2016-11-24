@@ -17,3 +17,10 @@ Create interface lo1
 Type ifconfig and make sure you see lo1. It won't yet have an address. It will get an address later in the build of your sparkling brand new MT6
 
 Now you can run `. mail-toaster.sh && provision host`
+
+If you installed FreeBSD 10.3-RELEASE, provision host will modify kernel. I suggest you reboot and re-run the following:
+
+`sudo sh`  
+`sh mail-toaster.sh`  
+`. mail-toaster.sh && provision host`  
+You can now continue with `provision base`
