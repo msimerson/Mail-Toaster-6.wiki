@@ -6,6 +6,7 @@ After a FreeBSD security release, the base jail needs to get updated and a new s
 
 ```sh
 sudo sh
+fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/mail-toaster.sh
 . mail-toaster.sh
 provision host
 provision base
