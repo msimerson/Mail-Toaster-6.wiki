@@ -14,6 +14,11 @@ provision base
 
 Then provision anew any jails affected by the security updates. 
 
+# Notes
+
+- `provision host` needs the jails to be stopped (`service jail stop`)
+- it's often safe to skip `provision host`, see Changes 
+
 ### Port/package security updates
 
 Provision anew any jails affected by the security updates. 
