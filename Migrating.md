@@ -14,6 +14,19 @@ If using MySQL for the vpopmail database, copy over the database from old to new
 ssh old-mail.example.com mysqldump vpopmail | jexec mysql mysql vpopmail
 ```
 
+### qmail
+
+Rsync over the qmail control files:
+
+```sh
+export OLDTOASTER="old-mail.example.com"
+export RSYNCARGS="-av --delete"
+
+rsync $RSYNCARGS $OLDTOASTER:/usr/local/vpopmail/domains/ /data/vpopmail/domains/
+rsync $RSYNCARGS $OLDTOASTER:/var/qmail/control/ /data/vpopmail/qmail-control/
+rsync $RSYNCARGS $OLDTOASTER:/var/qmail/users/ /data/vpopmail/qmail-users/
+```
+
 ### Roundcube Users
 
 In previous versions of Mail-Toaster, the connections from roundcube to dovecot were on localhost. In MT6, roundcube connects to dovecot on (by default) 172.16.15.15. It is necessary to run a query to update the old roundcube users to match their future logins.
