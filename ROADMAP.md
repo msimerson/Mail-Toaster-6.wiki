@@ -5,15 +5,15 @@
 - [ ] IPv6 support
 - [ ] when MYSQL=1, configure
     - [ ] spamassassin mysql user prefs
-    - [ ] squirrelmail SASQL plugin
+    - [x] squirrelmail SASQL plugin
     - [ ] roundcube [sauserprefs](https://plugins.roundcube.net/packages/johndoh/sauserprefs)
 - [ ] dovecot sieve
     - [ ] [roundcube plugin sieverules](https://plugins.roundcube.net/packages/johndoh/sieverules)
 
 # jail tests
 
-- [ ] add "required processes" function
-- [ ] add "required port listeners" function
+- [x] add "required processes" function
+- [x] add "required port listeners" function
 - [ ] check for log errors
 - [ ] pretty success / error reporting
 - [ ] a "test all jails" wrapper
