@@ -2,7 +2,7 @@ MySQL is useful but not strictly required. It can be disabled entirely by export
 
 ## decide for MariaDB
 
-If you want a high performance replacement for Mysql, you can also install MariaDB. Google to see the differences.
+If you want a high performance replacement for MySQL, you can also install MariaDB. Google to see the differences.
 Set the export TOASTER_MARIADB to `1` and MariaDB will be installed instead of MySQL.
 
 ## create jail 'mysql'
