@@ -28,4 +28,4 @@ Service | Command | Sample Output
 [roundcube](roundcube) | `provision roundcube` | [roundcube]()
 [rainloop](rainloop) | `provision rainloop ` | [rainloop]()
 [squirrelmail](squirrelmail) | `provision squirrelmail ` | [squirrelmail]()
-[sqwebmail](sqwebmail) | `provision sqwebmail ` | [sqwebmail]()
+[sqwebmail](sqwebmail) | `provision sqwebmail ` | [sqwebmail](https://gist.github.com/msimerson/680b58321273b144b38e7b834960c47b)
