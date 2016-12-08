@@ -18,3 +18,14 @@ Service | Command | Sample Output
 [Haproxy](Haproxy) | `provision haproxy` | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
 [webmail](webmail) | `provision webmail` | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
 [monitor](testing) | `provision monitor` | 
+
+Webmail Apps
+
+Install at least one.
+
+Service | Command | Sample Output
+--------|---------|--------|-----------------
+[roundcube](roundcube) | `provision roundcube` | [roundcube]()
+[rainloop](rainloop) | `provision rainloop ` | [rainloop]()
+[squirrelmail](squirrelmail) | `provision squirrelmail ` | [squirrelmail]()
+[sqwebmail](sqwebmail) | `provision sqwebmail ` | [sqwebmail]()
