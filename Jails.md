@@ -27,5 +27,5 @@ Service | Command | Sample Output
 --------|---------|--------|-----------------
 [roundcube](roundcube) | `provision roundcube` | [roundcube](https://gist.github.com/msimerson/41710e81130a3d5cf2955dd5fe8aadd3)
 [rainloop](rainloop) | `provision rainloop ` | [rainloop](https://gist.github.com/msimerson/f81e52f449a147cb764d838cb1da9280)
-[squirrelmail](squirrelmail) | `provision squirrelmail ` | [squirrelmail]()
+[squirrelmail](squirrelmail) | `provision squirrelmail ` | [squirrelmail](https://gist.github.com/msimerson/858d154a7c8e5ea2b28c6d8196da3f07)
 [sqwebmail](sqwebmail) | `provision sqwebmail ` | [sqwebmail](https://gist.github.com/msimerson/680b58321273b144b38e7b834960c47b)
