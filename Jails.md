@@ -19,9 +19,9 @@ Service | Command | Sample Output
 [webmail](webmail) | `provision webmail` | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
 [monitor](testing) | `provision monitor` | 
 
-Webmail Apps
+### Webmail Apps
 
-Install at least one.
+You probably want to install at least one:
 
 Service | Command | Sample Output
 --------|---------|--------|-----------------
