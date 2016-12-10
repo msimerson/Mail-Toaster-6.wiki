@@ -38,3 +38,14 @@ Provision anew any jails affected by the security updates.
 * older versions (pre 5.4.1 MT6 update) preserved clamav-unofficial-sigs.conf. That file no longer exists.
 * newer versions instead have a user.conf file which **is** preserved now.
 * so, manually copy local changes from clamav-unofficial-sigs.conf to user.conf
+
+### Webmail
+
+As of 2016-12-09, the webmail jail no longer has squirrelmail and roundcube installed within. Once webmail has been rebuilt, squirrelmail and roundcube will be broken until you build those new jails and rebuild the haproxy jail with the new config sections.
+
+- haproxy rules need updating (rebuild haproxy)
+- if squirrelmail had sqlite (default) storage, move data from webmail to squirrelmail data volume
+    - `mv /data/webmail/squirrelmail/* /data/squirrelmail/`
+- if roundcube had sqlite storage, move data from webmail to roundcube data volume
+    - `mv /data/webmail/roundcube/sqlite.db /data/roundcube/`
+- the CLI commands are untested and approximations (based on memory) of what need to be done.
