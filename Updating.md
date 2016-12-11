@@ -25,6 +25,10 @@ Provision anew any jails affected by the security updates.
 
 # Changes
 
+### unbound
+
+* if 'dns' jail was provisioned before 11 Dec 2016, the data volume MUST be added to /etc/jail.conf.
+
 ### Haraka
 
 * config directory moved from /usr/local/haraka to /data
