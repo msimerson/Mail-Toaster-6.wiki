@@ -4,4 +4,5 @@ The following items use Redis DB ids on a standard build:
 2. spamassassin
 3. haraka [karma](https://github.com/haraka/haraka-plugin-karma)
 4. haraka [limit](https://github.com/haraka/haraka-plugin-limit)
-5. rspamd
+5. Rspamd Lua Modules like dmarc
+6. Rspamd for BAYES tokens
