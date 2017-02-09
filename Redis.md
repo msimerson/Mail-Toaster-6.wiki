@@ -11,7 +11,9 @@ Redis is an extremely fast key-value store.
 DB ID  |  service  | detail
 ------:|-----------|--------
 0 | rspamd | dmarc report data
-1 | haraka | karma
+1 | haraka | (general): result_store, tls
 2 | spamassassin | bayes db
-3 | haraka | result_store, plugins: karma, tls, watch
-unspecified | haraka | plugins:  dnsbl (stats), greylist, rate_limit, rcpt_to.routes
+3 | haraka | [karma](https://github.com/haraka/haraka-plugin-karma)
+4 | haraka | [limit](https://github.com/haraka/haraka-plugin-limit)
+5 | Rspamd | Lua Modules like dmarc
+6 | Rspamd | BAYES tokens
