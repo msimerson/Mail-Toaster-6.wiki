@@ -53,3 +53,7 @@ As of 2016-12-09, the webmail jail no longer has squirrelmail and roundcube inst
 - if roundcube had sqlite storage, move data from webmail to roundcube data volume
     - `mv /data/webmail/roundcube/sqlite.db /data/roundcube/`
 - the CLI commands are untested and approximations (based on memory) of what need to be done.
+
+### Courier-IMAP
+
+There is no courier-imap support in MT6. If you haven't yet converted to Dovecot, now is the time. Have a look at [Migrating to Dovecot](https://www.tnpi.net/wiki/Migrating_to_Dovecot) on the old wiki and issue [#201](https://github.com/msimerson/Mail-Toaster-6/issues/201)
