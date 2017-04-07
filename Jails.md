@@ -3,7 +3,7 @@
 In the order they should be built. The links in the service column are to pages with more information and details.
 
 Service | Command | Sample Output
---------|---------|--------|-----------------
+--------|---------|-----------------
 [DNS](DNS)   | `provision dns`    | [dns](https://gist.github.com/msimerson/81013613e1d4ba20913d)
 [MySQL](MySQL) | `provision mysql`  | [mysql](https://gist.github.com/msimerson/2ea2e5a986bb7f9e5b97)
 [Redis](Redis) | `provision redis`  | [redis](https://gist.github.com/msimerson/102d5c1fc4c520799535)
@@ -25,7 +25,7 @@ Service | Command | Sample Output
 You probably want to install at least one:
 
 Service | Command | Sample Output
---------|---------|--------|-----------------
+--------|---------|-----------------
 [roundcube](roundcube) | `provision roundcube` | [roundcube](https://gist.github.com/msimerson/41710e81130a3d5cf2955dd5fe8aadd3)
 [rainloop](rainloop) | `provision rainloop ` | [rainloop](https://gist.github.com/msimerson/f81e52f449a147cb764d838cb1da9280)
 [squirrelmail](squirrelmail) | `provision squirrelmail ` | [squirrelmail](https://gist.github.com/msimerson/858d154a7c8e5ea2b28c6d8196da3f07)
