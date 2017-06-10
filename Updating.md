@@ -52,6 +52,7 @@ As of 2016-12-09, the webmail jail no longer has squirrelmail and roundcube inst
     - `mv /data/webmail/squirrelmail/* /data/squirrelmail/`
 - if roundcube had sqlite storage, move data from webmail to roundcube data volume
     - `mv /data/webmail/roundcube/sqlite.db /data/roundcube/`
+- if roundcube or squirrelmail used mysql, their mysql perms need updating (see #221)
 - the CLI commands are untested and approximations (based on memory) of what need to be done.
 
 ### Courier-IMAP
