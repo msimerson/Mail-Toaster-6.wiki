@@ -1,4 +1,4 @@
-### The services
+### The Services
 
 In the order they should be built. The links in the service column are to pages with more information and details.
 
@@ -8,9 +8,7 @@ Service | Command | Sample Output
 [MySQL](MySQL) | `provision mysql`  | [mysql](https://gist.github.com/msimerson/2ea2e5a986bb7f9e5b97)
 [Redis](Redis) | `provision redis`  | [redis](https://gist.github.com/msimerson/102d5c1fc4c520799535)
 [ClamAV](ClamAV) | `provision clamav` | [clamav](https://gist.github.com/msimerson/e4db121839ca537615d8)
-[AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
 [GeoIP](GeoIP) | `provision geoip`  | [geoip](https://gist.github.com/msimerson/7ac977d17d33dad474fb)
-[SpamAssassin](SpamAssassin) | `provision spamassassin` | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
 [Rspamd](Rspamd) | `provision rspamd`  | [rspamd](https://gist.github.com/msimerson/3d41a5627476abd2e079)
 [Vpopmail](vpopmail) | `provision vpopmail` | [vpopmail](https://gist.github.com/msimerson/84450475bfed45ff1c59)
 [Dovecot](Dovecot) | `provision dovecot` | [dovecot](https://gist.github.com/msimerson/0fcd0900cb92c3e8fc7a)
@@ -31,3 +29,12 @@ Service | Command | Sample Output
 [squirrelmail](squirrelmail) | `provision squirrelmail ` | [squirrelmail](https://gist.github.com/msimerson/858d154a7c8e5ea2b28c6d8196da3f07)
 [sqwebmail](sqwebmail) | `provision sqwebmail ` | [sqwebmail](https://gist.github.com/msimerson/680b58321273b144b38e7b834960c47b)
 [horde](horde) | `provision horde ` | horde
+
+### Optional Services
+
+AVG is an older less effective virus scanner than ClamAV. SpamAssassin is an older and much slower, but oft times more accurate spam filter than rspamd. 
+
+Service | Command | Sample Output
+--------|---------|-----------------
+[AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
+[SpamAssassin](SpamAssassin) | `provision spamassassin` | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
