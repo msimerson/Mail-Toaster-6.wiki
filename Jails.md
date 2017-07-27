@@ -15,7 +15,7 @@ Service | Command | Sample Output
 [Haraka](Haraka) | `provision haraka`  | [haraka](https://gist.github.com/msimerson/d0756f0151afd9e29649)
 [Haproxy](Haproxy) | `provision haproxy` | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
 [webmail](webmail) | `provision webmail` | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
-[Let's Encrypt](letsencrypt) | `provision letsencrypt` | 
+[Let's Encrypt](letsencrypt) | `provision letsencrypt` | [letsencrypt](https://gist.github.com/msimerson/)
 [monitor](testing) | `provision monitor` | 
 
 ### Webmail Apps
