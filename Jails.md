@@ -32,7 +32,7 @@ Service | Command | Sample Output
 
 ### Optional Services
 
-AVG is an older less effective virus scanner than ClamAV. SpamAssassin is an older and much slower, but oft times more accurate spam filter than rspamd. 
+See service pages for additional notes. 
 
 Service | Command | Sample Output
 --------|---------|-----------------
