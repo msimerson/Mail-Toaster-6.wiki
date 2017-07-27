@@ -1,5 +1,7 @@
 # install AVG
 
+AVG is an older less effective virus scanner than ClamAV.
+
 ````
 . mail-toaster.sh && provision avg
 ````
