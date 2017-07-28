@@ -1,4 +1,4 @@
-GeoIP is used to determine the geographic location of email senders.
+GeoIP is used to determine the geographic location of email senders. It downloads and maintains databases that contain the IP to geographic lookups. Updating the databases once a month is sufficient.
 
 ## create jail 'geoip'
 
