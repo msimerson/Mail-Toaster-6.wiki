@@ -8,6 +8,9 @@ Uses the [acme.sh]() utility to validate and install TLS certificates from [Let'
 
 [Sample output]()
 
+
+***
+
 ### Testing TLS configuration
 
 * [High Tech Bridge SSL Server Test](https://www.htbridge.com/ssl/)
