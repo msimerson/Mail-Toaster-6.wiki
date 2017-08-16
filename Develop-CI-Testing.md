@@ -23,4 +23,5 @@ The Travis-CI testing available is limited to running in Docker containers on Li
 6. `freebsd-update fetch install`
 7. `portsnap fetch extract`
 8. `service sendmail stop; sysrc sendmail_enable=NONE`
-9. `halt -p` && snapshot the VM
+9. `halt -p`
+10. snapshot the VM
