@@ -5,9 +5,16 @@ The Travis-CI testing available is limited to running in Docker containers on Li
 1. Fork the GitHub repo to your GitHub account
 2. Import your GitHub fork to your GitLab account
 3. Create a pipeline
-4. Install gitlab-runner on a host with network access to the test VM
+4. Install gitlab-runner
 5. Build a test VM
 6. Push to a gitlab branch
+
+### Install gitlab-runner
+
+Install GitLab's runner on a host with network access to the test VM. The runner will get registered with GitLab and periodically poll to see if there are new jobs to run.
+
+1. Install [GitLab Runner](https://docs.gitlab.com/runner/)
+2. Register the runner with the [SSH executor](https://docs.gitlab.com/runner/executors/ssh.html) and identify_file property
 
 ### Build a Test VM
  
