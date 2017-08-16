@@ -11,14 +11,15 @@ The Travis-CI testing available is limited to running in Docker containers on Li
 
 ### Build a Test VM
  
-1. Using your Hypervisor of choice (or bare metal, you masochist you), create a FreeBSD VM with 4GB RAM and at least 10GB of disk. During the FreeBSD install, choose no distributions and Auto ZFS partitioning.
-2. Configure SSH key based auth by installing a public key to ~/.ssh/authorized_keys and /root/.ssh/authorized_keys
+1. Using your Hypervisor of choice (or bare metal, you masochist), create a FreeBSD VM with 4GB RAM and at least 10GB of disk. During the FreeBSD install, choose no distributions and Auto ZFS partitioning.
+2. Configure SSH key based auth by installing a public key to /root/.ssh/authorized_keys
 3. Enable root logins to the VM:
-    sed -i'' 's/^#PermitRoot.*/PermitRootLogin without-password/'
+    sed -i'' 's/^#PermitRoot.*/PermitRootLogin without-password/' /etc/ssh/sshd_config
     service sshd restart
 4. Install a few useful packages:
     pkg update && pkg install -y sudo git-lite open-vm-tools-nox11 vim-lite bash
-5. Change root's shell to bash: sudo chpass -s bash root
+5. Change root's shell to bash:
+    sudo chpass -s bash root
 6. freebsd-update fetch install
 7. portsnap fetch extract
 8. service sendmail stop; sysrc sendmail_enable=NONE
