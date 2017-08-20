@@ -8,7 +8,7 @@ Haraka is a high performance MTA with powerful filtering abilities.
 
 See also the [provisioning script](https://github.com/msimerson/Mail-Toaster-6/blob/master/provision-haraka.sh).
 
-~~~~
+~~~~~~~
 
 # FAQ
 
