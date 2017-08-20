@@ -21,12 +21,12 @@ A good cloud based server (VPS/VM/jail) that satisfies these requirements should
 * GitHub! (issue tracking & PRs)
 * jail lifecycle has shortened
     * jails are now ephemeral
-    * instead of build-and-[upgrade/maintain]-each-jail, now it's build-then-rebuild
+    * instead of build-and-[upgrade/maintain]-each-jail, now it's build-use-rebuild
 * data filesystems
     * data that persists beyond the lifecycle of a jail lives in a data filesystem
     * examples: user mailboxes (/data/vpopmail), webmail prefs (/data/webmail).
 * build improvements
-    * a lot less copy/paste!
+    * much less copy/paste!
     * more automation (plenty of "do ..." tasks scripted away)
     * fewer file downloads (replaced by here docs and build-as-we-go provisioning)
     * pkg caching (avoids redundant pkg downloads when provisioning)
