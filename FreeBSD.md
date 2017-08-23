@@ -31,6 +31,7 @@ Setting | Default |
 --------|---------|
 JAIL_NET_PREFIX | 172.16.15
 JAIL_NET_INTERFACE | lo1
+JAIL_NET6 | fd7a:e5cd:1fc1:HHHH:dead:beef:cafe |
 ZFS_VOL | zroot |
 ZFS_JAIL_MNT | /jails |
 ZFS_DATA_MNT | /data  |
