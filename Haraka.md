@@ -16,4 +16,4 @@ See also the [provisioning script](https://github.com/msimerson/Mail-Toaster-6/b
 
 When used with karma, I don't want those plugins to reject because they, on occasion, throw false positives. Especially an untrained rspamd being the worse. If you've trained your rspamd and/or spamassassin and you're comfortable that their rejections are sound, then update accordingly.
 
-When clamd has the Extras enabled, it too has a "too high" false positive rate. A virus hit will nearly always cause karma to reject anyway. Again, peruse your logs/stats and decide if that's the right choice for you.
+When clamd has UNOFFICIAL enabled, it too has a "too high" false positive rate. A virus hit will nearly always cause karma to reject anyway. Again, peruse your logs/stats and decide if that's the right choice for you.
