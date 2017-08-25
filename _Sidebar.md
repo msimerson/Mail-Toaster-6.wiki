@@ -2,6 +2,7 @@
 
 - [Introduction](/msimerson/Mail-Toaster-6/wiki)
 - [FreeBSD](FreeBSD)
+- [Base](Base)
 - [Jails](Jails)
 - [testing](testing)
 - [Migrating](Migrating)
