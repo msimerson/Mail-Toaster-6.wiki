@@ -14,20 +14,7 @@ See the [FAQ entry](FAQ#why-microservices)
 
 # Why Jails?
 
-* ZFS filesystems
-* jails are extremely cheap.
-    * jails are far less resource intensive than a hypervisor (Xen, VMware, HyperV, Virtual Box)
-    * thousands of jails can be added to a single physical machine.
-    * jails are only a tiny bit more expensive than dockers
-* jails are more secure
-    * jails provide sufficient isolation / multi-tenancy support
-    * but not as much as a hypervisor
-* jails are simpler and faster to administer than full VMs
-* [composability](https://en.wikipedia.org/wiki/Composability): jails can be created, destroyed and re-created in seconds, lending themselves to light weight thinly provisioned services
-* a single ports tree can be updated once (daily) and shared by all jails
-
-Jails (and Solaris Containers) are between the high expense but excellent isolation of a hypervisor and the low expense but poor isolation of a docker / linux container. All great tools, with each serving their niches very, very well.
-
+See the [FAQ entry](FAQ#why-jails)
 
 # Install [Host OS](FreeBSD)
 
