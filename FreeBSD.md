@@ -48,28 +48,4 @@ TOASTER_MYSQL | 1 |
 
 Each install step will perform a bunch of actions and either end with an error or a proclamation of success. Do not continue until that step succeeds. If you get an error, open an [Issue](https://github.com/msimerson/Mail-Toaster-6/issues/new) and be sure to include the console session output in the issue.
 
-## create jail 'base'
-
-*Base* is an up-to-date FreeBSD jail that will be the template used to create all subsequent jails.
-
-```sh
-provision base
-```
-
-[Sample output](https://gist.github.com/msimerson/d4ae6be9e15241283f07). It may take a couple minutes to download the FreeBSD archive and extract it.
-
-If there customizations you want applied in every subsequent jail, perform them in the base jail.
-
-#### install CA $igned certificate
-
-If you have a SSL certificate purchased from a Certificate Authority, install it:
-
-```sh
-cp /path/to/private.key /etc/ssl/private/server.key
-cp /path/to/certificate.crt /etc/ssl/certs/server.crt
-cat ca-bundle >> /etc/ssl/certs/server.crt
-```
-
-Most installs can skip this step and use Let's Encrypt certificates instead.
-
-# Continue to [Jails](Jails)
+# Continue to [Base](Base)
