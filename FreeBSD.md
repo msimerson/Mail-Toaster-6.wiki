@@ -73,5 +73,3 @@ cat ca-bundle >> /etc/ssl/certs/server.crt
 Most installs can skip this step and use Let's Encrypt certificates instead.
 
 # Continue to [Jails](Jails)
-
-Using the install steps in the right side navigation bar.
