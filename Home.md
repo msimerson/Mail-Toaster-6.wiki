@@ -10,6 +10,4 @@ Mail Toaster owners need to be competent system administrators as [support](http
 
 There are FAQ entries for why [microservices](FAQ#why-microservices) and [jails](FAQ#why-jails).
 
-# Install [Host OS](FreeBSD)
-
-Continue with the Install steps in the right navigation bar.
+## Begin by configuring the [Host OS](FreeBSD).
