@@ -1,1 +1,1 @@
-[Introduction](/msimerson/Mail-Toaster-6/wiki) | [FreeBSD](FreeBSD) | [Jails](Jails) | [testing](testing) | [Migrating](Migrating) | [Updating](Updating) | [FAQ](FAQ)
+[Introduction](/msimerson/Mail-Toaster-6/wiki) | [Host](FreeBSD) | [Base](Base) | [Jails](Jails) | [testing](testing) | [Migrating](Migrating) | [Updating](Updating) | [FAQ](FAQ)
