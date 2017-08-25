@@ -46,7 +46,7 @@ TOASTER_MYSQL | 1 |
 
 [Sample output](https://gist.github.com/msimerson/ec7fb081203e89e9970e).
 
-Each install step will perform a bunch of actions and either end with an error or a proclamation of success. Do not continue until that step succeeds. If you get an error, open an Issue and be sure to include the console session output in the issue.
+Each install step will perform a bunch of actions and either end with an error or a proclamation of success. Do not continue until that step succeeds. If you get an error, open an [Issue](https://github.com/msimerson/Mail-Toaster-6/issues/new) and be sure to include the console session output in the issue.
 
 ## create jail 'base'
 
