@@ -19,7 +19,7 @@ pkg install -y ca_root_nss
 fetch https://raw.githubusercontent.com/msimerson/Mail-Toaster-6/master/mail-toaster.sh
 ```
 
-Run the script the first time. You will be prompted to set `TOASTER_HOSTNAME` and `TOASTER_MAIL_DOMAIN`. The setting will be saved to a mail-toaster.conf file. **Do** use valid settings!
+Run the script the first time. You will be prompted to set `TOASTER_HOSTNAME` and `TOASTER_MAIL_DOMAIN`. The setting will be saved to a mail-toaster.conf file. **Do** use valid hostnames and if you haven't already, set up [forward and reverse DNS](https://en.wikipedia.org/wiki/Forward-confirmed_reverse_DNS) correctly!
 
 ```sh
 sh mail-toaster.sh
