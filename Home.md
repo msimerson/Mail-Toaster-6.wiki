@@ -8,7 +8,7 @@ System Administrators who desire a turnkey virtualized email solution. Mail Toas
 
 Mail Toaster owners need to be competent system administrators as [support](https://www.tnpi.net/wiki/Help:Contents) is available on a best-effort basis.
 
-FAQ entries for why [microservices](FAQ#why-microservices) and [jails](FAQ#why-jails)?
+There are FAQ entries for why [microservices](FAQ#why-microservices) and [jails](FAQ#why-jails).
 
 # Install [Host OS](FreeBSD)
 
