@@ -11,3 +11,7 @@ The bayes training rules are purposefully conservative and user driven. The acti
 - When messages are moved from Junk to anywhere.
 - When messages are moved from anywhere to Archive.
 
+
+### References
+- [https://wiki2.dovecot.org/Pigeonhole/Sieve/Examples](https://wiki2.dovecot.org/Pigeonhole/Sieve/Examples)
+- 
