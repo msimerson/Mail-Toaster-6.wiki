@@ -8,6 +8,7 @@ Service | Command | Sample Output
 [MySQL](MySQL) | `provision mysql`  | [mysql](https://gist.github.com/msimerson/2ea2e5a986bb7f9e5b97)
 [Redis](Redis) | `provision redis`  | [redis](https://gist.github.com/msimerson/102d5c1fc4c520799535)
 [ClamAV](ClamAV) | `provision clamav` | [clamav](https://gist.github.com/msimerson/e4db121839ca537615d8)
+[DCC](DCC) | `provision dcc` | [dcc](https://gist.github.com/msimerson/1f7927acea49528c9893868233f46dd5)
 [Rspamd](Rspamd) | `provision rspamd`  | [rspamd](https://gist.github.com/msimerson/3d41a5627476abd2e079)
 [Vpopmail](vpopmail) | `provision vpopmail` | [vpopmail](https://gist.github.com/msimerson/84450475bfed45ff1c59)
 [Dovecot](Dovecot) | `provision dovecot` | [dovecot](https://gist.github.com/msimerson/0fcd0900cb92c3e8fc7a)
