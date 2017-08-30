@@ -1,4 +1,4 @@
-MySQL is useful but not strictly required. It can be disabled entirely by exporting TOASTER_MYSQL with any value other than `1`.
+MySQL is useful for large installs but is not required. It can be disabled by exporting TOASTER_MYSQL with any value other than `1`.
 
 ## decide for MariaDB
 
