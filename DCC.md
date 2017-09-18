@@ -14,4 +14,4 @@ DCC takes checksums of email messages and compares them with other mail servers 
 - rspamd's [DCC module](https://rspamd.com/doc/modules/dcc.html)
 - SpamAssassin's [DCC plugin](https://spamassassin.apache.org/full/3.1.x/doc/Mail_SpamAssassin_Plugin_DCC.html)
 
-When MT6 is built, DCC is configured for all 3 but is only enabled for rspamd. 
+When MT6 is built, DCC is configured for all 3 but is only enabled for rspamd. Rspamd permits plugin/module results to be passed in the scan request. At some point in the future, I intend to write a LUA script that permits DCC to be run by Haraka and share the results to rspamd.
