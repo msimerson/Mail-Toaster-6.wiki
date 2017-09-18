@@ -1,6 +1,14 @@
 ## [Distributed Checksum Clearinghouses](https://www.dcc-servers.net/dcc/)
 
-DCC takes checksums of email messages and compares them with other mail servers to detect bulk email messages. In Mail Toaster 6, DCC can be run by:
+DCC takes checksums of email messages and compares them with other mail servers to detect bulk email messages.
+
+## create jail 'dcc'
+
+```sh
+. mail-toaster.sh && provision dcc
+```
+
+## In Mail Toaster 6, DCC can be run by:
 
 - Haraka's [DCC plugin](https://github.com/haraka/haraka-plugin-dcc)
 - rspamd's [DCC module](https://rspamd.com/doc/modules/dcc.html)
