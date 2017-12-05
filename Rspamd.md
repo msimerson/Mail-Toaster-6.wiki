@@ -11,3 +11,4 @@
 
 #### See Also
 - [Bayes-Training](Bayes-Training)
+- [Phishing uses 600MB of RAM](https://github.com/msimerson/Mail-Toaster-6/issues/302)
