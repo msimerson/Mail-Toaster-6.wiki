@@ -12,6 +12,7 @@ Large RAM consumers:
 * mysql: 600MB
 * AVG: 300MB
 * rspamd: 263MB
+* [rspamd + phishing](https://github.com/msimerson/Mail-Toaster-6/issues/302): 600MB
 * spamassassin: 200MB
 
 A good cloud based server (VPS/VM/jail) that satisfies these requirements should run about $40/mo. A server which greatly exceeds these requirements (48GB RAM, 8 Xeon cores, 3-4 disks) runs about $400 on eBay.
