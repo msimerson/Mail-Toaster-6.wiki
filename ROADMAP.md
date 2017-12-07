@@ -2,20 +2,20 @@
 
 - [x] clamav unofficial
 - [ ] set rspamd password (to what? prompt?, postmaster passwd?)
-- [ ] IPv6 support
-- [ ] when MYSQL=1, configure
-    - [ ] spamassassin mysql user prefs
+- [x] IPv6 support
+- [x] when MYSQL=1, configure
+    - [x] spamassassin mysql user prefs
     - [x] squirrelmail SASQL plugin
-    - [ ] roundcube [sauserprefs](https://plugins.roundcube.net/packages/johndoh/sauserprefs)
-- [ ] dovecot sieve
-    - [ ] [roundcube plugin sieverules](https://plugins.roundcube.net/packages/johndoh/sieverules)
+    - [x] roundcube [sauserprefs](https://plugins.roundcube.net/packages/johndoh/sauserprefs)
+- [x] dovecot sieve
+    - [x] [roundcube plugin sieverules](https://plugins.roundcube.net/packages/johndoh/sieverules)
 
 # jail tests
 
 - [x] add "required processes" function
 - [x] add "required port listeners" function
 - [ ] check for log errors
-- [ ] pretty success / error reporting
+- [x] pretty success / error reporting
 - [ ] a "test all jails" wrapper
 - [ ] test SPF in DNS has our IP
 - [ ] test DKIM public key is published
@@ -41,7 +41,7 @@
 
 # simpler mail routing
 
-- [ ] LMTP delivery directly to dovecot
+- [x] LMTP delivery directly to dovecot
     - [ ] deprecate qmail
     - [ ] sieverules instead of maildrop + filter
 
@@ -49,10 +49,10 @@
 
 This would make it conceptually simpler to replace an entire jail with an alternative (dovecot -> courier-imap, unbound -> BIND, haraka -> ASSP, etc). Each jail would still have a dedicated IP and the presence of port mappings would determine traffic routing.
 
-- [ ] host adds NAT for all jails
-- [ ] haraka jail adds ports 25, 464, & 587
-- [ ] webjail jail adds ports 80, 443
-- [ ] dovecot jail adds ports 110, 143, 993, 995
+- [x] host adds NAT for all jails
+- [x] haraka jail adds ports 25, 464, & 587
+- [x] webjail jail adds ports 80, 443
+- [x] dovecot jail adds ports 110, 143, 993, 995
 
 # Upgrade handling
  
