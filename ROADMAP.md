@@ -50,7 +50,7 @@
 This would make it conceptually simpler to replace an entire jail with an alternative (dovecot -> courier-imap, unbound -> BIND, haraka -> ASSP, etc). Each jail would still have a dedicated IP and the presence of port mappings would determine traffic routing.
 
 - [x] host adds NAT for all jails
-- [x] haraka jail adds ports 25, 464, & 587
+- [x] haraka jail adds ports 25, 465, & 587
 - [x] webjail jail adds ports 80, 443
 - [x] dovecot jail adds ports 110, 143, 993, 995
 
