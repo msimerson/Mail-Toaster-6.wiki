@@ -1,6 +1,6 @@
 ## Install FreeBSD
 
-If you haven't already, see the [Introduction](https://github.com/msimerson/Mail-Toaster-6/wiki). There is system requirements info in the [FAQ](https://github.com/msimerson/Mail-Toaster-6/wiki/FAQ).
+If you haven't already, see the [Introduction](https://github.com/msimerson/Mail-Toaster-6/wiki). System requirements are in the [FAQ](https://github.com/msimerson/Mail-Toaster-6/wiki/FAQ).
 
 On the target host, install the latest version of FreeBSD 11 from the image 
 [FreeBSD-11.N-RELEASE-amd64-disk1.iso](ftp://ftp.freebsd.org/pub/FreeBSD/ISO-IMAGES-amd64/),
