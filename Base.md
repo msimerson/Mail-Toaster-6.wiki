@@ -8,7 +8,7 @@ provision base
 
 [Sample output](https://gist.github.com/msimerson/d4ae6be9e15241283f07). It may take a couple minutes to download the FreeBSD archive and extract it.
 
-If there customizations you want applied in every subsequent jail, perform them in the base jail.
+If there are customizations you want applied in every subsequent jail, perform them in the base jail.
 
 #### install CA $igned certificate
 
