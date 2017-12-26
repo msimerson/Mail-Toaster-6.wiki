@@ -1,4 +1,6 @@
-GeoIP is used to determine the geographic location of email senders. It downloads and maintains databases that contain the IP to geographic lookups. Updating the databases once a month is sufficient.
+GeoIP is used to determine the geographic location of email senders.
+
+This jail downloads the GeoIP databases upon deployment and has a weekly periodic task that checks for and downloads updates.
 
 ## create jail 'geoip'
 
