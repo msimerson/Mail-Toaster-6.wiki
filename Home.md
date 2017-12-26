@@ -1,10 +1,10 @@
 # What is Mail Toaster 6?
 
-Mail Toaster 6 is a modern take on a [mature](https://www.tnpi.net/wiki/MT_History) design. In version 6, each component is thinly provisioned in a [FreeBSD](https://www.freebsd.org/) jail. This is referred to as a *microservices architecture* and is the basis behind container formats like Docker and orchestrated services using tools like kubernetes.
+Mail Toaster 6 is a modern take on a [mature](https://www.tnpi.net/wiki/MT_History) design. In version 6 components are thinly provisioned in [FreeBSD](https://www.freebsd.org/) jails. This is a [microservices architecture](https://en.wikipedia.org/wiki/Microservices) and is shared by container formats like Docker and orchestration tools like [kubernetes](https://kubernetes.io).
 
 # Who is Mail Toaster for?
 
-System Administrators who desire a turnkey virtualized email solution. Mail Toaster is frequently used by service providers who need delegated administration for their clients, each of who have their own domain. Mail Toaster permits each domain owner to manage their domains users, aliases, forwards, and email lists.
+System Administrators who desire a fully virtualized email solution. Mail Toaster is typically used by service providers who need delegated administration for their domain name owner clients. Mail Toaster permits each domain to manage its users, aliases, forwards, and lists.
 
 Mail Toaster owners need to be competent system administrators as [support](https://www.tnpi.net/wiki/Help:Contents) is available on a best-effort basis.
 
