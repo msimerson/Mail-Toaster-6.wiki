@@ -32,6 +32,7 @@
 * [ ] Smarter log handling ideas:
     * [x] centralized logging via syslog on host
     * [ ] feed logs into elasticsearch / splunk / etc.
+* [ ] Dovecot stats graphing for munin and/or telegraf/grafana
 
 # Reduced footprint
 
