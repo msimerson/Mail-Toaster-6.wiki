@@ -10,6 +10,16 @@ provision base
 
 If there are customizations you want applied in every subsequent jail, perform them in the base jail.
 
+#### Manual base updates
+
+If you wish to make customizations to all future jails, make those changes within the `base` jail that matches your currently running OS version (check with `uname -r`). If a snapshot already exists, delete it (it will be recreated at next provision) so that future jails will get the changes you made. Example:
+
+```sh
+# uname -r
+11.2-RELEASE-p4
+zfs destroy zroot/jails/base-11.2-RELEASE@p4
+```
+
 #### install CA $igned certificate
 
 If you have a SSL certificate purchased from a Certificate Authority, install it:
