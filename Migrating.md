@@ -16,7 +16,7 @@ ssh old-mail.example.com mysqldump vpopmail | jexec mysql mysql vpopmail
 
 ### qmail
 
-Rsync over the qmail control files:
+Rsync over the mail and qmail control files:
 
 ```sh
 export OLDTOASTER="old-mail.example.com"
