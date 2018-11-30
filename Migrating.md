@@ -5,7 +5,7 @@
 When building the vpopmail jail in MT6, you will be prompted to set the vpopmail options. The most important choice will be where the user databases are stored. Make sure `vpopmail_mysql` on your legacy toaster matches `TOASTER_MYSQL` in mail-toaster.conf. Be sure to synchronize the other vpopmail options you had selected previously, especially valias and qmail extensions.
 
 ```sh
-rsync -av old-mail.example.com:/usr/local/vpopmail/ /data/vpopmail/
+rsync -av --exclude=bin/ --exclude=lib/ --exclude=include/ old-mail.example.com:/usr/local/vpopmail/ /data/vpopmail/
 ```
 
 If using MySQL for the vpopmail database, copy over the database from old to new mysql:
