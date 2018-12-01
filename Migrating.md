@@ -48,5 +48,5 @@ When migrating moderated email lists, it may be necessary to unsub all the exist
 ### Squirrelmail
 
 ```sh
-rsync -av old-mail:/var/spool/squirrelmail/attach/ /data/squirrelmail/attach/
-rsync -av old-mail:/var/spool/squirrelmail/pref/ /data/squirrelmail/pref/
+rsync -av $OLDTOASTER/var/spool/squirrelmail/attach/ /data/squirrelmail/attach/
+rsync -av $OLDTOASTER:/var/spool/squirrelmail/pref/ /data/squirrelmail/pref/
