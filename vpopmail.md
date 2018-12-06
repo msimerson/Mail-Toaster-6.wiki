@@ -5,6 +5,7 @@ Vpopmail is a virtual domain manager with an ecosystem of tools (like maildrop &
 ```sh
 . mail-toaster.sh && provision vpopmail
 ```
+During the build you may be presented with one or more configuration screens. Just hit enter as the provision script has already selected the required options
 
 If this is a new Mail-Toaster-6 install the following will retrieve your postmaster@example.com password
 
