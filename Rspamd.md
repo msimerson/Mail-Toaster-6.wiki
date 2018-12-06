@@ -12,3 +12,4 @@ To set your rspamd password follow the rspamd documentation [here](https://rspam
 #### See Also
 - [Bayes-Training](Bayes-Training)
 - [Phishing uses 600MB of RAM](https://github.com/msimerson/Mail-Toaster-6/issues/302)
+- [Rspamd docs](https://rspamd.com/doc/)
