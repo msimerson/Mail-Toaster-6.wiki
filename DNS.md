@@ -1,6 +1,6 @@
 ## create jail 'dns'
 
-Having fast reliable DNS is critical for reliable email. In addition, this local server has settings for the service jails installed.
+Having fast reliable DNS is critical for reliable email. In addition, this local server has forward and reverse entries for the service jails installed.
 
 To include additional local-data, save it in the file ~/unbound.conf.local. When provisioning a new DNS jail, and it will get included in the unbound installation.
 
