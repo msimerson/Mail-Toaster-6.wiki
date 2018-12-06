@@ -24,4 +24,4 @@ root@mail:/usr/home/freebsd #
 
 - [vpopmail Homepage](http://www.inter7.com/vpopmail-virtualized-email/)
 - [qmailwiki's vpopmail command line wiki](http://www.qmailwiki.org/Vpopmail#Command-line_utilities)
-Note: Some proceedures on that site are not applicable to and some may harm your toaster.
+Note: Some procedures on this site are not applicable to and some may harm your toaster.
