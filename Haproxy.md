@@ -8,6 +8,7 @@ Haproxy provides http routing & TLS termination.
 
 ### More Info
 
+- [Haproxy 1.8 docs](http://cbonte.github.io/haproxy-dconv/1.8/intro.html)
 - [HTTPS for multiple domains](https://github.com/msimerson/Mail-Toaster-6/wiki/How-to-for-Multiple-Domain-SSL-Certificates-with-HaProxy)
 
 ### Alternatives
