@@ -14,15 +14,7 @@ See also the [provisioning script](https://github.com/msimerson/Mail-Toaster-6/b
 
 ## SpamAssassin
 
-SpamAssassin is only enabled in Haraka if it exists when the Haraka jail is provisioned. If you intend to use SpamAssassin, provision spamassassin first. If you failed to see this, provision haraka again or create the file `/data/haraka/config/spamassassin.ini` with the contents below:
-
-```ini
-spamd_socket=172.16.15.6:783
-old_headers_action=rename
-spamd_user=first-recipient
-reject_threshold=10
-relay_reject_threshold=7
-```
+SpamAssassin is only enabled in Haraka if it exists when the Haraka jail is provisioned. If you intend to use SpamAssassin, provision spamassassin first. If you failed to see this, provision haraka again after provisioning the SpamAssassin jail.
 
 ## AVG
 
