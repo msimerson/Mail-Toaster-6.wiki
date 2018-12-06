@@ -26,7 +26,7 @@ relay_reject_threshold=7
 
 ## AVG
 
-Same as SpamAssassin, AVG support is only enabled in Haraka if the jails exist.
+Same as SpamAssassin, AVG support is only enabled in Haraka if the avg jail exist.
 
 # FAQ
 
