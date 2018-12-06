@@ -11,7 +11,7 @@ bind :::443 v4v6 alpn h2,http/1.1 ssl crt /etc/ssl/private
 #bind :::443 v4v6 alpn h2,http/1.1 ssl crt /etc/ssl/private crt /data/ssl.d
 ````
 
-By enabling the second line, Haproxy will first load the *default* certificate (for request with no SNI match) at /etc/ssl/private and then load all the TLS certificates in the directory /data/ssl.d. Haproxy will use SNI to match incoming requests with the proper certificate.
+By enabling the second line, Haproxy will first load the *default* certificate (for requests with no SNI match) at /etc/ssl/private and then load all the TLS certificates in the directory /data/ssl.d. Haproxy will use SNI to match incoming requests with the proper certificate.
 
 ## Legacy Way
 
