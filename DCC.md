@@ -19,3 +19,7 @@ When MT6 is built, DCC is configured for all 3 but is only enabled for rspamd.
 ### future plans
 
 Rspamd permits plugin/module results to be passed in the scan request. I intend to write a LUA script that permits Haraka to share the results of DCC with rspamd.
+
+### More Info
+
+* [DCC Home page](https://www.rhyolite.com/dcc/)
