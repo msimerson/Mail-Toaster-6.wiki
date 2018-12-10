@@ -8,8 +8,11 @@ Uses the [acme.sh]() utility to validate and install TLS certificates from [Let'
 
 [Sample output]()
 
-
 ***
+
+### Limitations
+
+- Firewalls: if a network device is blocking port 80 requests to your server, this step will not work.
 
 ### Testing TLS configuration
 
