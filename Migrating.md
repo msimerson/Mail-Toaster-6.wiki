@@ -31,6 +31,7 @@ export RSYNCARGS="-av --delete"
 rsync $RSYNCARGS $OLDTOASTER:/usr/local/vpopmail/domains/ /data/vpopmail/domains/
 rsync $RSYNCARGS $OLDTOASTER:/var/qmail/control/ /data/vpopmail/qmail-control/
 rsync $RSYNCARGS $OLDTOASTER:/var/qmail/users/ /data/vpopmail/qmail-users/
+jexec vpopmail /usr/local/bin/qmailctl cdb
 ```
 
 ### Roundcube Users
