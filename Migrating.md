@@ -10,7 +10,7 @@ If using MySQL for the vpopmail database, copy over the database from old to new
 ssh old-mail.example.com mysqldump vpopmail | jexec mysql mysql vpopmail
 ```
 
-If your vpopmail install is really old and you used SQL limits, you may need to update the `limits` table:
+If your vpopmail install is older than 5.4.33 and you used SQL limits, you may need to update the `limits` table:
 
 ```sql
 ALTER TABLE `limits` ADD `disable_maildrop` TINYINT(1) DEFAULT '0' NOT NULL AFTER `disable_spamassassin`;
@@ -18,6 +18,21 @@ ALTER TABLE `limits` MODIFY `diskquota` BIGINT UNSIGNED NOT NULL DEFAULT 0;
 ALTER TABLE `limits` MODIFY `maxmsgcount` BIGINT UNSIGNED NOT NULL DEFAULT 0;
 ALTER TABLE `limits` MODIFY `defaultquota` BIGINT UNSIGNED NOT NULL DEFAULT 0;
 ALTER TABLE `limits` MODIFY `defaultmaxmsgcount` BIGINT UNSIGNED NOT NULL DEFAULT 0;
+```
+
+Vpopmail installs older than 5.4.18 will also need to run [some of] these queries upon upgrading:
+
+```sql
+ALTER TABLE `dir_control` CHANGE `domain` `domain` CHAR(96) NOT NULL;
+ALTER TABLE `ip_alias_map` CHANGE domain domain CHAR(96) NOT NULL;
+ALTER TABLE `lastauth` CHANGE domain domain CHAR(96) NOT NULL;
+ALTER TABLE `valias` CHANGE domain domain CHAR(96) NOT NULL;
+ALTER TABLE `vlog` CHANGE domain domain CHAR(96) NOT NULL;
+ALTER TABLE `vpopmail` CHANGE pw_domain pw_domain CHAR(96) NOT NULL;
+
+ALTER TABLE `limits` CHANGE domain domain CHAR(96) NOT NULL,
+      ADD `disable_spamassassin` TINYINT(1) DEFAULT '0' NOT NULL AFTER `disable_smtp`,
+      ADD `delete_spam` TINYINT(1) DEFAULT '0' NOT NULL AFTER `disable_spamassassin`;
 ```
 
 ### qmail
