@@ -66,3 +66,8 @@ When migrating moderated email lists, it may be necessary to unsub all the exist
 ```sh
 rsync -av $OLDTOASTER/var/spool/squirrelmail/attach/ /data/squirrelmail/attach/
 rsync -av $OLDTOASTER:/var/spool/squirrelmail/pref/ /data/squirrelmail/pref/
+```
+
+### Courier IMAP
+
+If the old mail server is still running Courier IMAP, you'll need to convert your maildirs to Dovecot's format. See the [Dovecot wiki migration page](https://wiki.dovecot.org/Migration/Courier).
