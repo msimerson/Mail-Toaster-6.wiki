@@ -71,3 +71,7 @@ rsync -av $OLDTOASTER:/var/spool/squirrelmail/pref/ /data/squirrelmail/pref/
 ### Courier IMAP
 
 If the old mail server is still running Courier IMAP, you'll need to convert your maildirs to Dovecot's format. See the [Dovecot wiki migration page](https://wiki.dovecot.org/Migration/Courier).
+
+### Courier POP3
+
+Switch the UIDL format for POP3 to `pop3_uidl_format = %f` so that users to leave their mail on the server won't have to download it all again.
