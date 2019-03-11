@@ -29,6 +29,7 @@ ALTER TABLE `lastauth` CHANGE domain domain CHAR(96) NOT NULL;
 ALTER TABLE `valias` CHANGE domain domain CHAR(96) NOT NULL;
 ALTER TABLE `vlog` CHANGE domain domain CHAR(96) NOT NULL;
 ALTER TABLE `vpopmail` CHANGE pw_domain pw_domain CHAR(96) NOT NULL;
+ALTER TABLE `vpopmail` CHANGE pw_clear_passwd pw_clear_passwd VARCHAR(128) NULL;
 
 ALTER TABLE `limits` CHANGE domain domain CHAR(96) NOT NULL,
       ADD `disable_spamassassin` TINYINT(1) DEFAULT '0' NOT NULL AFTER `disable_smtp`,
