@@ -2,8 +2,8 @@
 
 If you haven't already, see the [Introduction](https://github.com/msimerson/Mail-Toaster-6/wiki). System requirements are in the [FAQ](https://github.com/msimerson/Mail-Toaster-6/wiki/FAQ).
 
-On the target host, install the latest version of FreeBSD 11 from the image 
-[FreeBSD-11.N-RELEASE-amd64-disk1.iso](ftp://ftp.freebsd.org/pub/FreeBSD/ISO-IMAGES-amd64/),
+On the target host, install the latest version of FreeBSD 12 from the image 
+[FreeBSD-12.N-RELEASE-amd64-disk1.iso](ftp://ftp.freebsd.org/pub/FreeBSD/ISO-IMAGES-amd64/),
 where N is the latest available version. During the install, select the
 appropriate keyboard map (usually default), and hostname. Disable all
 the optional installs and use an automatic ZFS-on-root file system. If
