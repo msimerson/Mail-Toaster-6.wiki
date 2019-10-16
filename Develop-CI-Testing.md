@@ -24,11 +24,11 @@ Install GitLab's runner on a host with network access to the test VM. The runner
     `sed -i'' 's/^#PermitRoot.*/PermitRootLogin without-password/' /etc/ssh/sshd_config`
     `service sshd restart`
 4. Install a few useful packages:
-    `pkg update && pkg install -y sudo git-lite open-vm-tools-nox11 vim-lite bash`
+    `pkg update && pkg install -y sudo git-lite open-vm-tools-nox11 vim-lite bash-static`
 5. Change root's shell to bash:
     `sudo chpass -s bash root`
 6. `freebsd-update fetch install`
 7. `portsnap fetch extract`
 8. `service sendmail stop; sysrc sendmail_enable=NONE`
-9. `halt -p`
+9. `poweroff`
 10. snapshot the VM
