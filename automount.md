@@ -10,3 +10,9 @@ Add one or both of these lines to /etc/auto_master:
 /-	auto_ports	-nosuid,noexec,noauto,noatime,ro
 /-	auto_pkgcache	-nosuid,noexec,noauto,noatime
 ````
+
+and enable autofs:
+
+````
+sysrc autofs_enable=YES
+````
