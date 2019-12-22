@@ -40,6 +40,6 @@ Service | Command | Sample Output
 [AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
 [SpamAssassin](SpamAssassin) | `provision spamassassin` | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
 
-### Others
+### Other Recipes
 
 There's a variety of [additional services](https://github.com/msimerson/Mail-Toaster-6/tree/master/provision) with recipes pre-baked.
