@@ -1,6 +1,6 @@
 ## create jail 'base'
 
-*Base* is an up-to-date FreeBSD jail that is the template from which all subsequent jails are derived. Each jail is derived from a ZFS snapshot of base. Since ZFS is a [Copy on Write filesystem](https://en.wikipedia.org/wiki/Copy-on-write) it is very disk efficient.
+*Base* is a template from which all subsequent jails are derived. Each jail is derived from a ZFS snapshot of base. Since ZFS is a [Copy on Write filesystem](https://en.wikipedia.org/wiki/Copy-on-write) it is very disk efficient.
 
 ```sh
 provision base
