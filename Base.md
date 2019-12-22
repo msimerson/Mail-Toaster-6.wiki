@@ -25,9 +25,9 @@ zfs destroy zroot/jails/base-12.0-RELEASE@p10
 If you have a SSL certificate purchased from a Certificate Authority, install it:
 
 ```sh
-cp /path/to/private.key /etc/ssl/private/server.key
+cp /path/to/private.key     /etc/ssl/private/server.key
 cp /path/to/certificate.crt /etc/ssl/certs/server.crt
-cat ca-bundle >> /etc/ssl/certs/server.crt
+cat ca-bundle >>            /etc/ssl/certs/server.crt
 ```
 
 Most installs can skip this and use Let's Encrypt certificates instead.
