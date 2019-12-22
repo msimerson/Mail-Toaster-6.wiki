@@ -15,4 +15,5 @@ and enable autofs:
 
 ````
 sysrc autofs_enable=YES
+service automount start
 ````
