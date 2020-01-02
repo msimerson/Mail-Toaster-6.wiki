@@ -4,7 +4,7 @@ Mail Toaster 6 is a modern take on a [mature](https://www.tnpi.net/wiki/MT_Histo
 
 # Who is Mail Toaster for?
 
-Mail Toaster was originally build and management tools for email servers. With version 6, it has become less specific and is often used for provisioning other services. MT6 is typically used by service providers who need delegated administration for their clients with owned email domains. MT6 permits each domain to manage its users, aliases, forwards, and lists.
+Mail Toaster was originally a build and management tools for email servers. Version 6 is less specific and is often used for provisioning other services. MT6 is typically used by service providers who need delegated administration for their clients with owned email domains. MT6 permits each domain to manage its users, aliases, forwards, and lists.
 
 Mail Toaster [support](https://www.tnpi.net/wiki/Help:Contents) is available on a best-effort basis. A [Mail Toaster install service is available](https://www.tnpi.net/cart/store.php/products/mail-toaster-installation).
 
