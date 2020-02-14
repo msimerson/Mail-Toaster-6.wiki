@@ -8,7 +8,7 @@ Haproxy provides http routing & TLS termination.
 
 ## Upgrading
 
-During re-provisions/upgrades, your haproxy.conf file is left intact. This means that your haproxy.conf file remains the same dating back to when you first installed haproxy. If you have no local customizations to haproxy.conf, delete or rename it prior to reprovisioning haproxy. If you have local customizations, compare the default haproxy.conf embedded in provision/haproxy.sh with yours and merge in the updates. The CLI utility `sdiff` can be helpful there.
+During re-provisions/upgrades, your haproxy.conf file is left intact. This means that your haproxy.conf file remains the same dating back to when you first installed haproxy. If you have no local customizations to haproxy.conf, copy haproxy.conf.default over the existing haproxy.conf file and restart haproxy. If you have local customizations, compare haproxy.conf.default with haproxy.conf and merge in the updates. The CLI utility `sdiff` can be helpful.
 
 ### More Info
 
