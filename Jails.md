@@ -17,7 +17,6 @@ Service | Command | Sample Output
 [Haproxy](Haproxy) | `provision haproxy` | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
 [webmail](webmail) | `provision webmail` | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
 [Let's Encrypt](letsencrypt) | `provision letsencrypt` | [letsencrypt](https://gist.github.com/msimerson/)
-[monitor](testing) | `provision monitor` | [monitor](https://gist.github.com/msimerson/928679a8702994c39ab5f6ff6a39ad82)
 
 ### Webmail Apps
 
@@ -39,6 +38,7 @@ Service | Command | Sample Output
 --------|---------|-----------------
 [AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
 [SpamAssassin](SpamAssassin) | `provision spamassassin` | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
+[monitor](testing) | `provision monitor` | [monitor](https://gist.github.com/msimerson/928679a8702994c39ab5f6ff6a39ad82)
 
 ### Other Recipes
 
