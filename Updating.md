@@ -1,6 +1,6 @@
 The procedure to update a service jail is to provision a new one. The procedures for how to do so are:
 
-### FreeBSD OS security updates
+## FreeBSD OS security updates
 
 After a FreeBSD security release, the base jail needs to get updated and a new snapshot with the patches applied is created. After this step, all future provision operations will be based off the newly updated base snapshot.
 
@@ -14,16 +14,17 @@ provision base
 
 Then provision anew any jails affected by the security updates. 
 
-# Notes
+## Notes
 
 - `provision host` needs the jails to be stopped (`service jail stop`)
-- it's often safe to skip `provision host`, see Changes 
+- it's often safe to skip `provision host`, see Changes
+- See also [jailmanage](https://github.com/msimerson/jailmanage)
 
 ### Port/package security updates
 
 Provision anew any jails affected by the security updates. 
 
-# Changes
+## Changes
 
 ### unbound
 
