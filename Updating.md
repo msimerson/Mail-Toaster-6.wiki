@@ -26,6 +26,10 @@ Provision anew any jails affected by the security updates.
 
 ## Changes
 
+### mysql
+
+MySQL was optional prior to 2021. When a toaster was built without it, vpopmail used the CDB backend. Dovecot has since dropped support for vpopmail authentication. The workaround is using dovecot's SQL passdb driver. That requires vpopmail to be converted to the MySQL backend. Vpopmail includes the `vconvert` utility to do the migration.
+
 ### unbound
 
 * if 'dns' jail was provisioned before 11 Dec 2016, the data volume MUST be added to /etc/jail.conf.
