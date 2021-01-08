@@ -1,5 +1,3 @@
-MySQL is useful for large installs but is not required. It can be disabled by exporting TOASTER_MYSQL with any value other than `1`.
-
 ## decide for MariaDB
 
 If you want a high performance replacement for MySQL, you can also install MariaDB. Google to see the differences.
