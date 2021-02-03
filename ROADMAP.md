@@ -36,7 +36,7 @@
 
 # Reduced footprint
 
-- [ ] disable cron in jails? (only cron tasks in jails are periodic)
+- [x] disable cron in jails? (only cron tasks in jails are periodic)
     - run periodic tasks in each jail from the host?
 - [ ] ~~disable syslog in jails where not beneficial~~
 
