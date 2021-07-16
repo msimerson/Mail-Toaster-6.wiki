@@ -28,7 +28,7 @@ Provision anew any jails affected by the security updates.
 
 ### mysql
 
-MySQL was optional prior to 2021. When a toaster was built without it, vpopmail used the CDB backend. Dovecot has since dropped support for vpopmail authentication. The workaround is using dovecot's SQL passdb driver. That requires vpopmail to be converted to the MySQL backend. Vpopmail includes the `vconvert` utility to do the migration.
+MySQL was optional prior to 2021. When a toaster was built without it, vpopmail used the CDB backend. Dovecot has since dropped support for vpopmail authentication. The workaround is using dovecot's SQL passdb driver. That requires vpopmail to be converted to the MySQL backend. Vpopmail includes the `vconvert` utility to do the migration. See [#481](https://github.com/msimerson/Mail-Toaster-6/issues/481) regarding domain aliases.
 
 ### unbound
 
