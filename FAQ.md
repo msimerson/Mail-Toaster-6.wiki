@@ -96,4 +96,4 @@ Jails (and Solaris Containers) are between the high expense but excellent isolat
 
 ## How to enable qmail-extensions?
 
-* in the vpopmail jail, add `$Qmail::Deliverable::VPOPMAIL_EXT = 1;` to /usr/local/bin/qmail-deliverabled
+* in the vpopmail jail, add `$Qmail::Deliverable::VPOPMAIL_EXT = 1;` to /usr/local/bin/qmail-deliverabled. Then kill the qmail-deliverabled daemon. It will be restarted automatically.
