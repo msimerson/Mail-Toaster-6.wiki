@@ -5,7 +5,7 @@
 4. [Where did my old jail go?](#Where-did-my-old-jail-go?)
 5. [Why microservices?](#Why-microservices?)
 6. [Why Jails?](#Why-Jails)
-7. [How to enable qmail-extensions?](#How-to-enable-qmail-extensions?)
+7. [How to enable qmail-extensions?](#how-to-enable-qmail-extensions)
 
 ## How much RAM is needed?
 
