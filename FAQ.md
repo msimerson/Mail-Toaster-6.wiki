@@ -1,9 +1,9 @@
 # Table of Contents
-1. [How much RAM is needed?](#how-much-RAM-is-needed?)
+1. [How much RAM is needed?](#how-much-RAM-is-needed)
 2. [What has changed](#what-has-changed)
-3. [What features are planned?](#what-features-are-planned?)
-4. [Where did my old jail go?](#where-did-my-old-jail-go?)
-5. [Why microservices?](#why-microservices?)
+3. [What features are planned?](#what-features-are-planned)
+4. [Where did my old jail go?](#where-did-my-old-jail-go)
+5. [Why microservices?](#why-microservices)
 6. [Why Jails?](#why-jails)
 7. [How to enable qmail-extensions?](#how-to-enable-qmail-extensions)
 
@@ -54,11 +54,11 @@ since [the tnpi wiki](https://www.tnpi.net/wiki/MT6_Virtual) instructions?
 
 See the [Roadmap](https://github.com/msimerson/Mail-Toaster-6/wiki/ROADMAP)
 
-## Where did my old jail go?
+## Where is my old jail
 
 When you provision a new jail the old filesystem gets renamed to $name.last. It remains until you provision that jail again (or manually destroy it). If you provision a new jail and it doesn't work properly, you can always restore the last working version.
 
-## Why microservices?
+## Why microservices
 
 * Each service (aka. deployment unit) is now tiny and easy to deploy.
 * No more upgrades! Deployments are fast and easy, so deploy newer jails and tear down old ones.
@@ -94,6 +94,6 @@ When you provision a new jail the old filesystem gets renamed to $name.last. It 
 
 Jails (and Solaris Containers) are between the high expense but excellent isolation of a hypervisor and the low expense but poor isolation of a docker / linux container. All great tools, with each serving their niches very, very well.
 
-## How to enable qmail-extensions?
+## How to enable qmail-extensions
 
 * in the vpopmail jail, add `$Qmail::Deliverable::VPOPMAIL_EXT = 1;` to /usr/local/bin/qmail-deliverabled. Then kill the qmail-deliverabled daemon. It will be restarted automatically.
