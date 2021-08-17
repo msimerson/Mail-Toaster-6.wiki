@@ -1,4 +1,13 @@
-### How much RAM is needed?
+# Table of Contents
+1. [How much RAM is needed?](#How-much-RAM-is-needed?)
+2. [What has changed](#What-has-changed)
+3. [What features are planned?](#What-features-are-planned?)
+4. [Where did my old jail go?](#Where-did-my-old-jail-go?)
+5. [Why microservices?](#Why-microservices?)
+6. [Why Jails?](#Why-Jails)
+7. [How to enable qmail-extensions?](#How-to-enable-qmail-extensions?)
+
+## How much RAM is needed?
 
 * A lightly used server: 2GB. Use only one virus and spam scanner, reduce zfs.arc_max, set node to aggressively garbage collect.
 * A small server with a few hundred users: 4GB would be just right.
@@ -17,7 +26,9 @@ Large RAM consumers:
 
 A good cloud based server (VPS/VM/jail) that satisfies these requirements should run about $40/mo. A server which greatly exceeds these requirements (48GB RAM, 8 Xeon cores, 3-4 disks) runs about $400 on eBay.
 
-### What has changed since [the tnpi wiki](https://www.tnpi.net/wiki/MT6_Virtual) instructions?
+## What has changed
+
+since [the tnpi wiki](https://www.tnpi.net/wiki/MT6_Virtual) instructions?
 
 * GitHub! (issue tracking & PRs)
 * jail lifecycle has shortened
@@ -39,15 +50,15 @@ A good cloud based server (VPS/VM/jail) that satisfies these requirements should
 * dovecot
     * moved into its own jail (possible thanks to shared data filesystem)
 
-### What features are coming?
+## What features are planned?
 
 See the [Roadmap](https://github.com/msimerson/Mail-Toaster-6/wiki/ROADMAP)
 
-### Where did my old jail go?
+## Where did my old jail go?
 
 When you provision a new jail the old filesystem gets renamed to $name.last. It remains until you provision that jail again (or manually destroy it). If you provision a new jail and it doesn't work properly, you can always restore the last working version.
 
-# Why microservices?
+## Why microservices?
 
 * Each service (aka. deployment unit) is now tiny and easy to deploy.
 * No more upgrades! Deployments are fast and easy, so deploy newer jails and tear down old ones.
@@ -67,7 +78,7 @@ When you provision a new jail the old filesystem gets renamed to $name.last. It 
     * put HAproxy on a pair of load balanced servers
 * **Security**: services are isolated into VMs and are now network services. Service isolation helps limit the ability of attackers to escalate vulnerabilities.
 
-# Why Jails
+## Why Jails
 
 * ZFS filesystems
 * jails are extremely cheap.
@@ -82,3 +93,7 @@ When you provision a new jail the old filesystem gets renamed to $name.last. It 
 * a single ports tree can be updated once (daily) and shared by all jails
 
 Jails (and Solaris Containers) are between the high expense but excellent isolation of a hypervisor and the low expense but poor isolation of a docker / linux container. All great tools, with each serving their niches very, very well.
+
+## How to enable qmail-extensions?
+
+* in the vpopmail jail, add `$Qmail::Deliverable::VPOPMAIL_EXT = 1;` to /usr/local/bin/qmail-deliverabled
