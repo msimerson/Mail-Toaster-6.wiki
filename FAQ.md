@@ -1,10 +1,10 @@
 # Table of Contents
-1. [How much RAM is needed?](#How-much-RAM-is-needed?)
-2. [What has changed](#What-has-changed)
-3. [What features are planned?](#What-features-are-planned?)
-4. [Where did my old jail go?](#Where-did-my-old-jail-go?)
-5. [Why microservices?](#Why-microservices?)
-6. [Why Jails?](#Why-Jails)
+1. [How much RAM is needed?](#how-much-RAM-is-needed?)
+2. [What has changed](#what-has-changed)
+3. [What features are planned?](#what-features-are-planned?)
+4. [Where did my old jail go?](#where-did-my-old-jail-go?)
+5. [Why microservices?](#why-microservices?)
+6. [Why Jails?](#why-jails)
 7. [How to enable qmail-extensions?](#how-to-enable-qmail-extensions)
 
 ## How much RAM is needed?
