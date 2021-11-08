@@ -10,6 +10,22 @@ Uses the [acme.sh]() utility to validate and install TLS certificates from [Let'
 
 ***
 
+### More Info
+
+There are three vhosts where certs are installed:
+
+- Haraka (smtp)
+    - /data/haraka/config/tls
+- Dovecot (IMAP & POP3)
+    - /data/dovecot/etc/ssl
+- Haproxy (HTTP)
+    - /data/haproxy/ssl.d/
+
+Haproxy and Haraka will load and use all the certificates found in their respective TLS directories. After new or updated certs are installed, restarting each will cause the updated certs to take effect.
+
+Dovecot requires configuration for each certificate (vhost). See the [Dovecot SSL docs](https://doc.dovecot.org/configuration_manual/dovecot_ssl_configuration/) and especially the bits about [SNI](https://doc.dovecot.org/configuration_manual/dovecot_ssl_configuration/#with-client-tls-sni-server-name-indication-support)
+
+
 ### Limitations
 
 - Firewalls: if a network device is blocking port 80 requests to your server, this step will not work.
