@@ -1,4 +1,4 @@
-The Travis-CI testing available is limited to running in Docker containers on Linux based hosts. That precludes doing any serious testing of the MT6 build scripts. The following instructions permit testing on bare metal (painful) or VMs (awesome, if they have snapshot support) via GitLab's [runner](https://docs.gitlab.com/runner/) and the [SSH executor](https://docs.gitlab.com/runner/executors/ssh.html). The GitLab [config](https://docs.gitlab.com/ee/ci/yaml/) is already defined in the main repo.
+The following instructions permit testing on bare metal (painful) or VMs (awesome, if they have snapshot support) via GitLab's [runner](https://docs.gitlab.com/runner/) and the [SSH executor](https://docs.gitlab.com/runner/executors/ssh.html). The GitLab [config](https://docs.gitlab.com/ee/ci/yaml/) is already defined in the main repo.
 
 ## Synopsis
 
