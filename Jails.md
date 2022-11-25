@@ -2,21 +2,21 @@
 
 In the order they should be built. The links in the service column are to pages with more information and details.
 
-Service | Command | Sample Output
---------|---------|-----------------
-[DNS](DNS)   | `provision dns`    | [dns](https://gist.github.com/msimerson/81013613e1d4ba20913d)
-[MySQL](MySQL) | `provision mysql`  | [mysql](https://gist.github.com/msimerson/2ea2e5a986bb7f9e5b97)
-[Redis](Redis) | `provision redis`  | [redis](https://gist.github.com/msimerson/102d5c1fc4c520799535)
-[ClamAV](ClamAV) | `provision clamav` | [clamav](https://gist.github.com/msimerson/e4db121839ca537615d8)
-[DCC](DCC) | `provision dcc` | [dcc](https://gist.github.com/msimerson/1f7927acea49528c9893868233f46dd5)
-[Rspamd](Rspamd) | `provision rspamd`  | [rspamd](https://gist.github.com/msimerson/3d41a5627476abd2e079)
-[Vpopmail](vpopmail) | `provision vpopmail` | [vpopmail](https://gist.github.com/msimerson/84450475bfed45ff1c59)
-[Dovecot](Dovecot) | `provision dovecot` | [dovecot](https://gist.github.com/msimerson/0fcd0900cb92c3e8fc7a)
-[GeoIP](GeoIP) | `provision geoip`  | [geoip](https://gist.github.com/msimerson/7ac977d17d33dad474fb)
-[Haraka](Haraka) | `provision haraka`  | [haraka](https://gist.github.com/msimerson/d0756f0151afd9e29649)
-[Haproxy](Haproxy) | `provision haproxy` | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
-[webmail](webmail) | `provision webmail` | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
-[Let's Encrypt](letsencrypt) | `provision letsencrypt` | [letsencrypt](https://gist.github.com/msimerson/)
+Service | Command | RAM (MB) | Sample Output
+--------|---------|----:| -----------------
+[DNS](DNS)   | `provision dns`    30 | | [dns](https://gist.github.com/msimerson/81013613e1d4ba20913d)
+[MySQL](MySQL) | `provision mysql`  | 1800 | [mysql](https://gist.github.com/msimerson/2ea2e5a986bb7f9e5b97)
+[Redis](Redis) | `provision redis`  | 40 | [redis](https://gist.github.com/msimerson/102d5c1fc4c520799535)
+[ClamAV](ClamAV) | `provision clamav` | 1400 | [clamav](https://gist.github.com/msimerson/e4db121839ca537615d8)
+[DCC](DCC) | `provision dcc` | 30 | [dcc](https://gist.github.com/msimerson/1f7927acea49528c9893868233f46dd5)
+[Rspamd](Rspamd) | `provision rspamd`  | 900 | [rspamd](https://gist.github.com/msimerson/3d41a5627476abd2e079)
+[Vpopmail](vpopmail) | `provision vpopmail` | 60 | [vpopmail](https://gist.github.com/msimerson/84450475bfed45ff1c59)
+[Dovecot](Dovecot) | `provision dovecot` | 30 | [dovecot](https://gist.github.com/msimerson/0fcd0900cb92c3e8fc7a)
+[GeoIP](GeoIP) | `provision geoip`  | 13 | [geoip](https://gist.github.com/msimerson/7ac977d17d33dad474fb)
+[Haraka](Haraka) | `provision haraka`  | 400 | [haraka](https://gist.github.com/msimerson/d0756f0151afd9e29649)
+[Haproxy](Haproxy) | `provision haproxy` | | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
+[webmail](webmail) | `provision webmail` | | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
+[Let's Encrypt](letsencrypt) | `provision letsencrypt` | | [letsencrypt](https://gist.github.com/msimerson/)
 
 ### Webmail Apps
 
