@@ -14,7 +14,7 @@ Service | Command | RAM (MB) | Sample Output
 [Dovecot](Dovecot) | `provision dovecot` | 30 | [dovecot](https://gist.github.com/msimerson/0fcd0900cb92c3e8fc7a)
 [GeoIP](GeoIP) | `provision geoip`  | 13 | [geoip](https://gist.github.com/msimerson/7ac977d17d33dad474fb)
 [Haraka](Haraka) | `provision haraka`  | 400 | [haraka](https://gist.github.com/msimerson/d0756f0151afd9e29649)
-[Haproxy](Haproxy) | `provision haproxy` | | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
+[Haproxy](Haproxy) | `provision haproxy` | 30 | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
 [webmail](webmail) | `provision webmail` | | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
 [Let's Encrypt](letsencrypt) | `provision letsencrypt` | | [letsencrypt](https://gist.github.com/msimerson/)
 
