@@ -1,5 +1,7 @@
 ## create jail 'rainloop'
 
+# NOTICE: Rainloop is no longer maintained. Use snappymail instead.
+
 ```sh
 . mail-toaster.sh && provision rainloop
 ```
