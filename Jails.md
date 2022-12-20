@@ -24,10 +24,10 @@ Service | Command | RAM (MB) | Sample Output
 
 You probably want to install at least one:
 
-Service | Command | Sample Output
---------|---------|-----------------
-[roundcube](roundcube) | `provision roundcube` | [roundcube](https://gist.github.com/msimerson/41710e81130a3d5cf2955dd5fe8aadd3)
-[snappymail](snappymail) | `provision snappymail` | [snappymail](https://gist.github.com/msimerson/4f5187af137e21a26de767902903fa4b)
+Service | Command | RAM | Sample Output
+--------|---------|----:| -------------
+[roundcube](roundcube) | `provision roundcube` | 85 | [roundcube](https://gist.github.com/msimerson/41710e81130a3d5cf2955dd5fe8aadd3)
+[snappymail](snappymail) | `provision snappymail` | 110 | [snappymail](https://gist.github.com/msimerson/4f5187af137e21a26de767902903fa4b)
 
 ---
 
