@@ -18,6 +18,8 @@ Service | Command | RAM (MB) | Sample Output
 [webmail](webmail) | `provision webmail` | 20 | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
 [Let's Encrypt](letsencrypt) | `provision letsencrypt` | 0 | [letsencrypt](https://gist.github.com/msimerson/)
 
+---
+
 ### Webmail Apps
 
 You probably want to install at least one:
@@ -25,11 +27,11 @@ You probably want to install at least one:
 Service | Command | Sample Output
 --------|---------|-----------------
 [roundcube](roundcube) | `provision roundcube` | [roundcube](https://gist.github.com/msimerson/41710e81130a3d5cf2955dd5fe8aadd3)
-[snappymail](snappymail) | `provision snappymail` | [snappymail]()
+[snappymail](snappymail) | `provision snappymail` | [snappymail](https://gist.github.com/msimerson/4f5187af137e21a26de767902903fa4b)
 
-#### Legacy Webmail Apps
+---
 
-Not recommended.
+#### Legacy Apps
 
 Service | Command | Sample Output
 --------|---------|-----------------
@@ -37,6 +39,7 @@ Service | Command | Sample Output
 [squirrelmail](squirrelmail) | `provision squirrelmail ` | [squirrelmail](https://gist.github.com/msimerson/858d154a7c8e5ea2b28c6d8196da3f07)
 [sqwebmail](sqwebmail) | `provision sqwebmail ` | [sqwebmail](https://gist.github.com/msimerson/680b58321273b144b38e7b834960c47b)
 [horde](horde) | `provision horde ` | [horde](https://gist.github.com/msimerson/262f360df680c7c545392cb12e02acb9)
+[AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
 
 ### Optional Services
 
@@ -44,10 +47,7 @@ See service pages for additional notes.
 
 Service | Command | Sample Output
 --------|---------|-----------------
-[AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
 [SpamAssassin](SpamAssassin) | `provision spamassassin` | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
 [monitor](testing) | `provision monitor` | [monitor](https://gist.github.com/msimerson/928679a8702994c39ab5f6ff6a39ad82)
-
-### Other Recipes
 
 There's a variety of [additional services](https://github.com/msimerson/Mail-Toaster-6/tree/master/provision) with recipes pre-baked.
