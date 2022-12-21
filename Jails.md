@@ -12,7 +12,7 @@ Service | Command | RAM (MB) | Sample Output
 [GeoIP](GeoIP) | `provision geoip`  | 13 | [geoip](https://gist.github.com/msimerson/7ac977d17d33dad474fb)
 [Vpopmail](vpopmail) | `provision vpopmail` | 60 | [vpopmail](https://gist.github.com/msimerson/84450475bfed45ff1c59)
 [Rspamd](Rspamd) | `provision rspamd`  | 900 | [rspamd](https://gist.github.com/msimerson/3d41a5627476abd2e079)
-[SpamAssassin](SpamAssassin) | `provision spamassassin` | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
+[SpamAssassin](SpamAssassin) | 128 | `provision spamassassin` | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
 [Dovecot](Dovecot) | `provision dovecot` | 30 | [dovecot](https://gist.github.com/msimerson/0fcd0900cb92c3e8fc7a)
 [Haraka](Haraka) | `provision haraka`  | 400 | [haraka](https://gist.github.com/msimerson/d0756f0151afd9e29649)
 [Haproxy](Haproxy) | `provision haproxy` | 30 | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
