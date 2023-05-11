@@ -36,11 +36,8 @@ Service | Command | RAM | Sample Output
 
 Service | Command | Sample Output
 --------|---------|-----------------
-[rainloop](rainloop) | `provision rainloop ` | [rainloop](https://gist.github.com/msimerson/f81e52f449a147cb764d838cb1da9280)
 [squirrelmail](squirrelmail) | `provision squirrelmail ` | [squirrelmail](https://gist.github.com/msimerson/858d154a7c8e5ea2b28c6d8196da3f07)
 [sqwebmail](sqwebmail) | `provision sqwebmail ` | [sqwebmail](https://gist.github.com/msimerson/680b58321273b144b38e7b834960c47b)
-[horde](horde) | `provision horde ` | [horde](https://gist.github.com/msimerson/262f360df680c7c545392cb12e02acb9)
-[AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
 
 --- 
 
@@ -53,3 +50,15 @@ Service | Command | Sample Output
 [monitor](testing) | `provision monitor` | [monitor](https://gist.github.com/msimerson/928679a8702994c39ab5f6ff6a39ad82)
 
 There's a variety of [additional services](https://github.com/msimerson/Mail-Toaster-6/tree/master/provision) with recipes pre-baked.
+
+---
+
+### Deprecated
+
+No longer supported / actively maintained or developed upstream.
+
+Service | Command | Sample Output
+--------|---------|-----------------
+[rainloop](rainloop) | `provision rainloop ` | [rainloop](https://gist.github.com/msimerson/f81e52f449a147cb764d838cb1da9280)
+[horde](horde) | `provision horde ` | [horde](https://gist.github.com/msimerson/262f360df680c7c545392cb12e02acb9)
+[AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
