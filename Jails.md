@@ -49,7 +49,7 @@ Service | Command | Sample Output
 --------|---------|-----------------
 elasticsearch | `provision elasticsearch` | [elasticsearch]()
 [monitor](testing) | `provision monitor` | [monitor](https://gist.github.com/msimerson/928679a8702994c39ab5f6ff6a39ad82)
-nagios  | `provision nagios` | [nagios]()
+nagios  | `provision nagios` | [nagios](https://gist.github.com/msimerson/07f6d93be66e5d72437c4963088ff9c8)
 
 There's a variety of [additional services](https://github.com/msimerson/Mail-Toaster-6/tree/master/provision) with recipes pre-baked.
 
