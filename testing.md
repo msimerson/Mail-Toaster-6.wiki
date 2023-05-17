@@ -19,8 +19,8 @@ jexec mailtest swaks -to postmaster@$TOASTER_MAIL_DOMAIN -server $(get_jail_ip h
 === Trying 172.16.15.9:25...
 === Connected to 172.16.15.9.
 <-  220 haraka ESMTP Haraka 2.7.2 ready
- -> EHLO monitor
-<-  250-haraka Hello monitor [172.16.15.11], Haraka is at your service.
+ -> EHLO mailtest
+<-  250-haraka Hello mailtest [172.16.15.11], Haraka is at your service.
 <-  250-PIPELINING
 <-  250-8BITMIME
 <-  250-SIZE 26214400
