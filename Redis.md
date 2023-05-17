@@ -17,3 +17,5 @@ DB ID  |  service  | detail
 4 | haraka | [limit](https://github.com/haraka/haraka-plugin-limit)
 5 | Rspamd | Lua Modules like dmarc
 6 | Rspamd | BAYES tokens
+7 | zonemta | [ZoneMTA](https://github.com/zone-eu/zone-mta)
+8 | wildduck | [WildDuck](https://github.com/nodemailer/wildduck)
