@@ -2,12 +2,12 @@
 
 The [Let's Encrypt](https://github.com/msimerson/Mail-Toaster-6/wiki/letsencrypt) page has additional resources for TLS testing.
 
-## create jail 'monitoring'
+## create jail 'mailtest'
 
-Keep all the testing and monitoring stuff in a jail.
+Keep all the testing stuff in a jail.
 
 ```sh
-. mail-toaster.sh && provision monitor
+. mail-toaster.sh && provision mailtest
 ```
 
 ### Test SMTP
@@ -15,7 +15,7 @@ Keep all the testing and monitoring stuff in a jail.
 Send an email with swaks:
 
 ```sh
-jexec monitor swaks -to postmaster@$TOASTER_MAIL_DOMAIN -server $(get_jail_ip haraka)
+jexec mailtest swaks -to postmaster@$TOASTER_MAIL_DOMAIN -server $(get_jail_ip haraka)
 === Trying 172.16.15.9:25...
 === Connected to 172.16.15.9.
 <-  220 haraka ESMTP Haraka 2.7.2 ready
@@ -25,15 +25,15 @@ jexec monitor swaks -to postmaster@$TOASTER_MAIL_DOMAIN -server $(get_jail_ip ha
 <-  250-8BITMIME
 <-  250-SIZE 26214400
 <-  250 STARTTLS
- -> MAIL FROM:<root@monitor>
-<-  250 sender <root@monitor> OK
+ -> MAIL FROM:<root@mailtest>
+<-  250 sender <root@ mailtest > OK
  -> RCPT TO:<postmaster@imac27.simerson.net>
 <-  250 recipient <postmaster@imac27.simerson.net> OK
  -> DATA
 <-  354 go ahead, make my day
  -> Date: Mon, 14 Dec 2015 20:45:18 -0800
  -> To: postmaster@imac27.simerson.net
- -> From: root@monitor
+ -> From: root@ mailtest
  -> Subject: test Mon, 14 Dec 2015 20:45:18 -0800
  -> X-Mailer: swaks v20130209.0 jetmore.org/john/code/swaks/
  -> 
@@ -53,7 +53,7 @@ Voila, Haraka accepted the message.
 Make sure encryption is set up properly:
 
 ```sh
-jexec monitor swaks -to postmaster@$TOASTER_MAIL_DOMAIN -server $(get_jail_ip haraka) -tls
+jexec mailtest swaks -to postmaster@$TOASTER_MAIL_DOMAIN -server $(get_jail_ip haraka) -tls
 <snip>
 <-  250 STARTTLS
  -> STARTTLS
@@ -61,8 +61,8 @@ jexec monitor swaks -to postmaster@$TOASTER_MAIL_DOMAIN -server $(get_jail_ip ha
 === TLS started with cipher TLSv1.2:ECDHE-RSA-AES256-GCM-SHA384:256
 === TLS no local certificate set
 === TLS peer DN="/C=US/ST=Wash/L=Seat/O=TNPI/CN=imac27.simerson.net"
- ~> EHLO monitor
-<~  250-haraka Hello monitor [172.16.15.11], Haraka is at your service.
+ ~> EHLO mailtest
+<~  250-haraka Hello mailtest [172.16.15.11], Haraka is at your service.
 <snip>
 ```
 
@@ -83,7 +83,7 @@ We can also see what happened to the messages next:
 ```sh
 cat $ZFS_JAIL_MNT/vpopmail/var/log/maillog
 Dec 14 20:45:20 vpopmail qmail: 1450154720.929402 new msg 28724
-Dec 14 20:45:20 vpopmail qmail: 1450154720.930006 info msg 28724: bytes 1066 from <root@monitor> qp 21123 uid 89
+Dec 14 20:45:20 vpopmail qmail: 1450154720.930006 info msg 28724: bytes 1066 from <root@ mailtest > qp 21123 uid 89
 Dec 14 20:45:20 vpopmail qmail: 1450154720.934323 starting delivery 2: msg 28724 to local simerson.net-postmaster@imac27.simerson.net
 Dec 14 20:45:20 vpopmail qmail: 1450154720.934696 status: local 1/10 remote 0/20
 Dec 14 20:45:20 vpopmail qmail: 1450154720.938745 delivery 2: success: did_0+0+1/
