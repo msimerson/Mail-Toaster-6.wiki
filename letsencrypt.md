@@ -1,4 +1,4 @@
-## letsencrypt
+# How it works
 
 Uses the [acme.sh]() utility to validate and install TLS certificates from [Let's Encrypt]().
 
@@ -21,13 +21,14 @@ There are three vhosts where certs are installed:
 - Haproxy (HTTP)
     - /data/haproxy/ssl.d/
 
-Haproxy and Haraka will load and use all the certificates found in their respective TLS directories. Haproxy supports live reloads of the TLS certificates. Restarting Haraka is required to add new certs.
+Haproxy and Haraka will load and use all the certificates found in their respective TLS directories. Haproxy supports live reloads of TLS certificates. Restarting Dovecot and Haraka is required to add new certs.
 
 Dovecot requires configuration for each certificate (vhost). See the [Dovecot SSL docs](https://doc.dovecot.org/configuration_manual/dovecot_ssl_configuration/) and especially the bits about [SNI](https://doc.dovecot.org/configuration_manual/dovecot_ssl_configuration/#with-client-tls-sni-server-name-indication-support)
 
 
 ### Limitations
 
+- Requires running the `haproxy` and `webmail` services. `acme.sh` will create a token file and send the request to the certificate signer. The authentication response will be a HTTP request on port 80. Haproxy will route the request to the webmail jail.
 - Firewalls: if a network device is blocking port 80 requests to your server, this step will not work.
 
 ### Testing TLS configuration
