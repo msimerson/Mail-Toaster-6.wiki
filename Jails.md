@@ -50,6 +50,7 @@ Service | Command | Sample Output
 elasticsearch | `provision elasticsearch` | [elasticsearch]()
 [mailtest](testing) | `provision mailtest` | [mailtest](https://gist.github.com/msimerson/928679a8702994c39ab5f6ff6a39ad82)
 nagios  | `provision nagios` | [nagios](https://gist.github.com/msimerson/07f6d93be66e5d72437c4963088ff9c8)
+munin   | `provision munin` |
 
 There's a variety of [additional services](https://github.com/msimerson/Mail-Toaster-6/tree/master/provision) with recipes pre-baked.
 
@@ -64,3 +65,4 @@ Service | Command | Sample Output
 [rainloop](rainloop) | `provision rainloop ` | [rainloop](https://gist.github.com/msimerson/f81e52f449a147cb764d838cb1da9280)
 [horde](horde) | `provision horde ` | [horde](https://gist.github.com/msimerson/262f360df680c7c545392cb12e02acb9)
 [AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
+[dspam](dspam) | `provision dspam`  |
