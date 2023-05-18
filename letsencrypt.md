@@ -21,7 +21,7 @@ There are three vhosts where certs are installed:
 - Haproxy (HTTP)
     - /data/haproxy/ssl.d/
 
-Haproxy and Haraka will load and use all the certificates found in their respective TLS directories. After new or updated certs are installed, restarting each will cause the updated certs to take effect.
+Haproxy and Haraka will load and use all the certificates found in their respective TLS directories. Haproxy supports live reloads of the TLS certificates. Restarting Haraka is required to add new certs.
 
 Dovecot requires configuration for each certificate (vhost). See the [Dovecot SSL docs](https://doc.dovecot.org/configuration_manual/dovecot_ssl_configuration/) and especially the bits about [SNI](https://doc.dovecot.org/configuration_manual/dovecot_ssl_configuration/#with-client-tls-sni-server-name-indication-support)
 
