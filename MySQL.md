@@ -25,7 +25,7 @@ zroot/jails/mysql               196M  14.1G   653M  /jails/mysql
 
 Component | Used for | Justification
 ----------|----------|--------------
-[Vpopmail](https://github.com/msimerson/Mail-Toaster-6/wiki/Vpopmail)  | User Database | Systems with many thousands of users (small sites should use CDB)
+[Vpopmail](https://github.com/msimerson/Mail-Toaster-6/wiki/Vpopmail)  | User Database | 
 [SpamAssassin](https://github.com/msimerson/Mail-Toaster-6/wiki/SpamAssassin) | per-user prefs | Allows users to edit SA prefs from webmail
 [Rainloop](https://github.com/msimerson/Mail-Toaster-6/wiki/Rainloop)  | Address book | Can use Sqlite instead
 [Roundcube](/msimerson/Mail-Toaster-6/wiki/Roundcube)    | User prefs & Address book | Can use Sqlite instead
