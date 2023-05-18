@@ -65,4 +65,4 @@ Service | Command | Sample Output
 [rainloop](rainloop) | `provision rainloop ` | [rainloop](https://gist.github.com/msimerson/f81e52f449a147cb764d838cb1da9280)
 [horde](horde) | `provision horde ` | [horde](https://gist.github.com/msimerson/262f360df680c7c545392cb12e02acb9)
 [AVG](AVG)     | `provision avg`    | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
- | `provision dspam`  |
+dspam | `provision dspam`  |
