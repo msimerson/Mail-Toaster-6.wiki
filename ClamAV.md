@@ -7,9 +7,14 @@
 
 [Sample Output](https://gist.github.com/msimerson/e4db121839ca537615d8)
 
+### install ClamAV fangfrish
+
+Install the ClamAV [Fangfrisch](https://rseichter.github.io/fangfrisch/) sigs if CLAMAV_FANGFRISCH is != 0.
+
+
 ### install ClamAV unofficial
 
-Optionally, install the ClamAV unofficial sigs.
+Install the ClamAV unofficial sigs if CLAMAV_UNOFFICIAL is != 0.
 
 ```sh
 jailmanage clamav
