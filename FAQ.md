@@ -8,12 +8,14 @@
 7. [How to enable qmail-extensions?](#how-to-enable-qmail-extensions)
 8. [How can users change their password](#how-to-update-password)
 
+---
 ## How much RAM is needed?
 
 * A lightly used server: 2GB. Use only one virus and spam scanner, reduce zfs.arc_max, set node to aggressively garbage collect.
 * A small server with a few hundred users: 4GB would be just right.
 * Everyone else: 8GB min, 16GB is great, more than 32 is future-proofing.
 
+---
 Large RAM consumers:
 
 * ZFS: 1+ GB  (see vfs.zfs.arc_max)
@@ -27,6 +29,7 @@ Large RAM consumers:
 
 A good cloud based server (VPS/VM/jail) that satisfies these requirements should run about $40/mo. A server which greatly exceeds these requirements (48GB RAM, 8 Xeon cores, 3-4 disks) runs about $400 on eBay.
 
+---
 ## What has changed
 
 since [the tnpi wiki](https://www.tnpi.net/wiki/MT6_Virtual) instructions?
@@ -55,10 +58,12 @@ since [the tnpi wiki](https://www.tnpi.net/wiki/MT6_Virtual) instructions?
 
 See the [Roadmap](https://github.com/msimerson/Mail-Toaster-6/wiki/ROADMAP)
 
+---
 ## Where is my old jail
 
 When you provision a new jail the old filesystem gets renamed to $name.last. It remains until you provision that jail again (or manually destroy it). If you provision a new jail and it doesn't work properly, you can always restore the last working version.
 
+---
 ## Why microservices
 
 * Each service (aka. deployment unit) is now tiny and easy to deploy.
@@ -79,6 +84,7 @@ When you provision a new jail the old filesystem gets renamed to $name.last. It 
     * put HAproxy on a pair of load balanced servers
 * **Security**: services are isolated into VMs and are now network services. Service isolation helps limit the ability of attackers to escalate vulnerabilities.
 
+---
 ## Why Jails
 
 * ZFS filesystems
@@ -95,10 +101,12 @@ When you provision a new jail the old filesystem gets renamed to $name.last. It 
 
 Jails (and Solaris Containers) are between the high expense but excellent isolation of a hypervisor and the low expense but poor isolation of a docker / linux container. All great tools, with each serving their niches very, very well.
 
+---
 ## How to enable qmail-extensions
 
 * in the vpopmail jail, add `$Qmail::Deliverable::VPOPMAIL_EXT = 1;` to /usr/local/bin/qmail-deliverabled. Then kill the qmail-deliverabled daemon. It will be restarted automatically.
 
+---
 ## How To Update Password
 
 1. via qmailadmin
