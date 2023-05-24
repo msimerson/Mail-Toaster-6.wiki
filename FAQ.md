@@ -6,6 +6,7 @@
 5. [Why microservices?](#why-microservices)
 6. [Why Jails?](#why-jails)
 7. [How to enable qmail-extensions?](#how-to-enable-qmail-extensions)
+8. [How can users change their password](#how-to-update-password)
 
 ## How much RAM is needed?
 
@@ -97,3 +98,11 @@ Jails (and Solaris Containers) are between the high expense but excellent isolat
 ## How to enable qmail-extensions
 
 * in the vpopmail jail, add `$Qmail::Deliverable::VPOPMAIL_EXT = 1;` to /usr/local/bin/qmail-deliverabled. Then kill the qmail-deliverabled daemon. It will be restarted automatically.
+
+## How To Update Password
+
+1. via qmailadmin
+2. via qmailadmin and the squirrelmail qmailadmin plugin
+3. roundcube webmail, via the `password` plugin. Configure for `vpopmaild`. Bonus: has password strength requirements.
+
+
