@@ -52,7 +52,7 @@ This would make it conceptually simpler to replace an entire jail with an altern
 
 - [x] host adds NAT for all jails
 - [ ] haraka jail adds ports 25, 465, & 587
-- [ ] webjail jail adds ports 80, 443
+- [ ] webmail jail adds ports 80, 443
 - [ ] dovecot jail adds ports 110, 143, 993, 995
 
 # Upgrade handling
