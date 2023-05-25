@@ -1,17 +1,17 @@
-In a MT6 environment one can have multiple domains and HaProxy will provide the right SSL certificate for each of your domain names.
+In a MT6 environment one can have multiple domains and HAProxy will provide the right SSL certificate for each of your domain names.
 
 You'll need your ca-bundle or intermediate certificate(s) and your private key and of course your crt file from the place you purchased the signed certificate from. 
 
 ## The Preferred Way
 
-Haproxy supports loading all the TLS certificates in a directory. The default haproxy.conf file has a commented line that enables this feature. Edit `/data/haproxy/etc/haproxy.conf` and comment out the first `bind :::443` line and uncomment the second. Example lines:
+HAProxy supports loading all the TLS certificates in a directory. The default haproxy.conf file has a commented line that enables this feature. Edit `/data/haproxy/etc/haproxy.conf` and comment out the first `bind :::443` line and uncomment the second. Example lines:
 
 ````
 bind :::443 v4v6 alpn h2,http/1.1 ssl crt /etc/ssl/private
 #bind :::443 v4v6 alpn h2,http/1.1 ssl crt /etc/ssl/private crt /data/ssl.d
 ````
 
-By enabling the second line, Haproxy will first load the *default* certificate (for requests with no SNI match) at /etc/ssl/private and then load all the TLS certificates in the directory /data/ssl.d. Haproxy will use SNI to match incoming requests with the proper certificate.
+By enabling the second line, HAProxy will first load the *default* certificate (for requests with no SNI match) at /etc/ssl/private and then load all the TLS certificates in the directory /data/ssl.d. Haproxy will use SNI to match incoming requests with the proper certificate.
 
 ## Legacy Way
 
