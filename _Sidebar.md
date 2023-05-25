@@ -1,7 +1,7 @@
 ### Mail Toaster 6
 
 - [Introduction](/msimerson/Mail-Toaster-6/wiki)
-- [FreeBSD](FreeBSD)
+- [FreeBSD](FreeBSD) (host)
 - [Base](Base)
 - [Jails](Jails)
 - [testing](testing)
