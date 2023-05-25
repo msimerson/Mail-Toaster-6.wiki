@@ -1,8 +1,3 @@
-## decide for MariaDB
-
-If you want a high performance replacement for MySQL, you can also install MariaDB. Google to see the differences.
-Set the export TOASTER_MARIADB to `1` and MariaDB will be installed instead of MySQL.
-
 ## create jail 'mysql'
 
 ```sh
@@ -20,6 +15,12 @@ Notice that mysql has a separate data volume. When a new MySQL jail gets provisi
 zroot/data/mysql                111M  14.1G   111M  /data/mysql
 zroot/jails/mysql               196M  14.1G   653M  /jails/mysql
 ```
+
+### decide for MariaDB
+
+If you want a high performance replacement for MySQL, you can also install MariaDB. Google to see the differences.
+Set the export TOASTER_MARIADB to `1` and MariaDB will be installed instead of MySQL.
+
 
 ### Mail-Toaster components that *can* use MySQL
 
