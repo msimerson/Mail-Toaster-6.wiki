@@ -76,7 +76,7 @@ Save the file:
 
 You're done.
 
-Umount the HaProxy Jail
+Unmount the haproxy Jail
 
 ```sh
 # exit
