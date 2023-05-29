@@ -84,5 +84,5 @@ You can find the list of tested apps at [LinuxApps](https://wiki.freebsd.org/Lin
 
 ### How is this Different?
 
-I found a number of HowTo articles on "FreeBSD Linux jails" but all of them require installing debootstrap or linux_base-c7 on the host. I want _all_ the linux related stuff to live within a jail. Especially since debootstrap has 27 dependencies. I prefer to keep the host OS succinct and push deps down into the jails that need them.
+I found a number of HowTo articles on "FreeBSD Linux jails" but all of them require installing debootstrap or linux_base-c7 on the host. That does work, and it is easier, but I want _all_ the linux related stuff within a jail. Especially since debootstrap has 27 dependencies. I prefer to keep the host OS succinct and push deps down into the jails that need them.
 
