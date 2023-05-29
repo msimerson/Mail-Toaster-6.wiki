@@ -37,7 +37,7 @@ The debootstrap script performs several mounts (varies by distro & version) as i
 
     a. install [sysutils/debootstrap](https://www.freshports.org/sysutils/debootstrap/) with `pkg install debootstrap`.
 
-    b. run `debootstrap jammy /compat/linux`. This will install Ubuntu Jammy into /compat/linux. If the console output doesn't end with "Base system installed successfully", then check the debootstap log at /compat/linux/debootstrap/debootstrap.log for errors and clues for what went wrong. (Reading the logs and tracking the errors back to the install scripts to see what they were doing that fails is how I was able to get Ubuntu successfully installed **within** the jail, vs every other HOWTO installing debootstrap on the host).
+    b. run `debootstrap jammy /compat/linux`. This will install Ubuntu Jammy into /compat/linux. If the console output doesn't end with "Base system installed successfully", then check the debootstap log at /compat/linux/debootstrap/debootstrap.log for errors and clues for what went wrong. (Reading the logs and tracking the errors back to the install scripts to see what fails is how I was able to get Ubuntu successfully installed **within** a jail).
 
 5. Shut down the jail with `jail -r ubuntu`
 6. Add the fs mounts in the jails config file, either /etc/jail.conf or /etc/jail.conf.d/$name.conf. To share home directory contents and run X11 apps, you will also need [null mounts](https://www.freebsd.org/cgi/man.cgi?nullfs) for /home and /tmp. Here's a working /etc/jail.conf.d/ubuntu.conf:
