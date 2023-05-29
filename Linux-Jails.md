@@ -81,3 +81,8 @@ For arm64, it should look like this:
 `deb http://ports.ubuntu.com/ubuntu-ports jammy main universe restricted multiverse`
 
 You can find the list of tested apps at [LinuxApps](https://wiki.freebsd.org/LinuxApps). Feel free to add new entries.
+
+### How is this Different?
+
+I found a number of HowTo articles on "FreeBSD Linux jails" but all of them require installing debootstrap or linux_base-c7 on the host. I want _all_ the linux related stuff to live within a jail. Especially since debootstrap has 27 dependencies. I prefer to keep the host OS succinct and push deps down into the jails that need them.
+
