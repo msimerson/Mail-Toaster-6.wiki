@@ -44,20 +44,16 @@ anchor "allow/*"
 Each jail inserts PF rules when it starts and removes them when it stops. This happens using jail.conf hooks to call a shell script that loads named config files. From /etc/jail.conf.d/dovecot.conf:
 
 ````
-$data = "/data/dovecot";
-dovecot	{
-    #....other stuff
-    exec.created = "$data/etc/pf.conf.d/do.sh load";
-    exec.poststop = "$data/etc/pf.conf.d/do.sh unload";
-}
+    exec.created = "/data/dovecot/etc/pf.conf.d/pfrule.sh load";
+    exec.poststop = "/data/dovecot/etc/pf.conf.d/pfrule.sh unload";
 ````
 
-#### do.sh
+#### pfrule.sh
 
-do.sh lists all .conf files in its directory and attempts to load them based on the file's name. Therefore, the base name of each config file must match an anchor in /etc/pf.conf. Example:
+pfrule.sh lists all .conf files in its working directory and attempts to [un]load them based on the file's name. Therefore, the base name of each config file must match an anchor in /etc/pf.conf. Example:
 
 ```sh
 ls /data/dovecot/etc/pf.conf.d/
-do.sh*    nat.conf  rdr.conf allow.conf
+pfrule.sh*    nat.conf  rdr.conf allow.conf
 ```
 
