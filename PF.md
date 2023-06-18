@@ -60,7 +60,6 @@ pfrule.sh*    nat.conf  rdr.conf allow.conf
 #### rdr.conf
 
 ````
-# cat rdr.conf
 # to permit legacy users to access insecure POP3 & IMAP, add their IPs/masks
 table <insecure_mua> persist file "/data/dovecot/etc/pf.conf.d/insecure_mua"
 
@@ -69,4 +68,12 @@ rdr inet6 proto tcp from any to <ext_ip6> port { 993 995 } -> fd7a:e5cd:1fc1:186
 
 rdr inet  proto tcp from <insecure_mua> to <ext_ip4> port { 110 143 } -> 172.16.15.15
 rdr inet6 proto tcp from <insecure_mua> to <ext_ip6> port { 110 143 } -> fd7a:e5cd:1fc1:186f:dead:beef:cafe:000f
+````
+
+#### allow.conf
+
+````
+mua_ports = "{ 110 143 993 995 }"
+table <mua_servers> { 172.16.15.15, fd7a:e5cd:1fc1:186f:dead:beef:cafe:000f }
+pass in quick proto tcp from any to <mua_servers> port $mua_ports
 ````
