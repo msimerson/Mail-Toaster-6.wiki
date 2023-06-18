@@ -41,7 +41,7 @@ anchor "allow/*"
 
 ### Jails
 
-Each jail inserts PF rules when it starts and removes them when it stops. This happens using jail.conf hooks to call a shell script that loads named config files. From /etc/jail.conf.d/dovecot.conf:
+Each jail inserts PF rules when it starts and removes them when it stops. This happens using jail.conf hooks to call a shell script that loads named config files. From `/etc/jail.conf.d/dovecot.conf`:
 
 ````
     exec.created = "/data/dovecot/etc/pf.conf.d/pfrule.sh load";
@@ -50,10 +50,23 @@ Each jail inserts PF rules when it starts and removes them when it stops. This h
 
 #### pfrule.sh
 
-pfrule.sh lists all .conf files in its working directory and attempts to [un]load them based on the file's name. Therefore, the base name of each config file must match an anchor in /etc/pf.conf. Example:
+pfrule.sh lists all .conf files in its working directory and attempts to [un]load them based on the file's name. Therefore, the base name of each config file must match an anchor in `/etc/pf.conf`. Example:
 
 ```sh
 ls /data/dovecot/etc/pf.conf.d/
 pfrule.sh*    nat.conf  rdr.conf allow.conf
 ```
 
+#### rdr.conf
+
+````
+# cat rdr.conf
+# to permit legacy users to access insecure POP3 & IMAP, add their IPs/masks
+table <insecure_mua> persist file "/data/dovecot/etc/pf.conf.d/insecure_mua"
+
+rdr inet  proto tcp from any to <ext_ip4> port { 993 995 } -> 172.16.15.15
+rdr inet6 proto tcp from any to <ext_ip6> port { 993 995 } -> fd7a:e5cd:1fc1:186f:dead:beef:cafe:000f
+
+rdr inet  proto tcp from <insecure_mua> to <ext_ip4> port { 110 143 } -> 172.16.15.15
+rdr inet6 proto tcp from <insecure_mua> to <ext_ip6> port { 110 143 } -> fd7a:e5cd:1fc1:186f:dead:beef:cafe:000f
+````
