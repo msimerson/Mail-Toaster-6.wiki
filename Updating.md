@@ -30,6 +30,49 @@ Provision anew any jails affected by the security updates.
 
 MySQL was optional prior to 2021. When a toaster was built without it, vpopmail used the CDB backend. Dovecot has since dropped support for vpopmail authentication. The workaround is using dovecot's SQL passdb driver. That requires vpopmail to be converted to the MySQL backend. Vpopmail includes the `vconvert` utility to do the migration. See [#481](https://github.com/msimerson/Mail-Toaster-6/issues/481) regarding domain aliases.
 
+---
+
+#### MySQL 8 upgrade
+
+- [MySQL 8 Prerequisites](https://dev.mysql.com/doc/refman/8.0/en/upgrade-prerequisites.html)
+- [MySQL 8 Upgrade from 5.7](https://dev.mysql.com/blog-archive/inplace-upgrade-from-mysql-5-7-to-mysql-8-0/)
+
+````
+# zfs snapshot zroot/data/mysql@2023-09-27
+# zfs snapshot zroot/jails/mysql@2023-09-27
+
+# jexec mysql
+# mysql_upgrade
+
+# mysqlcheck --all-databases --check-upgrade
+# mysqldump --all-databases --triggers --routines --events --master-data > /data/all.sql
+
+# service mysql-server stop
+# pkg install -y mysql80-server
+# service mysql-server start
+````
+
+If all has gone well, you'll have MySQL 8.0 running.
+
+---
+
+#### MySQL Data Migration
+
+Prior to Oct 2023, /data/mysql filesystem was **the** mysql database directory, mounted within the mysql jail at /var/db/mysql. This prevented the ability to also store other jail metadata, such as `etc` (config) files on the persistent data filesystem. To resolve this, the MySQL DB files need to be moved into a subdirectory. This must be done while MySQL is not running. The lightly tested process I've used looks like this:
+
+````
+# zfs snapshot zroot/data/mysql@2023-09-27
+# zfs snapshot zroot/jails/mysql@2023-09-27
+# service jail stop mysql
+# cd /data/mysql
+# mkdir db
+# mv * db/
+# vim /etc/jail.conf (update the data mount origin from `/data/mysql` to `/data/mysql/db`)
+# service jail start mysql
+````
+
+Test and assure the MySQL service is working correctly. After confirmation, delete the two ZFS snapshots.
+
 ### unbound
 
 * if 'dns' jail was provisioned before 11 Dec 2016, the data volume MUST be added to /etc/jail.conf.
