@@ -75,24 +75,34 @@ Prior to Oct 2023, /data/mysql filesystem was **the** mysql database directory, 
 
 Test and assure the MySQL service is working correctly. After confirmation, delete the two ZFS snapshots.
 
+---
+
 ### unbound
 
 * if 'dns' jail was provisioned before 11 Dec 2016, the data volume MUST be added to /etc/jail.conf.
 
+---
+
 ### Haraka
 
 * config directory moved from /usr/local/haraka to /data
+
+---
 
 ### Dovecot
 
 * config directory moved to /data/dovecot/etc
 * in 2021, vpopmail auth support was removed. This requires manually updating your dovecot config to switch to the SQL based authentication. Reference your locally installed files against the updated ones in the [dovecot provisioning script](https://github.com/msimerson/Mail-Toaster-6/blob/master/provision/dovecot.sh).
 
+---
+
 ### ClamAV unofficial
 
 * older versions (pre 5.4.1 MT6 update) preserved clamav-unofficial-sigs.conf. That file no longer exists.
 * newer versions instead have a user.conf file which **is** preserved now.
 * so, manually copy local changes from clamav-unofficial-sigs.conf to user.conf
+
+---
 
 ### Webmail
 
@@ -109,6 +119,8 @@ As of 2016-12-09, the webmail jail no longer has squirrelmail and roundcube inst
 #### 2023
 
 When webmail jails with nginx are rebuilt, nginx is configured to expect proxy v2 requests. On older systems, proxy wasn't added in the haproxy config for those jails. After those jails are re-provisioned, the web service will time out. The solution is to edit `/data/haproxy/etc/haproxy.conf` and add `send-proxy-v2` to the backend -> server line.
+
+---
 
 ### Courier-IMAP
 
