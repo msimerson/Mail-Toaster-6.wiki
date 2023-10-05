@@ -106,6 +106,10 @@ As of 2016-12-09, the webmail jail no longer has squirrelmail and roundcube inst
 - if roundcube or squirrelmail used mysql, their mysql perms need updating (see [#221](/msimerson/Mail-Toaster-6/issues/221))
 - the CLI commands are untested and approximations (based on memory) of what need to be done.
 
+#### 2023
+
+When webmail jails with nginx are rebuilt, nginx is configured to expect proxy v2 requests. On older systems, proxy wasn't added in the haproxy config for those jails. After those jails are re-provisioned, the web service will time out. The solution is to edit `/data/haproxy/etc/haproxy.conf` and add `send-proxy-v2` to the backend -> server line.
+
 ### Courier-IMAP
 
 There is no courier-imap support in MT6. If you haven't yet converted to Dovecot, now is the time. Have a look at [Migrating to Dovecot](https://www.tnpi.net/wiki/Migrating_to_Dovecot) on the old wiki and issue [#201](https://github.com/msimerson/Mail-Toaster-6/issues/201)
