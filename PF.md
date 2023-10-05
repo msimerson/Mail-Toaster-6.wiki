@@ -41,7 +41,7 @@ anchor "allow/*"
 
 ### Jails
 
-Each jail inserts PF rules when it starts and removes them when it stops. This happens using jail.conf hooks to call a shell script that loads named config files. From `/etc/jail.conf.d/dovecot.conf`:
+Each jail inserts PF rules when it starts and removes them when it stops. This happens using jail.conf hooks to call a shell script that loads named config files. From `data/etc/jail.conf.d/dovecot.conf`:
 
 ````
     exec.created = "/data/dovecot/etc/pf.conf.d/pfrule.sh load";
