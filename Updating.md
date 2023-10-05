@@ -47,7 +47,7 @@ MySQL was optional prior to 2021. When a toaster was built without it, vpopmail 
 # mysql_upgrade
 
 # mysqlcheck --all-databases --check-upgrade
-# mysqldump --all-databases --triggers --routines --events --master-data > /data/all.sql
+# mysqldump --all-databases --triggers --routines --events --master-data > /root/all.sql
 
 # service mysql-server stop
 # pkg install -y mysql80-server
