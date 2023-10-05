@@ -38,8 +38,10 @@ MySQL was optional prior to 2021. When a toaster was built without it, vpopmail 
 - [MySQL 8 Upgrade from 5.7](https://dev.mysql.com/blog-archive/inplace-upgrade-from-mysql-5-7-to-mysql-8-0/)
 
 ````
-# zfs snapshot zroot/data/mysql@2023-09-27
 # zfs snapshot zroot/jails/mysql@2023-09-27
+# service jail stop mysql
+# zfs snapshot zroot/data/mysql@2023-09-27
+# service jail start mysql
 
 # jexec mysql
 # mysql_upgrade
