@@ -66,6 +66,7 @@ Prior to Oct 2023, /data/mysql filesystem was **the** mysql database directory, 
 # service jail stop mysql
 # cd /data/mysql
 # mkdir db
+# chown 88 db
 # mv * db/
 # vim /etc/jail.conf (update the data mount origin from `/data/mysql` to `/data/mysql/db`)
 # service jail start mysql
