@@ -38,7 +38,7 @@ MySQL was optional prior to 2021. When a toaster was built without it, vpopmail 
 - [MySQL 8 Upgrade from 5.7](https://dev.mysql.com/blog-archive/inplace-upgrade-from-mysql-5-7-to-mysql-8-0/)
 
 ````
-# zfs snapshot zroot/jails/mysql@2023-09-27
+# zfs snapshot zroot/jails/mysql@`date '+%Y-%m-%d'`
 # service jail stop mysql && zfs snapshot zroot/data/mysql@2023-09-27 && service jail start mysql
 
 # jexec mysql
@@ -62,8 +62,8 @@ If all has gone well, you'll have MySQL 8.0 running.
 Prior to Oct 2023, /data/mysql filesystem was **the** mysql database directory, mounted within the mysql jail at /var/db/mysql. This prevented the ability to also store other jail metadata, such as `etc` (config) files on the persistent data filesystem. To resolve this, the MySQL DB files need to be moved into a subdirectory. This must be done while MySQL is not running. The lightly tested process I've used looks like this:
 
 ````
-# zfs snapshot zroot/data/mysql@2023-09-27
-# zfs snapshot zroot/jails/mysql@2023-09-27
+# zfs snapshot zroot/data/mysql@`date'+%Y-%m-%d'`
+# zfs snapshot zroot/jails/mysql@`date '+%Y-%m-%d'`
 # service jail stop mysql
 # cd /data/mysql
 # mkdir db
