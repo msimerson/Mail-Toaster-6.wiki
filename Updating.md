@@ -64,14 +64,26 @@ Prior to Oct 2023, /data/mysql filesystem was **the** mysql database directory, 
 ````
 # zfs snapshot zroot/data/mysql@`date'+%Y-%m-%d'`
 # zfs snapshot zroot/jails/mysql@`date '+%Y-%m-%d'`
+# jexec mysql mkdir /data
 # service jail stop mysql
 # cd /data/mysql
 # mkdir db
 # chown 88 db
 # mv * db/
-# vim /etc/jail.conf (update the data mount origin from `/data/mysql` to `/data/mysql/db`)
+# vim /etc/jail.conf (see diff 👇)
 # service jail start mysql
 ````
+
+```diff
+ mysql  {
+                ip4.addr = lo1|172.16.15.4;
+                ip6.addr = lo1|fd7a:e5cd:1fc1:afb5:dead:beef:cafe:0004;
+-               mount += "/data/mysql    $path/var/db/mysql nullfs rw 0 0";
++               mount += "/data/mysql    $path/data         nullfs rw 0 0";
++               mount += "/data/mysql/db $path/var/db/mysql nullfs rw 0 0";
+        }
+ 
+```
 
 Test and assure the MySQL service is working correctly. After confirmation, delete the two ZFS snapshots.
 
