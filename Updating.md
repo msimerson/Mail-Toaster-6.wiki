@@ -62,7 +62,7 @@ If all has gone well, you'll have MySQL 8.0 running.
 Prior to Oct 2023, /data/mysql filesystem was **the** mysql database directory, mounted within the mysql jail at /var/db/mysql. This prevented the ability to also store other jail metadata, such as `etc` (config) files on the persistent data filesystem. To resolve this, the MySQL DB files need to be moved into a subdirectory. This must be done while MySQL is not running. The lightly tested process I've used looks like this:
 
 ````
-# zfs snapshot zroot/data/mysql@`date'+%Y-%m-%d'`
+# zfs snapshot zroot/data/mysql@`date '+%Y-%m-%d'`
 # zfs snapshot zroot/jails/mysql@`date '+%Y-%m-%d'`
 # jexec mysql mkdir /data
 # service jail stop mysql
