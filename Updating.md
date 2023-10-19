@@ -81,11 +81,35 @@ Prior to Oct 2023, /data/mysql filesystem was **the** mysql database directory, 
 -               mount += "/data/mysql    $path/var/db/mysql nullfs rw 0 0";
 +               mount += "/data/mysql    $path/data         nullfs rw 0 0";
 +               mount += "/data/mysql/db $path/var/db/mysql nullfs rw 0 0";
++               mount += "tmpfs          $path/tmp          tmpfs  rw,mode=01777,noexec,nosuid 0 0";
         }
  
 ```
 
-Test and assure the MySQL service is working correctly. After confirmation, delete the two ZFS snapshots.
+Test and assure the MySQL service is working correctly. Then update the config to access the db from the `/data/db` path.
+
+```sh
+jexec mysql
+mkdir /data/etc && chown 88:88 /data/etc
+cat /data/db/my.cnf | sed -e 's|/var/db/mysql|/data/db|' -e '/tmpdir/s|=.*|= /tmp|' > /data/etc/extra.cnf
+sysrc mysql_dbdir="/data/db";
+sysrc mysql_optfile="/data/etc/extra.cnf";
+```
+
+Assure the file extra.cnf has the following three declarations in the `[mysqld]` section:
+
+```ini
+[mysqld]
+datadir                         = /data/db
+innodb_data_home_dir            = /data/db
+innodb_log_group_home_dir       = /data/db
+```
+
+```sh
+service jail restart mysql
+```
+
+After confirming again that MySQL is working, delete the two ZFS snapshots.
 
 ---
 
