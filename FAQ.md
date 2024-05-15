@@ -7,6 +7,7 @@
 6. [Why Jails?](#why-jails)
 7. [How to enable qmail-extensions?](#how-to-enable-qmail-extensions)
 8. [How can users change their password](#how-to-update-password)
+9. [How can I enable lastauth updating](#how-to-update-lastauth)
 
 ---
 ## How much RAM is needed?
@@ -114,3 +115,6 @@ Jails (and Solaris Containers) are between the high expense but excellent isolat
 3. roundcube webmail, via the `password` plugin. Configure for `vpopmaild`. Bonus: has password strength requirements.
 
 
+## How To Update Lastauth
+
+See [Dovecot-SQL-updating-mysql-lastauth](https://github.com/msimerson/Mail-Toaster-6/wiki/Dovecot-SQL-updating-mysql-lastauth)
