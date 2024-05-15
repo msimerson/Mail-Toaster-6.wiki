@@ -126,7 +126,7 @@ After confirming again that MySQL is working, delete the two ZFS snapshots.
 ### Dovecot
 
 * config directory moved to /data/dovecot/etc
-* in 2021, vpopmail auth support was removed. This requires manually updating your dovecot config to switch to the SQL based authentication. Reference your locally installed files against the updated ones in the [dovecot provisioning script](https://github.com/msimerson/Mail-Toaster-6/blob/master/provision/dovecot.sh).
+* in 2021, vpopmail auth support was removed. This requires manually updating your dovecot config to switch to the SQL based authentication. Reference your locally installed files against the updated ones in the [dovecot provisioning script](https://github.com/msimerson/Mail-Toaster-6/blob/master/provision/dovecot.sh). See also [updating lastauth](https://github.com/msimerson/Mail-Toaster-6/wiki/Dovecot-SQL-updating-mysql-lastauth).
 
 ---
 
