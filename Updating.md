@@ -42,9 +42,7 @@ MySQL was optional prior to 2021. When a toaster was built without it, vpopmail 
 # service jail stop mysql && zfs snapshot zroot/data/mysql@`date '+%Y-%m-%d'` && service jail start mysql
 
 # jexec mysql
-# pkg install -y mysql57-server mysql57-client (update to latest 5.7.x)
 # mysql_upgrade
-
 # mysqlcheck --all-databases --check-upgrade
 # mysqldump --all-databases --triggers --routines --events > /root/all.sql
 
