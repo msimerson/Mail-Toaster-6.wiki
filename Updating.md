@@ -26,6 +26,17 @@ Provision anew any jails affected by the security updates.
 
 ## Changes
 
+### Reverse Proxy
+
+- the reverse proxy (nginx or haproxy) no longer sends proxy_protocol
+  - remove instances of send-proxy-v2 from haproxy.conf and proxy_protocol from nginx/server.d/* files
+- data: standardize dirs in /data file systems
+  - mt: stage_setup_tls populates /data/etc/tls
+  - dovecot: /data/etc/ssl -> /data/etc/tls
+  - haproxy: /data/ssl.d -> /data/etc/tls.d
+  - letsencrypt & webmail: acme document root /data -> /data/htdocs
+- for details, see [#595](https://github.com/msimerson/Mail-Toaster-6/pull/595)
+
 ### mysql
 
 MySQL was optional prior to 2021. When a toaster was built without it, vpopmail used the CDB backend. Dovecot has since dropped support for vpopmail authentication. The workaround is using dovecot's SQL passdb driver. That requires vpopmail to be converted to the MySQL backend. Vpopmail includes the `vconvert` utility to do the migration. See [#481](https://github.com/msimerson/Mail-Toaster-6/issues/481) regarding domain aliases.
