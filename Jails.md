@@ -15,18 +15,18 @@ Service | Command | RAM (MB) | Sample Output
 [SpamAssassin](SpamAssassin) |`provision spamassassin` | 128 | [spamassassin](https://gist.github.com/msimerson/2a3c8b7a01fa3b5aa64c)
 [Dovecot](Dovecot) | `provision dovecot` | 30 | [dovecot](https://gist.github.com/msimerson/0fcd0900cb92c3e8fc7a)
 [Haraka](Haraka) | `provision haraka`  | 400 | [haraka](https://gist.github.com/msimerson/d0756f0151afd9e29649)
-[Haproxy](Haproxy) | `provision haproxy` | 30 | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
 [Let's Encrypt](letsencrypt) | `provision letsencrypt` | 0 | [letsencrypt](https://gist.github.com/msimerson/)
 
 ---
 
 ### Webmail Apps
 
-The webmail jail is an index page with links to the various HTTP services available on your server. With it you likely want to install at least one webmail service.
+The webmail jail is an index page with links to the various HTTP services available on your server. With it you likely want to install at least one webmail service. Either haproxy or nginx (in the webmail jail) can serve as the reverse proxy, exposing the HTTP endpoints to the internet.
 
 Service | Command | RAM | Sample Output
 --------|---------|----:| -------------
 [webmail](webmail) | `provision webmail` | 20 | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
+[Haproxy](Haproxy) | `provision haproxy` | 30 | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
 [roundcube](roundcube) | `provision roundcube` | 85 | [roundcube](https://gist.github.com/msimerson/41710e81130a3d5cf2955dd5fe8aadd3)
 [snappymail](snappymail) | `provision snappymail` | 110 | [snappymail](https://gist.github.com/msimerson/4f5187af137e21a26de767902903fa4b)
 
