@@ -51,9 +51,9 @@
 This would make it conceptually simpler to replace an entire jail with an alternative (dovecot -> courier-imap, unbound -> BIND, haraka -> ASSP, etc). Each jail would still have a dedicated IP and the presence of port mappings would determine traffic routing.
 
 - [x] host adds NAT for all jails
-- [ ] haraka jail adds ports 25, 465, & 587
-- [ ] webmail jail adds ports 80, 443
-- [ ] dovecot jail adds ports 110, 143, 993, 995
+- [x] haraka jail adds ports 25, 465, & 587
+- [x] webmail jail adds ports 80, 443
+- [x] dovecot jail adds ports 110, 143, 993, 995
 
 # Upgrade handling
  
