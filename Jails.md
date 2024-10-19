@@ -26,9 +26,9 @@ The webmail jail is an index page with links to the various HTTP services availa
 Service | Command | RAM | Sample Output
 --------|---------|----:| -------------
 [webmail](webmail) | `provision webmail` | 20 | [webmail](https://gist.github.com/msimerson/af4b4511d45cf87ed5be)
-[Haproxy](Haproxy) | `provision haproxy` | 30 | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
 [roundcube](roundcube) | `provision roundcube` | 85 | [roundcube](https://gist.github.com/msimerson/41710e81130a3d5cf2955dd5fe8aadd3)
 [snappymail](snappymail) | `provision snappymail` | 110 | [snappymail](https://gist.github.com/msimerson/4f5187af137e21a26de767902903fa4b)
+[Haproxy](Haproxy) | `provision haproxy` | 30 | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
 
 --- 
 
