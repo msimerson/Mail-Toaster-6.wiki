@@ -54,26 +54,37 @@ pfrule.sh lists all .conf files in its working directory and attempts to [un]loa
 
 ```sh
 ls /data/dovecot/etc/pf.conf.d/
-pfrule.sh*    nat.conf  rdr.conf allow.conf
+pfrule.sh*    rdr.conf allow.conf table
 ```
 
 #### rdr.conf
 
 ````
-# to permit legacy users to access insecure POP3 & IMAP, add their IPs/masks
-table <insecure_mua> persist file "/data/dovecot/etc/pf.conf.d/insecure_mua"
+rdr inet  proto tcp from any to <dovecot> port { 993 995 } -> 172.16.15.15
+rdr inet6 proto tcp from any to <dovecot> port { 993 995 } -> fd7a:e5cd:1fc1:186f:dead:beef:cafe:000f
 
-rdr inet  proto tcp from any to <ext_ip4> port { 993 995 } -> 172.16.15.15
-rdr inet6 proto tcp from any to <ext_ip6> port { 993 995 } -> fd7a:e5cd:1fc1:186f:dead:beef:cafe:000f
-
-rdr inet  proto tcp from <insecure_mua> to <ext_ip4> port { 110 143 } -> 172.16.15.15
-rdr inet6 proto tcp from <insecure_mua> to <ext_ip6> port { 110 143 } -> fd7a:e5cd:1fc1:186f:dead:beef:cafe:000f
+# to permit legacy users to access insecure POP3 & IMAP, add their IPs/masks to ./table/insecure_mua
+rdr inet  proto tcp from <insecure_mua> to <dovecot> port { 110 143 } -> 172.16.15.15
+rdr inet6 proto tcp from <insecure_mua> to <dovecot> port { 110 143 } -> fd7a:e5cd:1fc1:186f:dead:beef:cafe:000f
 ````
 
 #### allow.conf
 
 ````
-mua_ports = "{ 110 143 993 995 }"
-table <mua_servers> { 172.16.15.15, fd7a:e5cd:1fc1:186f:dead:beef:cafe:000f }
-pass in quick proto tcp from any to <mua_servers> port $mua_ports
+ext_if = "ix2"
+
+mua_ports = "{ 993 995 }"
+insecure_ports = "{ 110 143 }"
+
+block in log on $ext_if from any to <dovecot>
+
+pass in quick proto tcp from any to <dovecot> port $mua_ports
+pass in quick proto tcp from <insecure_mua> to <dovecot> port $insecure_ports
+
+# allow pings
+pass in quick inet proto icmp from any to <dovecot> icmp-type 8 code 0
+pass in quick proto icmp6 from any to <dovecot>
 ````
+
+#### table/dovecot
+
