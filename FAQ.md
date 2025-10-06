@@ -8,6 +8,7 @@
 7. [How to enable qmail-extensions?](#how-to-enable-qmail-extensions)
 8. [How can users change their password](#how-to-update-password)
 9. [How can I enable lastauth updating](#how-to-update-lastauth)
+10. [How can I create a custom jail](https://github.com/msimerson/Mail-Toaster-6/wiki/HOWTO:-create-a-custom-jail)
 
 ---
 ## How much RAM is needed?
