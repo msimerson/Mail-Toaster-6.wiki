@@ -16,8 +16,8 @@ If you wish to make customizations to all future jails, make those changes withi
 
 ```sh
 # uname -r
-13.2-RELEASE-p0
-zfs destroy zroot/jails/base-13.2-RELEASE@p0
+15.0-RELEASE
+zfs destroy zroot/jails/base-15.0-RELEASE@p0
 ```
 
 #### install CA $igned certificate
