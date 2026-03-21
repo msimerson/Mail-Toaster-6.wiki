@@ -19,3 +19,7 @@ DB ID  |  service  | detail
 6 | Rspamd | BAYES tokens
 7 | zonemta | [ZoneMTA](https://github.com/zone-eu/zone-mta)
 8 | wildduck | [WildDuck](https://github.com/nodemailer/wildduck)
+
+## Memory Use
+
+Redis' memory use scales based on what's being used. The largest DB on a mail server is likely to be Rspamd BAYES, which can grow to be a couple GB.
