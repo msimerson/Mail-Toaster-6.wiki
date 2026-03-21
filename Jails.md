@@ -6,7 +6,7 @@ Service | Command | RAM (MB) | Sample Output
 --------|---------|----:| -----------------
 [DNS](DNS)   | `provision dns`    | 30 | [dns](https://gist.github.com/msimerson/81013613e1d4ba20913d)
 [MySQL](MySQL) | `provision mysql`  | 1800 | [mysql](https://gist.github.com/msimerson/2ea2e5a986bb7f9e5b97)
-[Redis](Redis) | `provision redis`  | 40 | [redis](https://gist.github.com/msimerson/102d5c1fc4c520799535)
+[Redis](Redis) | `provision redis`  | 40-2000 | [redis](https://gist.github.com/msimerson/102d5c1fc4c520799535)
 [ClamAV](ClamAV) | `provision clamav` | 1400 | [clamav](https://gist.github.com/msimerson/e4db121839ca537615d8)
 [DCC](DCC) | `provision dcc` | 30 | [dcc](https://gist.github.com/msimerson/1f7927acea49528c9893868233f46dd5)
 [GeoIP](GeoIP) | `provision geoip`  | 13 | [geoip](https://gist.github.com/msimerson/7ac977d17d33dad474fb)
