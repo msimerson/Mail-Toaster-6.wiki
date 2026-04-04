@@ -42,7 +42,6 @@ elasticsearch | `provision elasticsearch` | [elasticsearch]()
 [mailtest](testing) | `provision mailtest` | [mailtest](https://gist.github.com/msimerson/928679a8702994c39ab5f6ff6a39ad82)
 nagios  | `provision nagios` | [nagios](https://gist.github.com/msimerson/07f6d93be66e5d72437c4963088ff9c8)
 munin   | `provision munin` |
-[squirrelmail](squirrelmail) | `provision squirrelmail ` | [squirrelmail](https://gist.github.com/msimerson/858d154a7c8e5ea2b28c6d8196da3f07)
 [sqwebmail](sqwebmail) | `provision sqwebmail ` | [sqwebmail](https://gist.github.com/msimerson/680b58321273b144b38e7b834960c47b)
 
 There's a variety of [additional services](https://github.com/msimerson/Mail-Toaster-6/tree/master/provision) with recipes pre-baked.
@@ -55,6 +54,7 @@ No longer supported / actively maintained or developed upstream.
 
 Service | Command | Latest Release | Sample Output
 --------|---------|-----------|-----------
+[squirrelmail](squirrelmail) | `provision squirrelmail ` | 2025 | [squirrelmail](https://gist.github.com/msimerson/858d154a7c8e5ea2b28c6d8196da3f07)
 [rainloop](rainloop) | `provision rainloop ` | 2022 | [rainloop](https://gist.github.com/msimerson/f81e52f449a147cb764d838cb1da9280)
 horde | `provision horde ` | 2017 | [horde](https://gist.github.com/msimerson/262f360df680c7c545392cb12e02acb9)
 [AVG](AVG)     | `provision avg`    | | [avg](https://gist.github.com/msimerson/096c06329535e6746fcd)
