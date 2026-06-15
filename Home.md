@@ -3,7 +3,7 @@
 Mail Toaster 6 is a modern take on a [mature](https://www.tnpi.net/wiki/MT_History.html) design for fully virtualized, full featured email servers. In version 6 components are thinly provisioned in [FreeBSD](https://www.freebsd.org/) jails. This [microservices architecture](https://en.wikipedia.org/wiki/Microservices) is shared by container formats like Docker and are building blocks for orchestration tools like [kubernetes](https://kubernetes.io).
 
 <div align="center">
-<img src="https://github.com/msimerson/Mail-Toaster-6/wiki/img/MT6-Big-Picture.jpeg" alt="Big Picture" width=700></div>
+<img src="https://github.com/msimerson/Mail-Toaster-6/wiki/img/MT6-Big-Picture.jpeg" alt="Big Picture" width=750></div>
 
 # Who is Mail Toaster for?
 
