@@ -7,6 +7,15 @@
 
 [Sample Output](https://gist.github.com/msimerson/e4db121839ca537615d8)
 
+### settings
+
+Both settings below default to `0` and are set in `conf.d/clamav.conf`:
+
+```sh
+export CLAMAV_FANGFRISCH="1"
+export CLAMAV_UNOFFICIAL="1"
+```
+
 ---
 
 ### install ClamAV fangfrish
