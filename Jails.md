@@ -27,7 +27,7 @@ The webmail jail is an index page with links to the various HTTP services availa
 Service | Command | RAM | Sample Output
 --------|---------|----:| -------------
 [roundcube](roundcube) | `provision roundcube` | 85 | [roundcube](https://gist.github.com/msimerson/41710e81130a3d5cf2955dd5fe8aadd3)
-[snappymail](snappymail) | `provision snappymail` | 110 | [snappymail](https://gist.github.com/msimerson/4f5187af137e21a26de767902903fa4b)
+[tachyon](tachyon) | `provision tachyon` | 110 | tachyon
 [Haproxy](Haproxy) | `provision haproxy` | 30 | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
 
 --- 
@@ -54,6 +54,7 @@ No longer supported / actively maintained or developed upstream.
 
 Service | Command | Latest Release | Sample Output
 --------|---------|-----------|-----------
+[snappymail](snappymail) | `provision snappymail` | 2024 | [snappymail](https://gist.github.com/msimerson/4f5187af137e21a26de767902903fa4b)
 [squirrelmail](squirrelmail) | `provision squirrelmail ` | 2025 | [squirrelmail](https://gist.github.com/msimerson/858d154a7c8e5ea2b28c6d8196da3f07)
 [rainloop](rainloop) | `provision rainloop ` | 2022 | [rainloop](https://gist.github.com/msimerson/f81e52f449a147cb764d838cb1da9280)
 horde | `provision horde ` | 2017 | [horde](https://gist.github.com/msimerson/262f360df680c7c545392cb12e02acb9)
