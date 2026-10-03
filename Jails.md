@@ -27,7 +27,7 @@ The webmail jail is an index page with links to the various HTTP services availa
 Service | Command | RAM | Sample Output
 --------|---------|----:| -------------
 [roundcube](roundcube) | `provision roundcube` | 85 | [roundcube](https://gist.github.com/msimerson/41710e81130a3d5cf2955dd5fe8aadd3)
-[tachyon](tachyon) | `provision tachyon` | 110 | tachyon
+tachyon | `provision tachyon` | 110 | tachyon
 [Haproxy](Haproxy) | `provision haproxy` | 30 | [haproxy](https://gist.github.com/msimerson/2ef1012e2d6337876e92)
 
 --- 
